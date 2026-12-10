@@ -13,11 +13,6 @@ KACHELN = [("SOFORT","Ich brauche sofort Hilfe"),("PSYCHE","Mir geht es psychisc
 TYP = {"persönlich":"pers","online/telefonisch":"online","beides":"beides"}
 codes = [c for c,_ in KACHELN]
 
-def anonym(t):
-    """Klarnamen von Ansprechpersonen ausblenden (Funktionsbezeichnung statt Name, persoenliche Mail entfernen)."""
-    t = re.sub(r"Ansprechpartnerin LK TÜ:[^\n]*", "Regionale Ansprechperson Landkreis Tübingen", t)
-    return re.sub(r"\n?Mail:\s*[\w.-]+@ombudschaft-jugendhilfe-bw\.de", "", t)
-
 def short(c):
     return re.split(r"\s[–-]\s|:\s", c.replace("\n"," ").strip())[0][:80]
 def slug(s):
@@ -52,14 +47,24 @@ for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
     g = lambda x: str(x).strip() if x else ""
     kurz = c[len(name):].lstrip(" –:-") if c.startswith(name) else c
     out.append({"id":i_d, "name":name, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
-      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
+      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":g(r[7]),
       "zielgruppe":g(r[8]), "text":g(r[9]), "schlag":z["s"], "kacheln":z["k"],
       "h24": h24(g(r[6])),
       "regional": bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))})
+for a in out:
+    if not a["kontakt"] and not a["zeiten"]: print(f"WARNUNG: '{a['name']}' hat weder Kontakt noch Zeiten (Spalte G/H leer)")
 if errors:
     print("FEHLER:\n  " + "\n  ".join(errors)); sys.exit(1)
 # Reihenfolge: 24/7 zuerst, dann regional, dann alphabetisch
-out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
+# Klarnamen der Ombudschaft durch Funktionsbeschreibung ersetzen
+def anonym(t):
+    t = re.sub(r"Ansprechpartnerin LK TÜ:[^\n]*", "Regionale Ansprechperson Landkreis Tübingen", t)
+    t = re.sub(r"\n?Mail:\s*silcher@\S+", "", t)
+    return t
+for a in out:
+    for k in ("kontakt", "text", "zielgruppe", "kurz"):
+        a[k] = anonym(a[k])
+        out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
 data = {"erzeugt": datetime.date.today().strftime("%d.%m.%Y"),
         "kacheln":[{"code":c,"name":n} for c,n in KACHELN], "angebote":out}
 (ROOT/"web/data/angebote.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
