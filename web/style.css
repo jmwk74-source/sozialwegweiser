@@ -6,14 +6,17 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--ink);font:18px/1.5 system-ui,"Segoe UI",Roboto,sans-serif}
 header{display:flex;justify-content:space-between;gap:12px;padding:12px 16px;max-width:760px;margin:auto}
-header a,.btn,.chip{min-height:48px;display:inline-flex;align-items:center;padding:0 16px;border:2px solid var(--line);border-radius:12px;
+header a,header button,.btn,.chip{min-height:48px;display:inline-flex;align-items:center;padding:0 16px;border:2px solid var(--line);border-radius:12px;
 background:var(--card);color:var(--ink);text-decoration:none;font:inherit;font-weight:600;cursor:pointer}
 header a[hidden]{display:none}
 main,footer{max-width:760px;margin:auto;padding:8px 16px 32px}
 h1{font-size:1.6rem;line-height:1.25;margin:.5em 0 .6em}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
 svg{width:1.4em;height:1.4em;flex:none}
-#sf{display:flex;gap:8px;margin-bottom:20px}
+#sf{display:flex;gap:8px;margin:0 0 16px}
+#sf .btn{gap:8px}
+h2{font-size:1.15rem;margin:32px 0 10px}
+main{padding-top:20px}
 input{flex:1;min-width:0;min-height:48px;padding:0 14px;border:2px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink);font:inherit}
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:140px;padding:16px;
@@ -34,3 +37,18 @@ background:var(--card);border:2px solid var(--line);border-radius:20px;color:var
 dl{margin:16px 0}dt{font-weight:700;margin-top:16px}dd{margin:2px 0 0;white-space:pre-line;overflow-wrap:anywhere}
 dd a{color:var(--acc)}footer{color:var(--mute);font-size:.85rem}
 @media(min-width:620px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tile.SOFORT{grid-column:1/-1}}
+
+/* Regenbogen-Kacheln: Farbton je Kachel, Text bleibt dunkel (hell) bzw. hell (dunkel), Kontrast >= 6,4:1 */
+.tile{--h:200;background:hsl(var(--h),85%,82%);border-color:hsl(var(--h),55%,38%)}
+.tile:hover{box-shadow:0 0 0 3px hsl(var(--h),55%,38%)}
+.tile svg,.tile.SOFORT svg{color:inherit}
+.tile.SOFORT{--h:0}.tile.PSYCHE{--h:22}.tile.FAMILIE{--h:42}.tile.GEWALT{--h:58}.tile.MOBBING{--h:90}.tile.LIEBE{--h:140}
+.tile.GELD{--h:172}.tile.SCHULE{--h:200}.tile.SUCHT{--h:225}.tile.RECHT{--h:255}.tile.LEBENSLAGE{--h:285}.tile.ZURUECK{--h:315}.tile.NEU{--h:340}
+@media(prefers-color-scheme:dark){.tile{background:hsl(var(--h),45%,24%);border-color:hsl(var(--h),50%,60%)}.tile:hover{box-shadow:0 0 0 3px hsl(var(--h),50%,60%)}}
+.tile.nav{min-height:110px}.tiles.endnav{margin-top:28px}
+@media(min-width:620px){.tiles.endnav{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hope{padding:12px 16px;margin:0 0 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;animation:fadein .7s ease both}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.hope{animation:none}}
+main:focus{outline:none}
+.tile{font-size:.95rem}.tile.SOFORT{font-size:1.2rem}
