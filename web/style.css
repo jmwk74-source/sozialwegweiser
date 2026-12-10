@@ -50,3 +50,32 @@ dd a{color:var(--acc)}footer{color:var(--mute);font-size:.85rem}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hope{animation:none}}
 main:focus{outline:none}
+
+/* Angebote und Detailseiten: Farbe der Kategorie (hell), Schrift immer dunkel, Kontrast mindestens 7:1 */
+.c-SOFORT{--tint:#fed2d2;--edge:#fa8989}.c-PSYCHE{--tint:#fee2d2;--edge:#f89054}.c-FAMILIE{--tint:#fef1d2;--edge:#e1a009}.c-GEWALT{--tint:#fefcd2;--edge:#c4be08}.c-MOBBING{--tint:#e8fed2;--edge:#66c408}.c-LIEBE{--tint:#d2fee1;--edge:#08c447}.c-GELD{--tint:#d2fef8;--edge:#08c4ab}.c-SCHULE{--tint:#d2effe;--edge:#2cb3f6}.c-SUCHT{--tint:#d2ddfe;--edge:#8ea9fa}.c-RECHT{--tint:#ddd2fe;--edge:#b59dfb}.c-LEBENSLAGE{--tint:#f3d2fe;--edge:#de89fa}
+.card,.detail{--pers:#1f6f43;--online:#1d4f91;--beides:#5b3e91;--sos:#b3261e;color:#14202a}
+.card{background:var(--tint,#fff);border:2px solid var(--edge,var(--line));border-left-width:10px}
+.card:hover{border-color:#14202a}
+.card .sub,.detail .sub{color:#33444f}
+.detail{background:var(--tint,#fff);border:2px solid var(--edge,var(--line));border-left-width:10px;border-radius:20px;padding:4px 16px 16px;margin:0 0 8px}
+.detail a,.card .txt a{color:#0b3a78}
+.badge{background:#fff}
+.detail .note{background:#fff;color:#14202a}
+a.mini{display:inline-block;margin-left:4px;padding:0 8px;border:2px solid #0b3a78;border-radius:99px;font-size:.85rem;font-weight:650;text-decoration:none;color:#0b3a78}
+dd a{word-break:break-word}
+.detail dd a:not(.mini){text-decoration:underline;text-underline-offset:2px}
+
+/* Filter: gleiche Farben wie die Kennzeichnung der Kontaktart */
+.chip.pers{border-color:var(--pers);color:var(--pers)}
+.chip.online{border-color:var(--online);color:var(--online)}
+.chip.pers[aria-current=true]{background:var(--pers);border-color:var(--pers);color:var(--bg)}
+.chip.online[aria-current=true]{background:var(--online);border-color:var(--online);color:var(--bg)}
+
+/* Zuspruch: sanftes Gruen, feste Farben (auch im Dunkelmodus gut lesbar) */
+.hope{background:#d8f3e0;border:2px solid #8fcfa4;color:#123a22}
+
+/* Notruf-Hinweis: orangerot, langsames Blinken (unter 1 Hz); wer Bewegung reduziert hat, sieht es ruhig */
+.note.notruf{border:2px solid #b8300a;border-left-width:10px;background:#ff6a3d;color:#1f0a00;font-weight:650;animation:notruf 1.6s ease-in-out infinite}
+.note.notruf a{color:#1f0a00;font-size:1.15em}
+@keyframes notruf{0%,100%{background:#ff6a3d}50%{background:#ffb08f}}
+@media(prefers-reduced-motion:reduce){.note.notruf{animation:none}}
