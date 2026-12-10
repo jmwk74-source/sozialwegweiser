@@ -21,10 +21,7 @@ input{flex:1;min-width:0;min-height:48px;padding:0 14px;border:2px solid var(--l
 .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .tile{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:14px;min-height:140px;padding:16px;
 background:var(--card);border:2px solid var(--line);border-radius:20px;color:var(--ink);text-decoration:none;font-weight:650;line-height:1.25;overflow-wrap:break-word;hyphens:auto}
-.tile svg{width:2.6em;height:2.6em;color:var(--acc)}
-.tile:hover{border-color:var(--acc)}
-.tile.SOFORT{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:flex-start;border-color:var(--sos);font-size:1.2rem}
-.tile.SOFORT svg{color:var(--sos);width:2.2em;height:2.2em}
+.tile.SOFORT{grid-column:1/-1;min-height:0;flex-direction:row;align-items:center;justify-content:flex-start}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
 .chip[aria-current=true]{background:var(--acc);border-color:var(--acc);color:var(--bg)}
 .list{list-style:none;margin:0;padding:0;display:grid;gap:12px}
@@ -38,17 +35,18 @@ dl{margin:16px 0}dt{font-weight:700;margin-top:16px}dd{margin:2px 0 0;white-spac
 dd a{color:var(--acc)}footer{color:var(--mute);font-size:.85rem}
 @media(min-width:620px){.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tile.SOFORT{grid-column:1/-1}}
 
-/* Regenbogen-Kacheln: Farbton je Kachel, Text bleibt dunkel (hell) bzw. hell (dunkel), Kontrast >= 6,4:1 */
-.tile{--h:200;background:hsl(var(--h),85%,82%);border-color:hsl(var(--h),55%,38%)}
-.tile:hover{box-shadow:0 0 0 3px hsl(var(--h),55%,38%)}
-.tile svg,.tile.SOFORT svg{color:inherit}
-.tile.SOFORT{--h:0}.tile.PSYCHE{--h:22}.tile.FAMILIE{--h:42}.tile.GEWALT{--h:58}.tile.MOBBING{--h:90}.tile.LIEBE{--h:140}
-.tile.GELD{--h:172}.tile.SCHULE{--h:200}.tile.SUCHT{--h:225}.tile.RECHT{--h:255}.tile.LEBENSLAGE{--h:285}.tile.ZURUECK{--h:315}.tile.NEU{--h:340}
-@media(prefers-color-scheme:dark){.tile{background:hsl(var(--h),45%,24%);border-color:hsl(var(--h),50%,60%)}.tile:hover{box-shadow:0 0 0 3px hsl(var(--h),50%,60%)}}
-.tile.nav{min-height:110px}.tiles.endnav{margin-top:28px}
+/* Kacheln: Vorschlag 1 (gezeichnete Symbole auf weisser Scheibe), Farbstufe "kraeftig".
+   Schrift immer dunkel (#14202a), Kontrast zur Kachelfarbe mindestens 7:1. */
+.tile.SOFORT{--bg:#fa8989}.tile.PSYCHE{--bg:#f89054}.tile.FAMILIE{--bg:#e1a009}.tile.GEWALT{--bg:#c4be08}.tile.MOBBING{--bg:#66c408}.tile.LIEBE{--bg:#08c447}.tile.GELD{--bg:#08c4ab}.tile.SCHULE{--bg:#2cb3f6}.tile.SUCHT{--bg:#8ea9fa}.tile.RECHT{--bg:#b59dfb}.tile.LEBENSLAGE{--bg:#de89fa}.tile.ZURUECK{--bg:#fa80db}.tile.NEU{--bg:#fa85ac}
+.tile{background:var(--bg);color:#14202a;border:2px solid rgba(20,32,42,.35);justify-content:flex-start;gap:12px;min-height:0;font-size:.95rem}
+.tile:hover{box-shadow:0 0 0 3px rgba(20,32,42,.55)}
+.plate{display:flex;align-items:center;justify-content:center;width:96px;height:96px;border-radius:50%;background:#fff;border:2px solid rgba(20,32,42,.18);flex:none}
+.tile .plate svg{width:68px;height:68px;color:#14202a;stroke:#14202a}
+.plate .f{fill:var(--bg)}
+.tile.SOFORT{border-color:rgba(20,32,42,.35);font-size:1.2rem}
+.tile.nav{flex-direction:row;align-items:center;font-size:1.05rem}.tile.nav .plate{width:64px;height:64px}.tile.nav .plate svg{width:36px;height:36px}.tiles.endnav{margin-top:28px}
 @media(min-width:620px){.tiles.endnav{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .hope{padding:12px 16px;margin:0 0 16px;border:2px solid var(--line);border-radius:12px;background:var(--card);font-weight:600;animation:fadein .7s ease both}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
 @media(prefers-reduced-motion:reduce){.hope{animation:none}}
 main:focus{outline:none}
-.tile{font-size:.95rem}.tile.SOFORT{font-size:1.2rem}
