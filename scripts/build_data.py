@@ -13,6 +13,11 @@ KACHELN = [("SOFORT","Ich brauche sofort Hilfe"),("PSYCHE","Mir geht es psychisc
 TYP = {"persönlich":"pers","online/telefonisch":"online","beides":"beides"}
 codes = [c for c,_ in KACHELN]
 
+def anonym(t):
+    """Klarnamen von Ansprechpersonen ausblenden (Funktionsbezeichnung statt Name, persoenliche Mail entfernen)."""
+    t = re.sub(r"Ansprechpartnerin LK TÜ:[^\n]*", "Regionale Ansprechperson Landkreis Tübingen", t)
+    return re.sub(r"\n?Mail:\s*[\w.-]+@ombudschaft-jugendhilfe-bw\.de", "", t)
+
 def short(c):
     return re.split(r"\s[–-]\s|:\s", c.replace("\n"," ").strip())[0][:80]
 def slug(s):
@@ -25,10 +30,11 @@ def h24(g_text):
 
 zws = load_workbook(ROOT/"data/zuordnung.xlsx")["Zuordnung"]
 head = [c.value for c in zws[1]]
+ks = [head.index(h) for h in ("Schlagworte (für die Suche)","Zusatz-Schlagworte (manuell)") if h in head]
 zmap = {}
 for r in zws.iter_rows(min_row=2, values_only=True):
     if r[0] is None: continue
-    zmap[int(r[0])] = {"name":r[1], "typ":r[3], "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
+    zmap[int(r[0])] = {"name":r[1], "typ":r[3], "s":" ".join(str(r[j] or "") for j in ks), "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
 
 ws = load_workbook(ROOT/"data/angebote.xlsx")["Übersicht"]
 out, errors, ids = [], [], set()
@@ -46,8 +52,8 @@ for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
     g = lambda x: str(x).strip() if x else ""
     kurz = c[len(name):].lstrip(" –:-") if c.startswith(name) else c
     out.append({"id":i_d, "name":name, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
-      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":g(r[7]),
-      "zielgruppe":g(r[8]), "text":g(r[9]), "kacheln":z["k"],
+      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
+      "zielgruppe":g(r[8]), "text":g(r[9]), "schlag":z["s"], "kacheln":z["k"],
       "h24": h24(g(r[6])),
       "regional": bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))})
 if errors:

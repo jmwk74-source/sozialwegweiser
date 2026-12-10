@@ -1,5 +1,5 @@
 {
- "erzeugt": "04.12.2026",
+ "erzeugt": "10.12.2026",
  "kacheln": [
   {
    "code": "SOFORT",
@@ -59,6 +59,7 @@
    "kontakt": "Tel.: 07071 700077",
    "zielgruppe": "Alle Altersgruppen im Landkreis Tübingen",
    "text": "24-Stunden-Notruftelefon, das Hilfesuchende in akuten sozialen oder psychischen Notlagen direkt an die zuständige Fach- oder Notfallstelle im Landkreis vermittelt.",
+   "schlag": "",
    "kacheln": [
     "SOFORT",
     "PSYCHE",
@@ -79,6 +80,7 @@
    "kontakt": "www.krisenchat.de (Webchat, WhatsApp & SMS)",
    "zielgruppe": "Kinder, Jugendliche und junge Erwachsene bis 25 Jahre",
    "text": "Kostenlose, vertrauliche 24/7-Krisenberatung per Chat durch geschulte ehrenamtliche Fachkräfte (Psychologie/Sozialpädagogik) bei akuten Sorgen, Ängsten, Krisen und Suizidgedanken.",
+   "schlag": "",
    "kacheln": [
     "SOFORT",
     "PSYCHE",
@@ -101,6 +103,7 @@
    "kontakt": "www.loveline.de\nMail: loveline@mct-dortmund.de",
    "zielgruppe": "Jugendliche",
    "text": "Informations- und Mitmachportal zu Liebe, Freundschaft, Sex, Verhütung, Pubertät, Geschlecht, STI und sexueller Orientierung inkl. anonymer Fragemöglichkeit an das Redaktionsteam.",
+   "schlag": "",
    "kacheln": [
     "LIEBE"
    ],
@@ -119,6 +122,7 @@
    "kontakt": "Wilhelm-Keil-Str. 50, 72072 Tübingen\nTel.: 07071 207-2192\nMail: sek.asd@kreis-tuebingen.de\nwww.kreis-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche und junge Volljährige (0–21 Jahre) sowie Eltern",
    "text": "Beratung zur Personensorge, Gewährung ambulanter/stationärer Hilfen zur Erziehung, Schutz und vorübergehende Unterbringung bei Kindeswohlgefährdung sowie Hilfen für junge Volljährige.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "RECHT"
@@ -138,6 +142,7 @@
    "kontakt": "Osianderstr. 14–16, 72076 Tübingen\nTel.: 07071 29-82338\nNotfall: 07071 29-62465\nMail: ppkj@med.uni-tuebingen.de",
    "zielgruppe": "Kinder und Jugendliche bis 18 Jahre (Flüchtlingssprechstunde bis 21 Jahre)",
    "text": "Multimodale Diagnostik und Therapie aller psychischen Erkrankungen inkl. Klinikschule sowie Spezialsprechstunde und Psychotherapie für geflüchtete Kinder und Jugendliche.",
+   "schlag": "",
    "kacheln": [
     "PSYCHE"
    ],
@@ -156,6 +161,7 @@
    "kontakt": "Unter dem Holz 3, 72072 Tübingen\nTel.: 07071 7911101 (Männerberatung: 07071 360989)\nMail: agit@pfunzkerle.org\nwww.pfunzkerle.org",
    "zielgruppe": "Jungen* und Männer* als Betroffene sexualisierter Gewalt; Beratung für Gewalttätige",
    "text": "Spezifische Beratung für männliche Betroffene sexualisierter Gewalt (in Kooperation mit Frauen helfen Frauen e.V.) sowie Anti-Gewalt- und Gewaltsensibilisierungsarbeit.",
+   "schlag": "",
    "kacheln": [
     "GEWALT"
    ],
@@ -174,6 +180,7 @@
    "kontakt": "Bismarckstr. 136, 72072 Tübingen\nTel.: 07071 143104-10\nMail: beratung@adis-ev.de\nwww.adis-ev.de / www.adis-online.com",
    "zielgruppe": "Jedes Alter",
    "text": "Zuhören, Stärkung, Aufklärung über Rechte (AGG), Unterstützung bei Beschwerdebriefen und Begleitung/Vermittlung bei Benachteiligung oder Abwertung aufgrund rassistischer Zuschreibung, Geschlecht, Religion, Behinderung, Alter oder sexueller Identität.",
+   "schlag": "",
    "kacheln": [
     "MOBBING"
    ],
@@ -192,6 +199,7 @@
    "kontakt": "Hirschauer Str. 1, 72070 Tübingen\nTel. Aufwind: 07071 8555510 (Mobil: 0163 3014895)\nMail: aufwind@tima-ev.de\nwww.tima-ev.de",
    "zielgruppe": "Mädchen*, Jungen* und junge Erwachsene (alle Geschlechter), Angehörige & Fachkräfte",
    "text": "Fachberatung und Unterstützung für Kinder und Jugendliche bei sexualisierter Gewalt sowie Präventionsangebote und Schutzkonzeptberatung an Schulen und Einrichtungen.",
+   "schlag": "",
    "kacheln": [
     "GEWALT"
    ],
@@ -210,6 +218,7 @@
    "kontakt": "Gesundheitsamt: Tel. 07071 207-3315, STI@kreis-tuebingen.de\nAidshilfe: Tel. 07071 44490, info@aidshilfe-tuebingen-reutlingen.de",
    "zielgruppe": "Keine Altersbeschränkung (inkl. Jugendliche)",
    "text": "Anonyme und kostenlose Beratung zu HIV und anderen sexuell übertragbaren Infektionen sowie kostenlose/anonyme Testmöglichkeiten.",
+   "schlag": "",
    "kacheln": [
     "LIEBE"
    ],
@@ -228,6 +237,7 @@
    "kontakt": "Hirschauer Str. 1, 72070 Tübingen\nTel.: 07071 763006\nMail: lebenshunger@tima-ev.de\nwww.tima-ev.de",
    "zielgruppe": "Jugendliche, junge Erwachsene mit Essstörungen, Eltern und Angehörige",
    "text": "Einzelberatung, Angehörigengruppen, Präventionsprojekte an Schulen sowie Vermittlung in ambulante oder stationäre Therapie.",
+   "schlag": "",
    "kacheln": [
     "PSYCHE"
    ],
@@ -246,6 +256,7 @@
    "kontakt": "Sieben-Höfe-Str. 64, 72072 Tübingen\nTel.: 07071 34151\nMail: tuebingen@profamilia.de\nwww.profamilia.de/tuebingen",
    "zielgruppe": "Jugendliche, junge Erwachsene und Eltern",
    "text": "Unabhängige Verhütungsberatung, sexuelle Bildung, Schwangeren- und Schwangerschaftskonfliktberatung (inkl. Beratungsschein) sowie Beratung zu geschlechtlicher und sexueller Vielfalt.",
+   "schlag": "",
    "kacheln": [
     "LIEBE"
    ],
@@ -264,6 +275,7 @@
    "kontakt": "Weberstr. 8, 72070 Tübingen\nTel. Beratung: 07071 26457\nMail: fhfberatung.tue@t-online.de\nFrauenhaus: 07071 66604\nwww.frauen-helfen-frauen-tuebingen.de",
    "zielgruppe": "Mädchen*, Frauen* und trans* Personen mit Gewalterfahrung sowie Angehörige",
    "text": "Krisenintervention, Beratung zum Gewaltschutzgesetz, Begleitung zu Polizei/Gericht/Behörden, Vermittlung von Frauenhausplätzen und anonyme Online-Beratung.",
+   "schlag": "",
    "kacheln": [
     "GEWALT"
    ],
@@ -282,6 +294,7 @@
    "kontakt": "Poststr. 10 (UG), 72072 Tübingen\nTel.: 07071 5671-282\nMobil: 0151 54882366\nMail: careleaver@kit-jugendhilfe.de\nwww.careleaver-tuebingen.de",
    "zielgruppe": "Junge Menschen, die in Wohngruppen oder Pflegefamilien aufgewachsen sind",
    "text": "Begleitung beim Übergang in ein eigenständiges Leben (Wohnungssuche, Finanzen, Ausbildung/Studium, Behördenkontakte, Peer-Vernetzung).",
+   "schlag": "",
    "kacheln": [
     "LEBENSLAGE"
    ],
@@ -300,6 +313,7 @@
    "kontakt": "Heilbronner Str. 180, 70191 Stuttgart\nHotline: 0800 2016 112\nMail: info@fexbw.de\nhttps://fexbw.de",
    "zielgruppe": "Jugendliche und junge Erwachsene (14–21 Jahre) sowie Fachkräfte",
    "text": "DIREX bietet vertrauliche, niedrigschwellige Beratung für junge Menschen mit extremismusbezogenen Auffälligkeiten; FEX unterstützt Fachkräfte bei Risikoabschätzung, Reflexion und pädagogischen Interventionen.",
+   "schlag": "",
    "kacheln": [
     "MOBBING"
    ],
@@ -318,6 +332,7 @@
    "kontakt": "Karlstr. 3, 72072 Tübingen\nTel.: 07071 539 5600\nMail: fachko-tue@autismus-verstehen.de\nhttps://autismus-verstehen.de",
    "zielgruppe": "Kinder, Jugendliche und junge Erwachsene im Autismus-Spektrum sowie Angehörige",
    "text": "Information, Beratung, Koordination verschiedener Hilfen, Begleitung zu Schul- und Behördenterminen sowie Vermittlung von Selbsthilfekontakten.",
+   "schlag": "",
    "kacheln": [
     "LEBENSLAGE"
    ],
@@ -336,6 +351,7 @@
    "kontakt": "Bahnhofstr. 5, 72116 Mössingen\nTel.: 07071 207-6333\nMail: jfbz-moe@kreis-tuebingen.de\nwww.kreis-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche, junge Erwachsene sowie Eltern",
    "text": "Vertrauliche Beratung im Steinlachtal zu persönlicher Lebensgestaltung, Familie, Freundschaft, Schule und Trennung/Scheidung sowie Vermittlung in weiterführende Hilfen.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "MOBBING",
@@ -356,6 +372,7 @@
    "kontakt": "Obere Gasse 31, 72108 Rottenburg\nTel.: 07071 207-6363\nMail: jfbz-rbg@kreis-tuebingen.de\nwww.kreis-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche, junge Erwachsene sowie Eltern",
    "text": "Vertrauliche Beratung zu Entwicklung, Erziehung, Schule, Partnerschaft, Trennung/Scheidung und familiären Krisen; eigenständiger Zugang für Jugendliche ohne Wissen der Eltern möglich.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "MOBBING",
@@ -376,6 +393,7 @@
    "kontakt": "Bismarckstr. 110, 72072 Tübingen\nTel.: 07071 207-6303\nMail: jfbz-tue@kreis-tuebingen.de\nwww.kreis-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche, junge Erwachsene sowie Eltern",
    "text": "Kostenfreie psychologische und sozialpädagogische Beratung bei Konflikten in Familie, Freundschaft, Partnerschaft, Schule/Ausbildung sowie bei Trennung und Scheidung. Jugendliche können sich eigenständig und ohne Wissen der Eltern beraten lassen.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "MOBBING",
@@ -396,6 +414,7 @@
    "kontakt": "Tel.: 07071 930480 (Sekretariat: -71)\nMobil/WhatsApp/SMS: 01575 7931040\nMail: h.gutbrod@kreis-tuebingen.de\nhttps://jugendschuldenberatung-tuebingen.de",
    "zielgruppe": "Junge Menschen bis 25 Jahre im Landkreis Tübingen",
    "text": "Kostenfreie, vertrauliche Unterstützung bei Schulden (z. B. Handy-, Online- oder Bahnschulden), Zahlungsrückständen, Konto- und Budgetplanung sowie Regulierung gegenüber Gläubigern.",
+   "schlag": "",
    "kacheln": [
     "GELD"
    ],
@@ -414,6 +433,7 @@
    "kontakt": "Konrad-Adenauer-Str. 12, 72072 Tübingen\nTel.: 0800 4 5555 00\nMail: tuebingen.berufsberatung@arbeitsagentur.de\nwww.jubatue.de",
    "zielgruppe": "Schüler*innen, Auszubildende und junge Erwachsene bis 25 Jahre",
    "text": "Rechtskreisübergreifende Beratung zu Ausbildung, Studium, weiterführenden Schulen, Praktika sowie Unterstützung bei Ausbildungs- oder Alltagsproblemen.",
+   "schlag": "",
    "kacheln": [
     "SCHULE"
    ],
@@ -432,6 +452,7 @@
    "kontakt": "Wilhelm-Keil-Str. 50, 72072 Tübingen\nTel.: 07071 207-2162\nMail: juhis@kreis-tuebingen.de",
    "zielgruppe": "Jugendliche und Heranwachsende (14–21 Jahre) im Strafverfahren",
    "text": "Sozialpädagogische Beratung und Begleitung vor, während und nach Jugendstrafverfahren, Vermittlung geeigneter Hilfen und Unterstützung bei der Erfüllung gerichtlicher Auflagen.",
+   "schlag": "",
    "kacheln": [
     "RECHT"
    ],
@@ -450,6 +471,7 @@
    "kontakt": "Hechinger Str. 13, 72072 Tübingen\nTel.: 07071 930476 (Mobil: 0157 31938670)\nMail: uwe.gieseler@elk-wue.de\nwww.jugendmigrationsdienste.de/jmd/tuebingen",
    "zielgruppe": "Junge Menschen mit Migrations- oder Fluchthintergrund (12–27 Jahre)",
    "text": "Einzelfallhilfe/Case Management, Sprachkurssuche, Bewerbungshilfe, Zeugnisanerkennung, Gruppenangebote (u. a. in Mössingen-Bästenhardt) und Vermittlung an Fachdienste.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "SCHULE",
@@ -470,6 +492,7 @@
    "kontakt": "Herrenberger Str. 23, 72070 Tübingen\nTel.: 07071 29-87321\nMail: kike@med.uni-tuebingen.de\nwww.kike.ccc-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche und Familien mit einem an Krebs erkrankten Elternteil",
    "text": "Altersgerechte Einzel- und Gruppenangebote, Elternberatung, Familienwochenenden und Trauergruppen zur emotionalen Stärkung von Kindern und Jugendlichen krebskranker Eltern.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE"
    ],
@@ -488,6 +511,7 @@
    "kontakt": "Landratsamt Tübingen, Wilhelm-Keil-Str. 50, 72072 Tübingen\nwww.kreis-tuebingen.de",
    "zielgruppe": "Jugendliche, Eltern, Schulen und Fachkräfte",
    "text": "Koordination der Suchtprävention im Landkreis, Informationsmaterialien und zielgerichtete Vermittlung in Fachberatungsstellen.",
+   "schlag": "",
    "kacheln": [
     "SUCHT"
    ],
@@ -506,6 +530,7 @@
    "kontakt": "Poststr. 10, 72072 Tübingen\nMobil: 0151 58106617 (SMS/Signal/WhatsApp)\nMail: kiosk@kit-jugendhilfe.de\nwww.kit-jugendhilfe.de",
    "zielgruppe": "Jugendliche und junge Erwachsene bis 27 Jahre",
    "text": "Niedrigschwellige Unterstützung bei Berufsorientierung, Bewerbungsunterlagen, Praktikums- und Ausbildungsplatzsuche sowie Begleitung zu Terminen.",
+   "schlag": "",
    "kacheln": [
     "SCHULE"
    ],
@@ -524,6 +549,7 @@
    "kontakt": "Wilhelm-Keil-Str. 50, 72072 Tübingen\nTel.: 07071 207-2162\nMail: kreisjugendreferat@kreis-tuebingen.de",
    "zielgruppe": "Kinder, Jugendliche, Eltern und Jugendverbände",
    "text": "Beratung zu Jugendschutz und Jugendarbeitsschutz sowie Förderung und Vernetzung der offenen und verbandlichen Jugendarbeit im Landkreis.",
+   "schlag": "",
    "kacheln": [
     "RECHT"
    ],
@@ -542,6 +568,7 @@
    "kontakt": "Tel.: 0711 88899933\nMail: kontakt@leuchtlinie.de\nwww.leuchtlinie.de",
    "zielgruppe": "Alle Betroffenen und Angehörigen, unabhängig vom Alter",
    "text": "Solidarische, mehrsprachige Beratung und Begleitung nach Angriffen oder Bedrohungen mit rechter, rassistischer, antisemitischer oder queerfeindlicher Motivation (Anzeige, Umgang mit Ängsten, Vermittlung).",
+   "schlag": "",
    "kacheln": [
     "GEWALT",
     "MOBBING"
@@ -561,6 +588,7 @@
    "kontakt": "Goethestr. 13, 72116 Mössingen\nTel.: 07473 953-318\nMobil: 0160 3466683 / 0171 6552935\nMail: g.delregno@moessingen.de",
    "zielgruppe": "Jugendliche und junge Erwachsene (14–27 Jahre)",
    "text": "Individuelle Unterstützung, Beratung, Freizeitangebote und Begleitung bei schulischen, familiären oder beruflichen Hürden.",
+   "schlag": "",
    "kacheln": [
     "SCHULE"
    ],
@@ -579,6 +607,7 @@
    "kontakt": "Obere Gasse 12, 72108 Rottenburg\nTel.: 07472 165-348\nMobil: 0151 44668952 / 0151 54370134\nMail: jugend@rottenburg.de",
    "zielgruppe": "Kinder, Jugendliche und junge Erwachsene",
    "text": "Aufsuchende Jugendarbeit, Einzelfallhilfe, Cliquenarbeit und Begleitung bei persönlichen, schulischen oder beruflichen Problemen.",
+   "schlag": "",
    "kacheln": [
     "SCHULE"
    ],
@@ -597,6 +626,7 @@
    "kontakt": "Europaplatz 25 / Gleis 13, 72072 Tübingen\nTel.: 07071 5684922\nMail: mja.tue-innenstadt@hilfezurselbsthilfe.org",
    "zielgruppe": "Jugendliche und junge Erwachsene (14–27 Jahre)",
    "text": "Niedrigschwellige Beratung, Streetwork, Begleitung zu Behörden (Jobcenter, Ausländerbehörde), Hilfe bei Wohnungs- und Ausbildungssuche sowie Bewerbungsunterlagen.",
+   "schlag": "",
    "kacheln": [
     "GELD",
     "SCHULE"
@@ -613,9 +643,10 @@
    "typ": "beides",
    "gebiet": "Landkreis Tübingen",
    "zeiten": "Tel. Erreichbarkeit: Di–Fr; kostenfrei, unabhängig, vertraulich",
-   "kontakt": "Ansprechpartnerin LK TÜ: Sibylle Silcher\nTel.: 07071 7093 0-74\nMail: silcher@ombudschaft-jugendhilfe-bw.de\nwww.ombudschaft-jugendhilfe-bw.de",
+   "kontakt": "Regionale Ansprechperson Landkreis Tübingen\nTel.: 07071 7093 0-74\nwww.ombudschaft-jugendhilfe-bw.de",
    "zielgruppe": "Junge Menschen und Familien in der Kinder- und Jugendhilfe",
    "text": "Unabhängige Information über Rechtsansprüche nach SGB VIII, Beratung bei Konflikten mit Jugendämtern oder Einrichtungen und Begleitung zu Hilfeplangesprächen.",
+   "schlag": "",
    "kacheln": [
     "RECHT"
    ],
@@ -634,6 +665,7 @@
    "kontakt": "Marktstr. 45, 72793 Pfullingen (für LK TÜ zuständig)\nTel.: 07121 89338-55\nMail: patentino@vsp-net.de\nwww.vsp-net.de/patentino",
    "zielgruppe": "Kinder und Jugendliche bis 18 Jahre mit psychisch erkrankten Eltern",
    "text": "Vermittlung und fachliche Begleitung geschulter ehrenamtlicher Pat*innen für verlässliche wöchentliche Auszeiten außerhalb der Herkunftsfamilie (Spielen, Basteln, Sport, Reden).",
+   "schlag": "",
    "kacheln": [
     "FAMILIE"
    ],
@@ -652,6 +684,7 @@
    "kontakt": "Mechthildstr. 6, 72108 Rottenburg\nTel.: 07472 283133\nMail: s.schmeckenbecher@diasporahaus.de\nwww.diasporahaus.de/schulverweigerung",
    "zielgruppe": "Schüler*innen mit Schulverweigerung / Schulabsentismus",
    "text": "Aufsuchende Einzelfallhilfe (1–4 Std./Woche zu Hause, in der Schule oder an Lieblingsplätzen) zur schrittweisen Rückkehr in den Schulalltag.",
+   "schlag": "",
    "kacheln": [
     "SCHULE"
    ],
@@ -670,6 +703,7 @@
    "kontakt": "Stadt Tübingen: Tel. 07071 204-2437, svenja.krebs@tuebingen.de\nDornahof: Eberhardstr. 53, 72072 Tübingen, Tel. 07071 93878-79",
    "zielgruppe": "Jugendliche, junge Erwachsene und Haushalte bei drohendem Wohnungsverlust",
    "text": "Beratung zur Sicherung der Wohnung bei Kündigung oder Mietrückständen sowie Vermittlung in Notunterkünfte und ambulante Hilfen bei akuter Wohnungslosigkeit.",
+   "schlag": "",
    "kacheln": [
     "GELD"
    ],
@@ -688,6 +722,7 @@
    "kontakt": "Tel.: 0178 1861233\nMail: hallo@wir-menschenkinder.de\nhttps://wir-menschenkinder.de",
    "zielgruppe": "Kinder und Jugendliche mit sucht- oder psychisch erkrankten Eltern",
    "text": "Geschützte Kindergruppen in Tübingen, Rottenburg und Mössingen zur Stärkung, Entlastung und zum Austausch mit Gleichaltrigen in ähnlicher familiärer Situation.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "SUCHT"
@@ -707,6 +742,7 @@
    "kontakt": "Brückenstr. 6, 72074 Tübingen (Außenstelle: Marktstr. 14, 72108 Rottenburg)\nTel.: 07071 9299-0\nMail: info@pbs-brueckenstrasse.de\nwww.pbs-brueckenstrasse.de",
    "zielgruppe": "Kinder, Jugendliche, junge Erwachsene, Eltern und Paare",
    "text": "Psychologische Beratung und Therapie bei familiären Krisen, Erziehungsfragen, Partnerschaftskonflikten und persönlichen Belastungen.",
+   "schlag": "",
    "kacheln": [
     "PSYCHE",
     "FAMILIE"
@@ -726,6 +762,7 @@
    "kontakt": "Derendinger Str. 41 (1. OG), 72072 Tübingen\nMail Beratung: beratung@queereszentrumtuebingen.de\nInfo: info@queereszentrumtuebingen.de\nhttps://queereszentrumtuebingen.de",
    "zielgruppe": "Queere Jugendliche, junge Erwachsene und Angehörige",
    "text": "Vertrauliche Einzelberatung zu Coming-out, geschlechtlicher Identität und Diskriminierung sowie offener Begegnungsraum und Peer-Gruppenangebote.",
+   "schlag": "",
    "kacheln": [
     "LIEBE",
     "LEBENSLAGE"
@@ -745,6 +782,7 @@
    "kontakt": "Landratsamt Tübingen, Abt. Gesundheit\nTel.: 07071 207-3318\nMail: schwangerenberatung@kreis-tuebingen.de\nwww.kreis-tuebingen.de",
    "zielgruppe": "Jugendliche, Schwangere und werdende Eltern",
    "text": "Beratung bei Schwangerschaftskonflikten, Vermittlung finanzieller Hilfen (z. B. Bundesstiftung Mutter und Kind) und Anbindung an Frühe Hilfen.",
+   "schlag": "",
    "kacheln": [
     "LIEBE",
     "GELD"
@@ -764,6 +802,7 @@
    "kontakt": "Diakonie TÜ: Tel. 07071 75016-0, psb-tue@diakonie-reutlingen.de\nbw-lv TÜ: Beim Kupferhammer 5, 72070 Tübingen\nRottenburg: Klostergasse 14; Mössingen: Falltorstr. 27",
    "zielgruppe": "Jugendliche, junge Erwachsene und Angehörige",
    "text": "Beratung zu Alkohol, Cannabis, illegalen Drogen, Medien- und Glücksspielnutzung, Risikoanalyse, aufsuchende Suchtberatung sowie Vermittlung in ambulante oder stationäre Rehabilitation.",
+   "schlag": "",
    "kacheln": [
     "SUCHT"
    ],
@@ -782,6 +821,7 @@
    "kontakt": "Tel.: 0711 65 86 95 26\nMail: info@eva-yasemin.de\nwww.eva-stuttgart.de",
    "zielgruppe": "Jugendliche und junge Erwachsene (12–27 Jahre) mit Migrationsbiografie & Vertrauenspersonen",
    "text": "Mobile Beratung vor Ort, telefonisch oder online bei drohender Zwangsverheiratung, FGM/C und Gewalt im Namen der Ehre sowie Unterstützung von Vertrauenspersonen und Fachkräften.",
+   "schlag": "",
    "kacheln": [
     "GEWALT"
    ],
@@ -800,6 +840,7 @@
    "kontakt": "www.youth-life-line.de (über AKL Tübingen, Österbergstr. 9, 72074 Tübingen)",
    "zielgruppe": "Jugendliche und junge Erwachsene in Lebenskrisen",
    "text": "Niedrigschwellige Peer-to-Peer-Onlineberatung durch speziell geschulte gleichaltrige Berater*innen mit professioneller Hintergrundbegleitung bei Krisen und Suizidgedanken.",
+   "schlag": "",
    "kacheln": [
     "SOFORT",
     "PSYCHE"
@@ -819,6 +860,7 @@
    "kontakt": "www.u25-deutschland.de / www.caritas.de/hilfeundberatung/onlineberatung/u25",
    "zielgruppe": "Jugendliche und junge Erwachsene unter 25 Jahren",
    "text": "Vertrauliche, anonyme Mailberatung durch gleichaltrige, speziell ausgebildete Peer-Berater*innen (fachlich begleitet) bei Suizidgedanken und schweren Lebenskrisen.",
+   "schlag": "",
    "kacheln": [
     "SOFORT",
     "PSYCHE"
@@ -838,6 +880,7 @@
    "kontakt": "https://www.bke-beratung.de/jugendberatung/willkommen",
    "zielgruppe": "Jugendliche und junge Erwachsene (14–21 Jahre)",
    "text": "Mail- und Chatberatung durch qualifizierte Fachkräfte (Einzelchat mit und ohne Registrierung) sowie moderierte Gruppen- und Themenchats zum Austausch mit Gleichaltrigen.",
+   "schlag": "",
    "kacheln": [
     "FAMILIE",
     "MOBBING",
@@ -859,6 +902,7 @@
    "kontakt": "Tel.: 0800 22 55 530\nwww.hilfe-portal-missbrauch.de/hilfe-telefon (Online: Schreib-Ollie)",
    "zielgruppe": "Kinder, Jugendliche, Betroffene und Vertrauenspersonen",
    "text": "Anonyme, kostenfreie telefonische und schriftliche Online-Beratung durch psychologisch/pädagogisch ausgebildete Fachkräfte bei sexueller Gewalt und Übergriffen im Netz.",
+   "schlag": "",
    "kacheln": [
     "GEWALT"
    ],
@@ -877,6 +921,7 @@
    "kontakt": "www.jugendnotmail.de (Junoma-App)",
    "zielgruppe": "Kinder und Jugendliche bis 19 Jahre",
    "text": "Kostenlose, anonyme Online-Beratung durch ehrenamtliche Psycholog*innen und Sozialpädagog*innen zu seelischen Belastungen, Depressionen, Selbstverletzung, Angst und Krisen.",
+   "schlag": "",
    "kacheln": [
     "PSYCHE",
     "FAMILIE",
@@ -897,6 +942,7 @@
    "kontakt": "www.juuuport.de/hilfe/beratung",
    "zielgruppe": "Jugendliche und junge Erwachsene",
    "text": "Bundesweite Peer-to-Peer-Onlineberatung durch geschulte JUUUPORT-Scouts (fachlich begleitet) bei Cybermobbing, Erpressung mit Nacktbildern (Sextortion), Cybergrooming, Datenklau und Online-Stress.",
+   "schlag": "",
    "kacheln": [
     "GEWALT",
     "MOBBING"
@@ -916,6 +962,7 @@
    "kontakt": "Tel.: 116 111 (Elterntelefon: 0800 111 0 550)\nwww.nummergegenkummer.de",
    "zielgruppe": "Kinder und Jugendliche (sowie Eltern am Elterntelefon)",
    "text": "Erste anonyme Anlaufstelle bei allen kleinen und großen Sorgen, Streit, Liebeskummer, Schulstress oder Gewalt – wahlweise telefonisch oder schriftlich im Chat/per Mail.",
+   "schlag": "",
    "kacheln": [
     "SOFORT",
     "PSYCHE",
