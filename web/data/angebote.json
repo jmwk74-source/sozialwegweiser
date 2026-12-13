@@ -1,5 +1,5 @@
 {
- "erzeugt": "10.12.2026",
+ "erzeugt": "13.12.2026",
  "kacheln": [
   {
    "code": "SOFORT",
@@ -46,6 +46,52 @@
    "name": "Besondere Lebenslage"
   }
  ],
+ "regionen": {
+  "08111": "Stadt Stuttgart",
+  "08115": "Landkreis Böblingen",
+  "08116": "Landkreis Esslingen",
+  "08117": "Landkreis Göppingen",
+  "08118": "Landkreis Ludwigsburg",
+  "08119": "Rems-Murr-Kreis",
+  "08121": "Stadt Heilbronn",
+  "08125": "Landkreis Heilbronn",
+  "08126": "Hohenlohekreis",
+  "08127": "Landkreis Schwäbisch Hall",
+  "08128": "Main-Tauber-Kreis",
+  "08135": "Landkreis Heidenheim",
+  "08136": "Ostalbkreis",
+  "08211": "Stadt Baden-Baden",
+  "08212": "Stadt Karlsruhe",
+  "08215": "Landkreis Karlsruhe",
+  "08216": "Landkreis Rastatt",
+  "08221": "Stadt Heidelberg",
+  "08222": "Stadt Mannheim",
+  "08225": "Neckar-Odenwald-Kreis",
+  "08226": "Rhein-Neckar-Kreis",
+  "08231": "Stadt Pforzheim",
+  "08235": "Landkreis Calw",
+  "08236": "Enzkreis",
+  "08237": "Landkreis Freudenstadt",
+  "08311": "Stadt Freiburg im Breisgau",
+  "08315": "Landkreis Breisgau-Hochschwarzwald",
+  "08316": "Landkreis Emmendingen",
+  "08317": "Ortenaukreis",
+  "08325": "Landkreis Rottweil",
+  "08326": "Schwarzwald-Baar-Kreis",
+  "08327": "Landkreis Tuttlingen",
+  "08335": "Landkreis Konstanz",
+  "08336": "Landkreis Lörrach",
+  "08337": "Landkreis Waldshut",
+  "08415": "Landkreis Reutlingen",
+  "08416": "Landkreis Tübingen",
+  "08417": "Zollernalbkreis",
+  "08421": "Stadt Ulm",
+  "08425": "Alb-Donau-Kreis",
+  "08426": "Landkreis Biberach",
+  "08435": "Bodenseekreis",
+  "08436": "Landkreis Ravensburg",
+  "08437": "Landkreis Sigmaringen"
+ },
  "angebote": [
   {
    "id": "soziales-hilfetelefon-im-landkreis-tuebingen-24-7-",
@@ -66,7 +112,10 @@
     "GELD"
    ],
    "h24": true,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "krisenchat",
@@ -89,7 +138,10 @@
     "MOBBING"
    ],
    "h24": true,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "www-loveline-de",
@@ -108,7 +160,10 @@
     "LIEBE"
    ],
    "h24": true,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "allgemeiner-sozialer-dienst-asd",
@@ -128,12 +183,15 @@
     "RECHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "ambulante-tagesklinische-und-stationaere-kinder-un",
-   "name": "Ambulante, tagesklinische und stationäre Kinder- und Jugendpsychiatrie (inkl. Fl",
-   "kurz": "üchtlingssprechstunde)",
+   "name": "Ambulante, tagesklinische und stationäre Kinder- und Jugendpsychiatrie (inkl. Flüchtlingssprechstunde)",
+   "kurz": "",
    "stichworte": "Psychische Gesundheit, Depression, Psychosen, Suizidalität, Selbstverletzung, Autismus, Essstörungen",
    "traeger": "Universitätsklinikum Tübingen – Abt. PPKJ",
    "typ": "pers",
@@ -147,7 +205,10 @@
     "PSYCHE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "anlaufstelle-sexualisierte-gewalt-maennerberatung",
@@ -166,7 +227,10 @@
     "GEWALT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "antidiskriminierungsberatung",
@@ -185,7 +249,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "beratungsstelle-aufwind-fachstelle-eigensinn",
@@ -204,7 +271,10 @@
     "GEWALT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "beratungsstelle-fuer-sexuelle-gesundheit-gesundhei",
@@ -223,7 +293,10 @@
     "LIEBE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "beratungsstelle-lebenshunger",
@@ -242,7 +315,10 @@
     "PSYCHE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "beratungsstelle-pro-familia-tuebingen",
@@ -261,7 +337,10 @@
     "LIEBE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "beratungsstelle-und-interventionsstelle-haeusliche",
@@ -280,7 +359,10 @@
     "GEWALT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "care-leaver-anlaufstelle-landkreis-tuebingen",
@@ -299,7 +381,10 @@
     "LEBENSLAGE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "direx-fex",
@@ -318,7 +403,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "fach-und-koordinierungsstelle-autismus-tuebingen",
@@ -337,7 +425,10 @@
     "LEBENSLAGE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugend-und-familienberatungszentrum-jfbz-moessinge",
@@ -358,7 +449,10 @@
     "LIEBE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugend-und-familienberatungszentrum-jfbz-rottenbur",
@@ -379,7 +473,10 @@
     "LIEBE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugend-und-familienberatungszentrum-jfbz-tuebingen",
@@ -400,7 +497,10 @@
     "LIEBE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugend-schulden-beratung-landkreis-tuebingen",
@@ -419,7 +519,10 @@
     "GELD"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugendberufsagentur-tuebingen-jubatue-berufsberatu",
@@ -438,7 +541,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugendhilfe-im-strafverfahren-juhis",
@@ -457,12 +563,15 @@
     "RECHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "jugendmigrationsdienst-jmd-im-landkreis-tuebingen-",
-   "name": "Jugendmigrationsdienst (JMD) im Landkreis Tübingen (Standorte Tübingen, Rottenbu",
-   "kurz": "rg, Mössingen)",
+   "name": "Jugendmigrationsdienst (JMD) im Landkreis Tübingen (Standorte Tübingen, Rottenburg, Mössingen)",
+   "kurz": "",
    "stichworte": "Integration, berufl. Orientierung, Schule/Ausbildung, familiäre Konflikte, Aufenthalt",
    "traeger": "Diakonisches Werk / Evangelischer Kirchenbezirk Tübingen",
    "typ": "beides",
@@ -478,7 +587,10 @@
     "LEBENSLAGE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "kike",
@@ -497,7 +609,10 @@
     "FAMILIE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "kommunale-suchtbeauftragte-suchthilfe-netzwerk-lan",
@@ -516,7 +631,10 @@
     "SUCHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "kontaktstelle-k-i-o-s-k",
@@ -535,7 +653,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "kreisjugendreferat-kinder-und-jugendschutz",
@@ -554,7 +675,10 @@
     "RECHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "leuchtlinie",
@@ -574,7 +698,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "mobile-jugendarbeit-mja-moessingen",
@@ -593,7 +720,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "mobile-jugendarbeit-mja-rottenburg",
@@ -612,7 +742,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "mobile-jugendarbeit-mja-tuebingen",
@@ -632,7 +765,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "ombudschaft-jugendhilfe-baden-wuerttemberg-regiona",
@@ -651,7 +787,10 @@
     "RECHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "patentino",
@@ -670,7 +809,10 @@
     "FAMILIE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "projekt-restart",
@@ -689,7 +831,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "praevention-wohnungsverlust-fachberatungsstelle-wo",
@@ -708,7 +853,10 @@
     "GELD"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "praeventive-gruppenangebote-fuer-kinder-und-jugend",
@@ -728,7 +876,10 @@
     "SUCHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "psychologische-beratungsstelle-brueckenstrasse-mit",
@@ -748,7 +899,10 @@
     "FAMILIE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "queeres-zentrum-tuebingen-qzt",
@@ -768,7 +922,10 @@
     "LEBENSLAGE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "staatlich-anerkannte-schwangerschafts-und-schwange",
@@ -788,7 +945,10 @@
     "GELD"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "suchtberatung-tuebingen-diakonie-jugend-und-drogen",
@@ -807,7 +967,10 @@
     "SUCHT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "yasemin",
@@ -826,7 +989,10 @@
     "GEWALT"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416"
+   ]
   },
   {
    "id": "youth-life-line",
@@ -846,7 +1012,11 @@
     "PSYCHE"
    ],
    "h24": false,
-   "regional": true
+   "regional": true,
+   "kreise": [
+    "08416",
+    "DE"
+   ]
   },
   {
    "id": "u25-online-suizidpraevention",
@@ -866,7 +1036,10 @@
     "PSYCHE"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "bke-jugendberatung",
@@ -888,7 +1061,10 @@
     "SCHULE"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "hilfe-telefon-sexueller-missbrauch-online-beratung",
@@ -907,7 +1083,10 @@
     "GEWALT"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "jugendnotmail",
@@ -928,7 +1107,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "juuuport",
@@ -948,7 +1130,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   },
   {
    "id": "nummer-gegen-kummer",
@@ -970,7 +1155,10 @@
     "MOBBING"
    ],
    "h24": false,
-   "regional": false
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
   }
  ]
 }
