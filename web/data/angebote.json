@@ -118,6 +118,28 @@
    ]
   },
   {
+   "id": "DE-004",
+   "name": "FIDEO",
+   "kurz": "Fighting Depression Online: Moderiertes Online-Forum und Selbsttest für junge Menschen",
+   "stichworte": "Psychische Gesundheit, Depression",
+   "traeger": "Stiftung Deutsche Depressionshilfe und Suizidprävention",
+   "typ": "online",
+   "gebiet": "bundesweit",
+   "zeiten": "jederzeit (moderiertes Online-Forum rund um die Uhr zugänglich)",
+   "kontakt": "E-Mail: info@fideo.de\nWeb: https://www.fideo.de",
+   "zielgruppe": "Jugendliche und junge Erwachsene ab 14 Jahren (bundesweit)",
+   "text": "Kostenloses, anonymes Informations- und Austauschportal speziell für junge Menschen mit Depressionen oder depressiven Verstimmungen. Bietet fachlich geprüfte Informationen, einen Selbsttest sowie ein durch Fachkräfte moderiertes Peer-Forum.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": true,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
+  },
+  {
    "id": "krisenchat",
    "name": "krisenchat",
    "kurz": "24/7 psychosoziale Krisenberatung per WhatsApp, SMS & Webchat",
@@ -136,6 +158,29 @@
     "FAMILIE",
     "GEWALT",
     "MOBBING"
+   ],
+   "h24": true,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
+  },
+  {
+   "id": "DE-005",
+   "name": "TelefonSeelsorge",
+   "kurz": "kostenfreie, anonyme Beratung am Telefon, per Chat und per Mail",
+   "stichworte": "Krisen, Einsamkeit, Suizidgedanken, Ängste, Sorgen aller Art",
+   "traeger": "TelefonSeelsorge Deutschland (evangelische und katholische Kirche)",
+   "typ": "online",
+   "gebiet": "bundesweit",
+   "zeiten": "Rund um die Uhr (24/7) erreichbar, kostenfrei und anonym",
+   "kontakt": "Tel.: 0800 111 0111\nTel.: 0800 111 0222\nTel.: 116 123\nChat und Mail: online.telefonseelsorge.de\nwww.telefonseelsorge.de",
+   "zielgruppe": "Menschen jeden Alters, auch Jugendliche",
+   "text": "Beratungsangebot der evangelischen und katholischen Kirche. Die Nummern sind rund um die Uhr erreichbar, die Gespräche sind kostenfrei, anonym und vertraulich; Kontakt auch per Chat oder Mail. Anrufe tauchen nicht auf der Telefonrechnung auf.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "PSYCHE"
    ],
    "h24": true,
    "regional": false,
@@ -163,6 +208,230 @@
    "regional": false,
    "kreise": [
     "DE"
+   ]
+  },
+  {
+   "id": "RT-031",
+   "name": "\"Computer- und Medienwerkstatt\"",
+   "kurz": "Kurse und Workshops zur kreativ-künstlerischen Mediennutzung und der Berufsqualifizierung.",
+   "stichworte": "soziale Kompetenz, Inklusion und Teilhabe, Integration",
+   "traeger": "Kulturwerkstatt e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Angebote möglich: Montag-Freitag von 8:00 - 20:00 Uhr, \nErreichbarkeit Büro: Montag-Freitag von 8:00 bis 16:00 Uhr",
+   "kontakt": "Adresse: Museumstr. 7, 72764 Reutlingen\nE-Mail: info@Kulturwerkstatt.de\nTelefon: 07121 / 334071\nWeb: https://kulturwerkstatt.de",
+   "zielgruppe": "Kinder ab 8 Jahren, Jugendliche und junge Erwachsene mit und ohne Behinderung",
+   "text": "Schwerpunkt: Der kreative und verantwortungsbewusste Einsatz von Computer, Video- und Digitalkamera. Regelmäßiges Angebot: „just for kids“ offener Medientreff, jeden Dienstag zwischen 16 und 18 Uhr. Die Teilnahme ist kostenlos und offen für alle Kids zwischen 10 und 14 Jahren. Mobile Angebote bei Kooperationspartnern/Schulen.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-004",
+   "name": "\"Fitkids\"",
+   "kurz": "Stärkung von Kindern süchtiger Eltern",
+   "stichworte": "suchtkranke Eltern",
+   "traeger": "Baden- Württembergischer Landesverband für Prävention und Rehabilitation gGmbH Jugend- und Drogenberatung Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo. – Do.: 9.00 Uhr – 12 Uhr und 13.00 Uhr - 15.00 Uhr \nFr.: 9.00 Uhr – 13 Uhr,\nweitere Termine nach Vereinbarung",
+   "kontakt": "Standort: Jugend- und Drogenberatung Reutlingen, Albstr. 70/1, 72764 Reutlingen\nTelefon: 07121 / 1655-0\nWeb: https://www.bw-lv.de/beratung/beratungsstellen/jugend-und-drogenberatung-reutlingen/",
+   "zielgruppe": "Kinder und Jugendliche bis 18 Jahre",
+   "text": "Für Kinder und deren suchtkranke Mütter und Väter - jahreszeitliche Angebote (z.B. Ausflüge), einzelfallspezifische Hilfen, Information und Begleitung in weitere Hilfen, Hausbesuche und Begleitung, Beratung in Beziehungs- und Erziehungsfragen, Beratung in Suchtfragen und Elternschaft.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-030",
+   "name": "\"Girls on rhythm\"",
+   "kurz": "Mädchenrockbands - Musikmachen in Bands ausschließlich mit Mädchen",
+   "stichworte": "soziale Kompetenz, Inklusion und Teilhabe, Integration",
+   "traeger": "Kulturwerkstatt e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Angebote möglich: Montag-Freitag von 8:00 - 20:00 Uhr, \nErreichbarkeit Büro: Montag-Freitag von 8:00 bis 16:00 Uhr",
+   "kontakt": "Adresse: Museumstr. 7, 72764 Reutlingen\nE-Mail: info@Kulturwerkstatt.de\nTelefon: 07121 / 334071\nWeb: https://kulturwerkstatt.de",
+   "zielgruppe": "Mädchen ab 8 Jahren, Jugendliche und junge Erwachsene mit und ohne Behinderung",
+   "text": "Jede Band probt eine Stunde pro Woche mit einem festen Anleiter oder einer Anleiterin. Diese bringen alles bei und haben für alle Anliegen ein offenes Ohr. Im bedürfnisorientierten Einzelcoaching an Gitarre, Bass und Schlagzeug wird kind- und jugendgerechten Unterricht gegeben, der Spaß macht und auf das Mitspielen in einer Band vorbereitet. Wir sind nicht vergleichbar mit der Musikschule. Bei Interesse ist ein Schnuppertermin möglich.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-044",
+   "name": "\"Kein-junger-Mensch-darf-verloren-gehen\"",
+   "kurz": "Begleitung von jungen Menschen zur Reintegration in die Schule (Berufsschulpflicht)",
+   "stichworte": "Schulverweigerung",
+   "traeger": "Ridaf Reutlingen gGmbH",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "8.00 - 16.30 Uhr",
+   "kontakt": "Adresse: Ringelbachstr. 195, 72762 Reutlingen\nE-Mail: i.demarco@ridaf.org\nTelefon: 07121 / 267622\nWeb: https://ridaf.org",
+   "zielgruppe": "Jugendliche mit Berufschulpflicht",
+   "text": "Unterstützung bei Reintegration in Schule (Berufschulpflicht) und Ausbildungssuche. Beratung und Begleitung beim Finden einer Tagesstruktur. Das Projekt arbeitet aufsuchend in Form von Case-Management und Einzelberatung mittels Hausbesuchen und individueller Hilfe.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-013",
+   "name": "\"Kinder im Blick\"",
+   "kurz": "Begleitung von Kindern und Jugendlichen, zwischen deren Eltern oder erwachsenen Bezugspersonen Partnerschaftsgewalt herrscht. Kinder im Blick ist für alle Jugendliche im Landkreis Reutlingen zuständig und ansprechbar",
+   "stichworte": "häusliche Gewalt",
+   "traeger": "Familien- und Jugendberatung Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: \nhttps://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
+   "kontakt": "Standort: Familien- und Jugendberatung Ermstal, Rathausplatz 5, 72581 Dettingen/Erms\nE-Mail: familienberatung.dettingen@kreis-reutlingen.de\nTelefon: 07123 / 726860\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "In den Gesprächen werden die Folgen des Erlebens und Miteinbezogenseins in die gewaltvollen Auseinandersetzungen zwischen den Eltern besprochen und eingeschätzt. Die Jugendlichen bekommen Techniken und Vorgehensweisen vermittelt, um mit den Folgen des Erlebten umzugehen. Die Beratung ist freiwillig, kostenfrei, unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen. Austausch auch über Messenger (Signal). Anmeldung per Mail, telefonisch oder persönlich.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-016",
+   "name": "\"Mentorinnenprojekt\"",
+   "kurz": "Stärkung von Mädchen als Multiplikatorinnen zum Zweck der Bildung und Integration",
+   "stichworte": "Integration, Empowerment für Mädchen mit interkulturellen Wurzeln",
+   "traeger": "gÖrls e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mentorinnentreffen jeden Freitag 14:00 h und zu den Öffnungszeiten: \nDi 16-18, \nMi 14-18, \nDo 14-19, \nFr 14-19",
+   "kontakt": "Standort: Mädchen*haus Reutlingen, Kanzleistr. 42, 72764 Reutlingen\nE-Mail: info@maedchencafe-reutlingen.de\nTelefon: 07121 / 434660 | Mobil: 01573 / 0712916\nWeb: http://www.maedchencafe-reutlingen.de",
+   "zielgruppe": "Jugendliche und junge Erwachsene zwischen 14-21 Jahren",
+   "text": "Bei dem interkulturellen außerschulischen Bildungsangebot zur Stärkung von Mädchen und jungen Frauen als Multiplikatorinnen werden Mädchen und junge Frauen zu Mentorinnen qualifiziert und entwickeln eine diversitätsbewusste, diskriminierungs- und kultursensible Grundhaltung für ihr ehrenamtliches Engagement. So konzipieren die Mentorinnen eigene Angebote für jüngere Besucherinnen, bereiten Workshops, Ausflüge und Aktionen vor und engagieren sich bei politischen Veranstaltungen und intergenerativen Projekten in Reutlingen und im Landkreis.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-029",
+   "name": "\"Musikwerkstatt\"",
+   "kurz": "Musikmachen in Bands mit Kindern und Jugendlichen ohne Vorkenntnisse. Einzelunterricht, sofern eine Teilnahme in einer Band nicht möglich ist.",
+   "stichworte": "soziale Kompetenz, Inklusion und Teilhabe, Integration",
+   "traeger": "Kulturwerkstatt e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Angebote möglich: Montag-Freitag von 8:00 - 20:00 Uhr, \nErreichbarkeit Büro: Montag-Freitag von 8:00 bis 16:00 Uhr",
+   "kontakt": "Adresse: Museumstr. 7, 72764 Reutlingen\nE-Mail: info@Kulturwerkstatt.de\nTelefon: 07121 / 334071\nWeb: https://kulturwerkstatt.de",
+   "zielgruppe": "Kinder ab 8 Jahren, Jugendliche und junge Erwachsene mit und ohne Behinderung",
+   "text": "Jede Band probt eine Stunde pro Woche mit einem festen Anleiter oder einer Anleiterin. Diese bringen alles bei und haben für alle Anliegen ein offenes Ohr. Im bedürfnisorientierten Einzelcoaching an Gitarre, Bass und Schlagzeug wird kind- und jugendgerechten Unterricht gegeben, der Spaß macht und auf das Mitspielen in einer Band vorbereitet. Wir sind nicht vergleichbar mit der Musikschule. Bei Interesse ist ein Schnuppertermin möglich. Mobile Angebote bei Kooperationspartnern/Schulen.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-049",
+   "name": "\"Patentino\"",
+   "kurz": "Patenschaften für Kinder psychisch erkrankter Eltern",
+   "stichworte": "psychisch kranke Eltern",
+   "traeger": "VSP - Verein für Sozialpsychiatrie e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo-Fr (variabel)",
+   "kontakt": "Adresse: Marktstr. 45, 72793 Pfullingen\nE-Mail: patentino@vsp-net.de\nTelefon: 07121 / 893 38 55\nWeb: https://www.vsp-net.de/patentino/",
+   "zielgruppe": "Kinder und Jugendliche bis 18 Jahre",
+   "text": "Vermittlung von ehrenamtliche Paten, Patinnen und Patenfamilien an Kinder oder Jugendlichen, die mit psychisch erkrankten Eltern(teilen) aufwachsen. Begleitung von Patenschaften im Prozess (individuell nach Bedarf). Die Patentreffen finden i.d.R. ein Mal in der Woche statt (z.B. ein Nachmittag oder am Wochenende). Der Fokus liegt auf den Bedürfnissen des jungen Menschen und der Gestaltung einer schönen, gemeinsamem Zeit (z.B. Basteln, Spielen, Kochen, Musik oder Sport machen, etwas unternehmen, miteinander reden...). Bei Patentino geht es in erster Linie um den Aufbau einer stabilen, verlässlichen Beziehung außerhalb der Herkunftsfamilie und eine schöne (Aus-)Zeit für das Kind / den/die Jugendliche/n (nicht um \"Babysitting\" oder \"Hausaufgabenbetreuung\").",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-043",
+   "name": "\"school's out\"",
+   "kurz": "Begleitung von jungen Menschen zur Reintegration in die Schule (Vollzeitschulpflicht)",
+   "stichworte": "Schulverweigerung",
+   "traeger": "Ridaf Reutlingen gGmbH",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "8.00 - 16.30 Uhr",
+   "kontakt": "Adresse: Ringelbachstr. 195, 72762 Reutlingen\nE-Mail: i.demarco@ridaf.org\nTelefon: 07121 / 267622\nWeb: https://ridaf.org",
+   "zielgruppe": "Junge Menschen mit Regelschulpflicht ab 14 Jahren",
+   "text": "Unterstützung bei Schulunlust, Schulverweigerung und Problemen in der Alltagsbewältigung. Beratung und Begleitung bei der Wiederaufnahme eines geregelten Alltags und der Erreichung eines Schulabschlusses. Das Projekt arbeitet aufsuchend in Form von Case-Management und Einzelberatung mittels Hausbesuchen und individueller Hilfe.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-018",
+   "name": "\"Time-Out\"-Treffen für queere Kinder und Jugendliche",
+   "kurz": "",
+   "stichworte": "Anlaufstelle und Beratung queere Jugendliche",
+   "traeger": "gÖrls e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "jeder letzte Freitag im Monat ab 16 - 22 Uhr",
+   "kontakt": "Standort: Mädchen*haus Reutlingen, Kanzleistr. 42, 72764 Reutlingen\nE-Mail: info@maedchencafe-reutlingen.de\nTelefon: 07121 / 434660 | Mobil: 01573 / 0712916\nWeb: http://www.maedchencafe-reutlingen.de",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 6-21 Jahre",
+   "text": "TIMEOUT ist eine Fachstelle, gefördert vom Landkreis Reutlingen, für Bildung, Beratung und Begleitung von queeren Jugendlichen. Regelmäßig jeden letzten Freitag im Monat öffnet TIMEOUT von 16-23 Uhr einen Offenen Treff für queere Jugendlichen, als niederschwellige Anlaufstelle, Empowermentraum und „safe space“, um sich unter Peers auszutauschen. Mit TIMEOUT haben queere Kinder und Jugendliche im Alter bis 21 Jahre einen Ort der Selbstvergewisserung und Selbstwirksamkeit, erleben Diversität als Normalität und können sich unter Peers austauschen.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ]
   },
   {
@@ -255,6 +524,395 @@
    ]
   },
   {
+   "id": "RT-001",
+   "name": "Beratung bei drohender Zwangsverheiratung",
+   "kurz": "",
+   "stichworte": "Zwangsverheiratung, Genitalbeschneidung / Genitalverstümmelung, Gewalt im Namen der Ehre",
+   "traeger": "Amt für Recht, Ordnung und Verkehr Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kontaktaufnahme per Mail oder Telefon",
+   "kontakt": "Adresse: Aulberstr. 27, 72764 Reutlingen\nE-Mail: ordnungsamt@kreis-reutlingen.de\nTelefon: 07121 / 480 2271",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren, auch Gruppen",
+   "text": "Sowohl individuelle Beratung als auch Aufklärung mit Gruppen, Aufgrund der Sensibilität und Komplexität wird um direkte Aufnahme gebeten.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-027",
+   "name": "Beratung für Jugendliche aus Bad Urach, Dettingen, Georgenau, Georgiisiedlung …",
+   "kurz": "Beratung für Jugendliche aus Bad Urach, Dettingen, Georgenau, Georgiisiedlung Grabenstetten, Grafenberg, Hülben, Met-zingen, Riederich, Römerstein, Seeburg, Sirchingen, Wittlingen",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Erms",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Erms",
+   "kontakt": "Adresse: Karlstr. 2-4, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 3259010\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-025",
+   "name": "Beratung für Jugendliche aus Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein …",
+   "kurz": "Beratung für Jugendliche aus Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein, Mehrstetten, Münsingen, Pfronstetten, Sonnenbühl, St. Johann, Trochtelfingen, Zwiefalten",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Alb",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Alb",
+   "kontakt": "Adresse: Schloßhof 1, 72525 Münsingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07381 / 93977433\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-026",
+   "name": "Beratung für Jugendliche aus Eningen, Lichtenstein, Pfullingen",
+   "kurz": "",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Echaz",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Echaz",
+   "kontakt": "Adresse: St. Wolfgang-Str. 15, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4206\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-028",
+   "name": "Beratung für Jugendliche aus Reutlingen, Stadtteile Achalm, Betzingen, Bronnweiler, Gönningen, Honauer Bahn …",
+   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Achalm, Betzingen, Bronnweiler, Gönningen, Honauer Bahn, Ohmenhausen, Or-schel-Hagen, Ringelbach, Schieferstraße / Tübinger Vorstadt, Volkspark / Hohbuch / Schafstall, Reutlingen Zentrum zu Hilfen",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 1",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-1",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4208\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-024",
+   "name": "Beratung für Jugendliche aus Reutlingen, Stadtteile Altenburg, Degerschlacht, Kleiner Bol, Laisen …",
+   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Altenburg, Degerschlacht, Kleiner Bol, Laisen, Mittelstadt, Oferdingen, Reicheneck, Römerschanze, Rommelsbach, Sickenhausen, Sondelfingen, Storlach / Voller Brunnen, Gemeinden Pliezhausen und Walddorfhäslach",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 2",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-2",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4289\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-010",
+   "name": "Beratung für Jugendliche zu allen Fragen des Jugendarbeitsschutzes und Jugendschutzes",
+   "kurz": "",
+   "stichworte": "Jugendschutz, Jugendarbeitsschutz",
+   "traeger": "Fachstelle für Jugendarbeit Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Fachstelle-Jugend",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: kinder-und-jugendfoerderung@kreis-reutlingen.de\nTelefon: 07121 / 480 4205\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Kreisjugendamt/Schutz-fuer-Kinder-und-Jugendliche",
+   "zielgruppe": "Kinder und Jugendliche von 3 - 18 Jahren",
+   "text": "Beratung für Jugendliche und Eltern zu allen Fragen des Jugendschutzes und Jugendarbeitsschutzes. Information zu allen Angeboten für Jugendliche im Landkreis Reutlingen, ggfs. Weitervermittlung an spezielle Stellen. Unterstützung bei allen Anliegen aus dem Alltag von Jugendlichen.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-017",
+   "name": "Beratung für queere Jugendliche und ihre Angehörigen",
+   "kurz": "",
+   "stichworte": "Beratung queere Jugendliche, sexuelle Orientierung, Trans*, Eltern queerer Kinder",
+   "traeger": "gÖrls e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Jeden Freitag 14:00 Uhr Beratung Online oder in Präsenz, \njeden letzten Freitag im Monat TIMEOUT, offener, queerer Jugendtreff",
+   "kontakt": "Standort: Mädchen*haus Reutlingen, Kanzleistr. 42, 72764 Reutlingen\nE-Mail: info@maedchencafe-reutlingen.de\nTelefon: 07121 / 434660 | Mobil: 01573 / 0712916\nWeb: http://www.maedchencafe-reutlingen.de",
+   "zielgruppe": "Jugendliche und junge Erwachsene zwischen 14-21 Jahren",
+   "text": "Folgende Beratungszeiten und Settings für Beratungen bieten wir an: Onlineberatung: https://www.beratung-lsbttiq.net/. Beratung in Präsenz ohne Terminvereinbarung: 2 h wöchentlich Freitag zwischen 14:00 und 16:00 h. Beratung in Präsenz mit Terminvereinbarung (per Mail). Nierderschwellige Beratung bei TIMEOUT, weiterführende Beratungstermine werden entsprechend vereinbart.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-045",
+   "name": "Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen Orschel-Hagen",
+   "kurz": "",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Stiftung Jugendwerk Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "\"Di. 15.00 - 20.30 Uhr, Do.15.00 - 20.30 Uhr, Fr. 15.00 - 21.00 Uhr, Sa.13.00 - 18.00 Uhr, Mittwoch Termine nach Vereinbarung von 10.00 - 18.00 Uhr",
+   "kontakt": "Standort: Jugendhaus Orschel-Hagen, Dresdner Platz 4, 72760 Reutlingen\nE-Mail: info@jugendhaus-orschel-hagen.de\nTelefon / Mobil: 0162 / 2737774\nWeb: https://jugendhaus-orschel-hagen.de/aufsuchende-jugendarbeit (Instagram: @jugendhausorschelhagen)",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-27 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und unterstützen beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz. https://www.gorodki.de/gorodki/spielidee",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-048",
+   "name": "Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen …",
+   "kurz": "Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen Römerschanze/Storlach/Voller Brunnen",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Stiftung Jugendwerk Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Di. 15-20 Uhr, \nMi. 15-20 Uhr, \nFr. 14-21 Uhr, \nSa.14-19 Uhr, (Öffnungszeiten Jugendhaus Bastille), Mi. 15-16.30 Uhr Offenes Beratungsangebot, \nFr. 14-15.30 Uhr Offenes Beratungsangebot, ab 20.00 Uhr Streetwork",
+   "kontakt": "Standort: Jugendhaus Bastille, Rommelsbacherstr. 21, 72760 Reutlingen\nE-Mail: info@jugendhaus-bastille.de\nTelefon / Mobil: 0157 / 34651311\nWeb: https://jugendhaus-bastille.de/aja (Instagram: @aja_jugendhaus_bastille)",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-27 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und unterstützen beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-012",
+   "name": "Beratung und Unterstützung von Jugendlichen bei der Klärung und Bewältigung individueller …",
+   "kurz": "Beratung und Unterstützung von Jugendlichen bei der Klärung und Bewältigung individueller und familienbezogener Probleme, für die Städte und Gemeinden Bad Urach, Dettingen,Grabenstetten, Grafenberg, Hülben, Metzingen, Riederich, Römerstein,",
+   "stichworte": "familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, Mobbing, Trennung/Scheidung der Eltern, Kindeswohlgefährdung, psychisch kranke Eltern",
+   "traeger": "Familien- und Jugendberatung Ermstal des Landkreis Reutlingen in Dettingen/Erms",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: \nhttps://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
+   "kontakt": "Standort: Familien- und Jugendberatung Ermstal, Rathausplatz 5, 72581 Dettingen/Erms\nE-Mail: familienberatung.dettingen@kreis-reutlingen.de\nTelefon: 07123 / 726860\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
+   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "MOBBING",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-023",
+   "name": "Beratung und Vermittlung von Jugendlichen an verschiedene Hilfeangebote",
+   "kurz": "",
+   "stichworte": "Medienkompetenz, Sucht: Alkohol und/oder Drogen, Cannabis, illegale Drogen, Rauchen, Vapes, Medien, Glückspiel",
+   "traeger": "Kommunale Suchtbeauftragte Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Di und Mi 08:00 - 14.00 Uhr\nDo 08:00 - 16:00 Uhr",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: suchtpraevention@kreis-reutlingen.de\nTelefon: 07121 / 480 4254\nWeb: https://www.kommunales-suchthilfe-netzwerk-reutlingen.de",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Unter https://www.kommunales-suchthilfe-netzwerk-reutlingen.de/Suchtpraevention/Suchtpraeventionsangebote/Allgemeine_Informationen.php finden Sie verschiedene (sucht)präventive Angebote. Personen, die Hilfe suchen, und deren Angehörige , können sich an die kommunale Suchtbeauftragte wenden und werden zielgerichtet weitervermittelt. Zudem listet die Homepage Einrichtungen auf, die im Bereich Suchthilfe und Suchtprävention im Landkreis Reutlingen tätig sind. Keine persönliche Suchtberatung von einzelnen Personen.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-003",
+   "name": "Beratung von Jugendlichen zu Alkoholkonsum und -missbrauch, Risikocheck hinsichtlich …",
+   "kurz": "Beratung von Jugendlichen zu Alkoholkonsum und -missbrauch,  Risikocheck hinsichtlich Konsumverhalten,  Beratung von Angehörigen",
+   "stichworte": "Sucht (Alkohol, Drogen)",
+   "traeger": "Baden- Württembergischer Landesverband für Prävention und Rehabilitation gGmbH Jugend- und Drogenberatung Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo. – Do.: 9.00 Uhr – 12 Uhr und 13.00 Uhr - 15.00 Uhr \nFr.: 9.00 Uhr – 13 Uhr, \nweitere Termine nach Vereinbarung",
+   "kontakt": "Standort: Jugend- und Drogenberatung Reutlingen, Albstr. 70/1, 72764 Reutlingen\nTelefon: 07121 / 1655-0\nWeb: https://www.bw-lv.de/beratung/beratungsstellen/jugend-und-drogenberatung-reutlingen/",
+   "zielgruppe": "Kinder und Jugendliche mit Hauptdiagnose Alkohol, bis 24 Jahre",
+   "text": "HaLT-Programm und Drogenberatung: Beratung und Begleitung bei jungen Menschen, die mit Alkohol od. Drogen auffällig geworden sind. Durchführen einer Risikoanalyse und von Realize it, einem Programm für junge Cannabisnutzer. Vorhalten einer Auflagengruppe für Jugendliche mit gerichtlicher Auflage. Beratung für Eltern bei Fragen wie: Ist mein Kind abhängig, wie kann ich das feststellen, was kann ich tun? Beratung für Angehörige: Was kann ich tun, damit mein Partner/Freund/Verwandter aufhört, zu konsumieren. Was kann ich tun, um meinem Konsum zu reduzieren? Vermittlung in Entgiftung u. Rehabilitation (ambulant, Kombibehandlung, stationär). Präventionsangebote für Schulen und Betriebe.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-052",
+   "name": "Beratung von Kindern, Jugendlichen, Erwachsenen zu sexualisierter Gewalt in Kindheit und …",
+   "kurz": "Beratung von Kindern, Jugendlichen, Erwachsenen zu sexualisierter Gewalt in Kindheit und Jugend",
+   "stichworte": "sexualisierte Gewalt",
+   "traeger": "Wirbelwind e.V. - Gegen sexualisierte Gewalt in Kindheit und Jugend",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag, Dienstag, Donnerstag 10:00 - 12:00 Uhr, Mittwoch 15:00 - 17:00 Uhr",
+   "kontakt": "Adresse: Kaiserstr. 4, 72764 Reutlingen\nE-Mail: mail@wirbelwind-reutlingen.de\nTelefon: 07121 / 28 49 27\nWeb: https://www.wirbelwind-reutlingen.de (inkl. Online-Beratung)",
+   "zielgruppe": "Kinder, Jugendliche und Erwachsene",
+   "text": "Beratung ausschließlich zu sexualisierter Gewalt in Kindheit und Jugend. Das Angebot richtet sich an (ehemalige) Betreoffene und Mitbetroffene sowie deren Unterstützer*innen. Des Weiteren an Privatpersonen, Ehrenamtliche und Fachkräfte, die allgemeine Fragen zu sexualisierter Gewalt in Kindheit und Jugend haben. Keine Beratung von tatgeneigten oder Tatpersonen. Die Beratung ist vertraulich, selbstbestimmt, auf Wunsch anonym und kostenlos. Sie kann online, telefonisch pder persönlich stattfinden.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-040",
+   "name": "Beratung zu Familienplanung",
+   "kurz": "",
+   "stichworte": "Passgenaue Verhütung und deren Finanzierung, alle Fragen rund um Verhütung, Schwangerschaft und Kinderwunsch",
+   "traeger": "pro familia Kreisverband Tübingen/Reutlingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag, 9:00 - 12:00 Uhr und 15:00 - 17:00 Uhr, Mittwoch 9:00 - 12:00 Uhr, Donnerstag 9:00 - 12:00 Uhr, Freitag 9:00 - 11:00 Uhr",
+   "kontakt": "Adresse: Schillerstr. 16, 72764 Reutlingen\nE-Mail: reutlingen@profamilia.de\nTelefon: 07121 / 492122\nWeb: https://www.profamilia.de/angebote-vor-ort/baden-wuerttemberg/reutlingen",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Unabhängige Verhütungsmittelberatung",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-039",
+   "name": "Beratung zu geschlechtlicher und sexueller Vielfalt",
+   "kurz": "",
+   "stichworte": "Identitätskrisen, Konflikte mit Eltern, Konflikte in Beziehungen",
+   "traeger": "pro familia Kreisverband Tübingen/Reutlingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag, 9:00 - 12:00 Uhr und 15:00 - 17:00 Uhr, Mittwoch 9:00 - 12:00 Uhr, Donnerstag 9:00 - 12:00 Uhr, Freitag 9:00 - 11:00 Uhr",
+   "kontakt": "Adresse: Schillerstr. 16, 72764 Reutlingen\nE-Mail: reutlingen@profamilia.de\nTelefon: 07121 / 492122\nWeb: https://www.profamilia.de/angebote-vor-ort/baden-wuerttemberg/reutlingen",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Die Beratung bietet einen sicheren Rahmen, um über eigene sexuelle Orientierung und geschlechtliche Identität zu sprechen.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-005",
+   "name": "Beratung, Unterstützung und Begleitung von Jugendlichen und Eltern zu Medienkonsum und …",
+   "kurz": "Beratung, Unterstützung und Begleitung von Jugendlichen und Eltern zu Medienkonsum und -sucht, PC-Spielen, PC-Spielsucht, Pornographienutzungsstörung, Glücksspiel, Weitervermittlung in weiterführende Therapien",
+   "stichworte": "Sucht (Medien, Pornographie, Glücksspiel)",
+   "traeger": "Baden- Württembergischer Landesverband für Prävention und Rehabilitation gGmbH Jugend- und Drogenberatung Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo. – Do.: 9.00 Uhr – 12 Uhr und 13.00 Uhr - 15.00 Uhr \nFr.: 9.00 Uhr – 13 Uhr, \nweitere Termine nach Vereinbarung",
+   "kontakt": "Standort: Jugend- und Drogenberatung Reutlingen, Albstr. 70/1, 72764 Reutlingen\nTelefon: 07121 / 1655-0\nWeb: https://www.bw-lv.de/beratung/beratungsstellen/jugend-und-drogenberatung-reutlingen/",
+   "zielgruppe": "Jugendliche und junge Erwachsene mit Suchtdiagnose bis 24 Jahren",
+   "text": "Das Angebot richtet sich an Menschen, die ihr Verhalten kritisch hinterfragen oder bereits ein süchtiges Verhalten bei sich erkannt haben: Wenn z.B. stundenlanges Gamen oder die Nutzung von Pornoplattformen einen Großteil des Tages einnehmen. Bei all dem und vielem mehr können wir helfend beraten oder auch an eine therapeutische Einrichtung vermitteln. Gerne sprechen wir auch mit den Eltern bzw. Angehörigen, die sich z.B. Sorgen machen, ob das alles noch im Rahmen ist. Im besten Fall können wir alle Parteien zu einem gemeinsamen Gespräch zusammenführen, um einen guten Umgang mit Medien und/oder schädlichem Verhalten zu finden. Wir bieten auch Präventionsveranstaltungen für Schulen und Jugendhilfeeinrichtungen an.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
    "id": "beratungsstelle-aufwind-fachstelle-eigensinn",
    "name": "Beratungsstelle Aufwind & Fachstelle eigenSinn",
    "kurz": "",
@@ -296,6 +954,28 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "RT-006",
+   "name": "Beratungsstelle für sexuelle Gesundheit Landkreis Reutlingen",
+   "kurz": "anonyme Beratung zur sexuellen Gesundheit, anonyme Testung auf Geschlechtskrankheiten, Behandlung von Geschlechtskrankheiten bei Menschen ohne Krankenversicherung",
+   "stichworte": "HIV, Geschlechtskrankheiten, Gesundheit",
+   "traeger": "Beratungsstelle für sexuelle Gesundheit Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Sprechstunde zu folgenden Zeiten: Dienstag 8:00 - 10:00 und Donnerstag 15:00 - 17:00; \naktuelle Angaben zur Terminvereinbarung finden Sie auf der Homepage des Gesundheitsamtes.",
+   "kontakt": "Adresse: Sankt-Wolfgang-Str. 13, 72764 Reutlingen\nE-Mail: std@kreis-reutlingen.de\nTelefon: 07121 / 480 4313\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Gesundheitsamt/Gesundheitsschutz/Angebot-der-Beratungsstelle-fuer-sexuelle-Gesundheit",
+   "zielgruppe": "keine Altersbeschränkung",
+   "text": "Anonym, freiwillig, fachärztliche Untersuchungen und Beratungen",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ]
   },
   {
@@ -365,6 +1045,28 @@
    ]
   },
   {
+   "id": "RT-008",
+   "name": "Berufsberatung Reutlingen-Balingen",
+   "kurz": "Berufsberatung und Unterstützung bei der Berufswahl, Ausbildungsplatzsuche sowie Studienorientierung",
+   "stichworte": "berufl. Orientierung, Ausbildungsplatzverlust, Schule/Ausbildung",
+   "traeger": "Berufsberatung Reutlingen-Balingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Terminvereinbarung telefonisch, online oder per E-Mail; Sprechzeiten an vielen Schulen im Landkreis",
+   "kontakt": "Ansprechperson: Berufsberatung\nAdresse: Albstr. 83, 72764 Reutlingen\nE-Mail: Reutlingen.Berufsberatung@arbeitsagentur.de\nTelefon: 0800 / 4 5555 00 (kostenfrei)\nWeb: https://www.arbeitsagentur.de/vor-ort/reutlingen/berufsberatung",
+   "zielgruppe": "Schüler*innen, Jugendliche und junge Erwachsene bis 25 Jahre",
+   "text": "Individuelle Beratung zu Berufswahl, Ausbildung, Studium, Überbrückungsmöglichkeiten und Förderleistungen (z. B. Berufsausbildungsbeihilfe, ausbildungsbegleitende Hilfen). Unterstützung bei Bewerbungsunterlagen und Vermittlung von Ausbildungsstellen.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
    "id": "care-leaver-anlaufstelle-landkreis-tuebingen",
    "name": "Care Leaver-Anlaufstelle Landkreis Tübingen",
    "kurz": "",
@@ -428,6 +1130,188 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "RT-011",
+   "name": "Familien- und Jugendberatung Alb Landkreis Reutlingen",
+   "kurz": "Beratung und Unterstützung von Kindern, Jugendlichen, Eltern und Erziehungsberechtigten bei der Klärung und Bewältigung individueller und familienbezogener Probleme, der Lösung von Erziehungsfragen sowie bei Trennung und Scheidung für die Städte und Gemeinden Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein, Mehrstetten, Münsingen, Pfronstetten, Sonnenbühl, St. Johann, Trochtelfingen, Zwiefalten",
+   "stichworte": "familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, Mobbing, Trennung/Scheidung der Eltern, Kindeswohlgefährdung, psychisch kranke Eltern",
+   "traeger": "Familien- und Jugendberatung Alb Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Alb",
+   "kontakt": "Standort: Familien- und Jugendberatung Alb, Karlstr. 36, 72525 Münsingen\nE-Mail: familienberatung.muensingen@kreis-reutlingen.de\nTelefon: 07381 / 929560\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Alb",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
+   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "MOBBING",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-014",
+   "name": "Familien- und Jugendberatung Reutlingen des Landkreis Reutlingen",
+   "kurz": "Beratung für Jugendlichen bei der Klärung und Bewältigung individueller und familienbezogener Probleme für die Städte und Gemeinden Eningen u.A., Pliezhausen, Lichtenstein, Pfullingen, Reutlingen, Wannweil, Walddorfhäslach",
+   "stichworte": "familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, Mobbing, Trennung/Scheidung der Eltern, Kindeswohlgefährdung, psychisch kranke Eltern",
+   "traeger": "Familien- und Jugendberatung Reutlingen des Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Reutlingen",
+   "kontakt": "Standort: Familien- und Jugendberatung Reutlingen, Charlottenstr. 25, 72764 Reutlingen\nE-Mail: familienberatung.reutlingen@kreis-reutlingen.de\nTelefon: 07121 / 9479060\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Reutlingen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
+   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "MOBBING",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-047",
+   "name": "Frühstückstreff für junge Mütter und Väter",
+   "kurz": "",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Stiftung Jugendwerk Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Do. 8.00- 10.00 Uhr",
+   "kontakt": "Standort: Jugendhaus Orschel-Hagen, Dresdner Platz 4, 72760 Reutlingen\nE-Mail: info@jugendhaus-orschel-hagen.de\nTelefon / Mobil: 0162 / 2737774\nWeb: https://jugendhaus-orschel-hagen.de/aufsuchende-jugendarbeit (Instagram: @jugendhausorschelhagen)",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-27 Jahren",
+   "text": "Niederschwelliger Austausch- und Begegnungstreff für junge Mütter und Väter im Jugendhaus Orschel-Hagen mit Begleitung durch Fachkräfte.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-046",
+   "name": "Gorodki Training",
+   "kurz": "Gorodki Training (https://www.gorodki.de/gorodki/spielidee)",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Stiftung Jugendwerk Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Di. 17.00 - 19.00 Uhr",
+   "kontakt": "Standort: Jugendhaus Orschel-Hagen, Dresdner Platz 4, 72760 Reutlingen\nE-Mail: info@jugendhaus-orschel-hagen.de\nTelefon / Mobil: 0162 / 2737774\nWeb: https://jugendhaus-orschel-hagen.de/aufsuchende-jugendarbeit (Instagram: @jugendhausorschelhagen)",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-27 Jahren",
+   "text": "Offenes sportliches Gruppenangebot (Gorodki) im Jugendhaus Orschel-Hagen zur Begegnung, Bewegung und sozialen Integration.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-042",
+   "name": "Gruppenangebote zu den Themenfeldern",
+   "kurz": "Demokratieförderung, Zivilcourage, Quararo, Codes und Styles u.v.m.",
+   "stichworte": "Menschenfeindlichkeit, Rechtsextremismus, religiöser Extremismus, Intoleranz, Rassismus",
+   "traeger": "Regionale Beratungsstelle kompetent vor Ort Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kontaktaufnahme per Mail oder Telefon",
+   "kontakt": "Adresse: Bismarckstr. 47, 72764 Reutlingen\nE-Mail: beratungsnetzwerk@kreis-reutlingen.de\nTelefon: 07121 / 480 2271; 07121 / 480 4252",
+   "zielgruppe": "Gruppen",
+   "text": "Aufklärung und Sensibilisierung für die Themenfelder, bei Kontaktaufnahme erfolgt eine individuelle Beratung zur Sachlage und zum Bedarf. Gemeinsam wird das Angebot passgenau definiert.",
+   "schlag": " ",
+   "kacheln": [
+    "MOBBING"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-002",
+   "name": "Information, Beratung und Begleitung von jungen Menschen mit Autismus und deren …",
+   "kurz": "Information, Beratung und Begleitung von jungen Menschen mit Autismus und deren Angehörigen, Koordination und Vermittlung",
+   "stichworte": "Inklusion/Teilhabe",
+   "traeger": "Autismus verstehen e. V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kernzeiten:\nMo.-Fr: 9:00 - 12:00 Uhr und 14:00 - 16:00 Uhr \nsowie nach Absprache.",
+   "kontakt": "Standort: Autismus verstehen e.V., Stuttgarter Straße 28, 72766 Reutlingen\nE-Mail: fachko-rt@autismus-verstehen.de\nTelefon: 07121 / 13 89 101\nWeb: https://www.autismus-verstehen.de",
+   "zielgruppe": "Kinder 0-14, \nJugendliche 14-18, \njunge Erwachsene 18-27,",
+   "text": "Information, Beratung, Begleitung, Koordination und Vermittlung: \n1. Information über das Autismus-Spektrum, Unterstützungsmöglichkeiten, zuständigen Ansprechpersonen \n2. Beratungen per E-Mail, telefonisch, in persönlichen Gesprächen nach vorheriger Terminabsprache \n3. Begleitung behördlichen, schulischen oder anderen institutionellen Terminen \n4. Koordination verschiedener Maßnahmen, sofern keine andere Stelle koordiniert \n5. Vermittlung von Kontakten zu Familien mit ähnlichen Interessen, zu Selbsthilfegruppen oder zu weiteren Ansprechpersonen",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-032",
+   "name": "Informationen zum Thema Esstörungen sowie zur Versorgungslandschaft im Landkreis",
+   "kurz": "",
+   "stichworte": "Essstörungen",
+   "traeger": "Netzwerk SeRIVA Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "keine telefonischen Sprechzeiten. Anfragen nur per Mail",
+   "kontakt": "Adresse: Sankt-Wolfgang-Str. 13, 72764 Reutlingen\nE-Mail: seriva@kreis-reutlingen.de\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Gesundheitsamt/Kinder-und-Jugendgesundheit/Netzwerk-SeRIVA",
+   "zielgruppe": "Angebote für alle Personen mit Essstörungen",
+   "text": "Patienten und Angehörige können sich ebenso wie Fachkräfte bei Fragen zum Thema Esstörung an SeRIVA wenden. Hier erhalten sie Informationsmaterialien und Adressen für weiterführende Beratungen und Therapien. Ebenso bei Sorgen um das Thema Esstörung. Wir führen keine Therapien durch und können keine Therapieplätze vermitteln.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-051",
+   "name": "JuFlex",
+   "kurz": "flexible ambulante Hilfen für Jugendliche und junge Erwachsene",
+   "stichworte": "psychische Gesundheit",
+   "traeger": "VSP - Verein für Sozialpsychiatrie e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo-Fr (variabel)",
+   "kontakt": "Adresse: Marktstr. 45, 72793 Pfullingen\nE-Mail: jumega@vsp-net.de\nTelefon: 07121 / 893 38 50\nWeb: https://www.vsp-net.de/jumega/",
+   "zielgruppe": "Kinder und Jugendliche ab 12 Jahren, junge Volljährige",
+   "text": "Das Angebot JuFlex will durch sehr flexible Strukturen, Gesprächs- und Unterstützungsangebote mit den jungen Menschen in Kontakt kommen und mit ihnen ihren Weg zu einem möglichst selbstbestimmten Leben und zu mehr Lebensqualität entwickeln. JuFlex ist eine ambulante und flexible Hilfe die Erfahrungen und Fachwissen der Bereiche Erziehungshilfe und Sozialpsychiatrie kombiniert, um so vor allem psychisch erkrankten jungen Menschen individuelle Wege der Unterstützung und Hilfe anzubieten.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ]
   },
   {
@@ -525,6 +1409,31 @@
    ]
   },
   {
+   "id": "RT-009",
+   "name": "Jugendberatung",
+   "kurz": "",
+   "stichworte": "Freundschaft, Liebe, Beziehungskonflikte, familiäre Konflikte, Selbstverletzung, Mobbing, Trennung/Scheidung der Eltern, Beratung queere Jugendliche, psychische Gesundheit, soziale Kompetenz, persönliche Krisen",
+   "traeger": "Diakonieverband Reutlingen Psychologische Beratungsstelle",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die aktuelle Erreichbarkeit hören Sie auf dem Anrufbeantworter. Termine können Sie telefonisch vereinbaren. Bei Fragen können Sie auch eine Email schreiben.",
+   "kontakt": "Adresse: Tübinger Straße 61-63 (Eingang Nr. 63), 72762 Reutlingen\nE-Mail: psychologische-beratungsstelle@diakonie-reutlingen.de\nTelefon: 07121 / 17051",
+   "zielgruppe": "Für Jugendliche ab 14 Jahren und Eltern von Jugendlichen",
+   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, Ängste zum Problem werden. Unsere erfahrenen sozialpädagogischen und psychologischen Beratungsfachkräfte sorgen für einen geschützten und vertrauensvollen Gesprächsrahmen. Eltern finden mit ihren Sorgen um ihre Kinder Beratung. Die Beratung ist kostenfrei. Jugendliche haben einen eigenen Anspruch auf Unterstützung und können Beratung selbstständig und auch ohne Wissen der Eltern in Anspruch nehmen. (Jugendlichen, die sich selber melden, versuchen wir schnellere Erstkontakte zu ermöglichen)",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "MOBBING",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
    "id": "jugendberufsagentur-tuebingen-jubatue-berufsberatu",
    "name": "Jugendberufsagentur Tübingen (jubaTÜ) & Berufsberatung Agentur für Arbeit",
    "kurz": "",
@@ -569,6 +1478,28 @@
    ]
   },
   {
+   "id": "RT-022",
+   "name": "JugendMedienWoche",
+   "kurz": "Workshops für Kinder und Jugendliche zur Stärkung der Kompetenz im Umgang mit (neuen) Medien",
+   "stichworte": "Medienkompetenz",
+   "traeger": "Kommunale Suchtbeauftragte Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Di und Mi 08:00 - 14.00 Uhr\nDo 08:00 - 16:00 Uhr",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: suchtpraevention@kreis-reutlingen.de\nTelefon: 07121 / 480 4254\nWeb: https://jugendmedienwoche.de",
+   "zielgruppe": "Kinder und Jugendliche von 6 - 18 Jahren",
+   "text": "In den Oster- und Herbstferien werden verschiedene Workshops zu unterschiedlichen Themen angeboten. Darüber hinaus finden Infoveranstaltungen für Eltern und Fachtage für Fachkräfte statt. Kinder und Jugendliche werden in ihrer Medienkompetenz gestärkt und können ihren Umgang mit dem Smartphone und den digitalen Angeboten einschätzen und reflektieren. Keine persönliche Suchtberatung von einzelnen Personen. Stattdessen Verweis auf die Jugend- und Drogenberatungsstelle des bw-lv.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
    "id": "jugendmigrationsdienst-jmd-im-landkreis-tuebingen-",
    "name": "Jugendmigrationsdienst (JMD) im Landkreis Tübingen (Standorte Tübingen, Rottenburg, Mössingen)",
    "kurz": "",
@@ -590,6 +1521,121 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "RT-035",
+   "name": "Jugendmigrationsdienst, Unterstützung von Jugendlichen mit Migrationshintergrund in Bad Urach",
+   "kurz": "Jugendmigrationsdienst: Unterstützung von Jugendlichen mit Migrationshintergrund in Bad Urach",
+   "stichworte": "Integration, berufl. Orientierung, familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, psychische Gesundheit, Ausbildungsplatzverlust, Wohnungslosigkeit (auch drohend), materielle Not, Beziehungsprobleme, Integration",
+   "traeger": "Oberlin Jugendhilfe",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag bis Donnerstag, nach Terminvereinbarung",
+   "kontakt": "Ansprechperson: Bad Urach / Metzingen\nAdresse: Beim Tiergarten 25, 72574 Bad Urach | Reutlinger Str. 16, 72555 Metzingen\nE-Mail: alexandra.waller@bruderhausdiakonie.de; bogna.schmidt@bruderhausdiakonie.de\nTelefon: 07125 / 3092304 (Mobil: 0151 / 16350655) | 07123 / 200981 (Mobil: 0157 / 39681667)",
+   "zielgruppe": "Zielgruppe sind alle junge Menschen mit Migrationsgeschichte vom 12. bis zum vollendeten 27. Lebensjahr. Der Schwerpunkt liegt dabei auf den neu eingewanderten jungen Menschen. Auch junge Menschen mit einem familiären Migrationshintergrund, die in Deutschland aufgewachsen oder hier geboren sind, werden in den JMDs begleitet – nachholende Integration",
+   "text": "Ressourcenorientierte Unterstützung und Begleitung in Form von Einzelfallhilfe und Case Management sowie Gruppen- und Freizeitangeboten (Sozialtrainings, Kickboxen, Erlebnispädagogik auf der Schwäbischen Alb und Alpenüberquerungen zu Fuß). Unterstützung und Begleitung bei allen Themen der Integration in Gesellschaft und Beruf sowie bei allen Fragen des Heranwachsens, Vermittlung an Fachdienste im Bedarfsfall",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-034",
+   "name": "Jugendmigrationsdienst, Unterstützung von Jugendlichen mit Migrationshintergrund in Münsingen",
+   "kurz": "Jugendmigrationsdienst: Unterstützung von Jugendlichen mit Migrationshintergrund in Münsingen",
+   "stichworte": "Integration, berufl. Orientierung, familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, psychische Gesundheit, Ausbildungsplatzverlust, Wohnungslosigkeit (auch drohend), materielle Not, Beziehungsprobleme, Integration",
+   "traeger": "Oberlin Jugendhilfe",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag - Donnerstag 14.00 - 16.00 Uhr, telefonische Terminvereinbarung",
+   "kontakt": "Ansprechperson: Jugendmigrationsdienst Münsingen\nAdresse: Karlstr. 5, 72525 Münsingen\nE-Mail: sven.graul@bruderhausdiakonie.de\nTelefon / Mobil: 0178 / 174 42 72\nWeb: https://www.bruderhausdiakonie.de/jugendhilfe-schulen-kitas/jugendarbeit-und-jugendsozialarbeit/fachdienst-jugend-bildung-migration",
+   "zielgruppe": "Zielgruppe sind alle junge Menschen mit Migrationsgeschichte vom 12. bis zum vollendeten 27. Lebensjahr. Der Schwerpunkt liegt dabei auf den neu eingewanderten jungen Menschen. Auch junge Menschen mit einem familiären Migrationshintergrund, die in Deutschland aufgewachsen oder hier geboren sind, werden in den JMDs begleitet – nachholende Integration",
+   "text": "Ressourcenorientierte Unterstützung und Begleitung in Form von Einzelfallhilfe und Case Management sowie Gruppen- und Freizeitangeboten (Sozialtrainings, Kickboxen, Erlebnispädagogik auf der Schwäbischen Alb und Alpenüberquerungen zu Fuß). Unterstützung und Begleitung bei allen Themen der Integration in Gesellschaft und Beruf sowie bei allen Fragen des Heranwachsens, Vermittlung an Fachdienste im Bedarfsfall",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-036",
+   "name": "Jugendmigrationsdienst, Unterstützung von Jugendlichen mit Migrationshintergrund in Reutlingen",
+   "kurz": "Jugendmigrationsdienst: Unterstützung von Jugendlichen mit Migrationshintergrund in Reutlingen",
+   "stichworte": "Integration, berufl. Orientierung, familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, psychische Gesundheit, Ausbildungsplatzverlust, Wohnungslosigkeit (auch drohend), materielle Not, Beziehungsprobleme, Integration",
+   "traeger": "Oberlin Jugendhilfe",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "von Montag bis Donnerstag, nach Terminvereinbarung",
+   "kontakt": "Ansprechperson: JMD Reutlingen\nAdresse: Oberlinstr. 25, 72762 Reutlingen\nE-Mail: tatjana.naumann@bruderhausdiakonie.de; bayram.ceran@bruderhausdiakonie.de; barbara.seeber@bruderhausdiakonie.de\nTelefon: 07121 / 278 1433 (Mobil: 0173 / 8295915; 01516 / 8911176; 0157 / 73806014)\nWeb: https://www.bruderhausdiakonie.de/jugendhilfe-schulen-kitas/jugendarbeit-und-jugendsozialarbeit/fachdienst-jugend-bildung-migration",
+   "zielgruppe": "Zielgruppe sind alle junge Menschen mit Migrationsgeschichte vom 12. bis zum vollendeten 27. Lebensjahr. Der Schwerpunkt liegt dabei auf den neu eingewanderten jungen Menschen. Auch junge Menschen mit einem familiären Migrationshintergrund, die in Deutschland aufgewachsen oder hier geboren sind, werden in den JMDs begleitet – nachholende Integration",
+   "text": "Ressourcenorientierte Unterstützung und Begleitung in Form von Einzelfallhilfe und Case Management sowie Gruppen- und Freizeitangeboten (Sozialtrainings, Kickboxen, Erlebnispädagogik auf der Schwäbischen Alb und Alpenüberquerungen zu Fuß). Unterstützung und Begleitung bei allen Themen der Integration in Gesellschaft und Beruf sowie bei allen Fragen des Heranwachsens, Vermittlung an Fachdienste im Bedarfsfall",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-015",
+   "name": "Jugendsozialarbeit Dettingen mit den Bausteinen offene Jugendarbeit, Schulsozialarbeit …",
+   "kurz": "Jugendsozialarbeit Dettingen mit den Bausteinen offene Jugendarbeit, Schulsozialarbeit und mobile Beratung, Unterstützung von benachteiligten Jugendlichen und ihren Familien in Dettingen",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht/ Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Gemeinde Dettingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kontaktzeiten im Jugendhaus Mittwoch und Freitag 14 - 18 Uhr und in der Schillerschule Mo - Fr 7 - 12 Uhr sind möglich. Präsenz an den Treffpunkten im Ortsgebiet nach Bedarf.",
+   "kontakt": "Ansprechperson: Jugendsozialarbeit Dettingen\nAdresse: Rathausplatz 1, 72581 Dettingen an der Erms\nE-Mail: Lars.Luft@Dettingen-Erms.de; Christel.Bahnmueller-Luft@Dettingen-Erms.de\nTelefon / WhatsApp: 0175 / 7617513\nSocial Media: Instagram @DettingerJugendhaus",
+   "zielgruppe": "Schulalter-27 Jahre",
+   "text": "Ziel ist immer, Jugendliche im System zu stabilisieren bzw. zurückzubringen, keine Unterstützung bei Verweigerung und zum Ausstieg aus gesellschaftlichen Bezügen. Niederschwellige Anlaufstelle (thematisch offen). Arbeit in Form von Clearing und Fallmanagement, Beratung und Vermittlung, niederschwellige Kontaktaufnahme, Beziehungspflege im Freizeitkontext, flexible, vielfältige Kontaktaufnahme (persönlich, Messenger, social media). Enge Vernetzung der drei Arbeitsbereiche Offene Jugendarbeit, Schulsozialarbeit und Mobile Jugendarbeit.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-050",
+   "name": "JuMeGa",
+   "kurz": "junge Menschen in Gastfamilien",
+   "stichworte": "Kindeswohlgefährdung",
+   "traeger": "VSP - Verein für Sozialpsychiatrie e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Mo-Fr (variabel)",
+   "kontakt": "Adresse: Marktstr. 45, 72793 Pfullingen\nE-Mail: jumega@vsp-net.de\nTelefon: 07121 / 893 38 50\nWeb: https://www.vsp-net.de/jumega/",
+   "zielgruppe": "Kinder und Jugendliche und junge Erwachsene bis 21 Jahre",
+   "text": "JuMeGa steht für junge Menschen in Gastfamilien: Der JuMeGa Fachdienst vermittelt Kinder und Jugendliche, die aus unterschiedlichsten Gründen nicht in ihrer Herkunftsfamilie bleiben können, in Gastfamilien. Er begleitet die Belegung sehr eng, die Familien werden im laufenden Prozess geschult. Durch die enge Begleitung gelingt es, auch Kinder in Familien zu vermitteln, die aufgrund ihrer biografischen Erfahrungen sehr anspruchsvolle Herausforderungen für die aufnehmende Familie mit sich bringen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ]
   },
   {
@@ -701,6 +1747,102 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "RT-021",
+   "name": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Metzingen",
+   "kurz": "",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen Wohnungslosigkeit",
+   "traeger": "Hilfe zur Selbsthilfe gGmbh",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag & Dienstag 15-18 Uhr \nMittwoch & Donnerstag 15-17 Uhr ; \nTermine nach Absprache jederzeit möglich",
+   "kontakt": "Standort: MJA Metzingen, Silcherstr. 7, 72555 Metzingen\nE-Mail: mja-metzingen@hilfezurselbsthilfe.org\nTelefon: 07123 / 41 575\nWeb: https://hilfezurselbsthilfe.org/jugendsozialarbeit",
+   "zielgruppe": "Jugendliche und junge Erwachsene zwischen 14-27 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und Unterstützung beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-033",
+   "name": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Münsingen",
+   "kurz": "",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen, Wohnungslosigkeit (auch drohend)",
+   "traeger": "Oberlin Jugendhilfe",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Offene Sprechstunden montags von 15:00 bis 18:00 Uhr sowie donnerstags von 12:00 bis 16:00 Uhr \nDarüber hinaus gibt es die Möglichkeit weitere Termine telefonisch zu anderen Zeiten zu vereinbaren",
+   "kontakt": "Ansprechperson: Mobile & Offene Jugendarbeit Münsingen\nAdresse: Trailfinger Str. 3, 72525 Münsingen\nE-Mail: charlotte.koschuth@bruderhausdiakonie.de\nTelefon / Mobil: 0151 / 57506693",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und unterstützen beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-019",
+   "name": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen (MJA Innenstadt)",
+   "kurz": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen Wohnungslosigkeit",
+   "traeger": "Hilfe zur Selbsthilfe gGmbh",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag 14:00 - 17:00 Uhr \nDienstag 14:00 - 17:00 Uhr \nDonnerstag 14:00 - 17:00; \nTermine nach Absprache jederzeit möglich",
+   "kontakt": "Standort: MJA Innenstadt, Kanzleistr. 22, 72764 Reutlingen\nE-Mail: mja-innenstadt@hilfezurselbsthilfe.org\nTelefon: 07121 / 372 194\nWeb: https://hilfezurselbsthilfe.org/jugendsozialarbeit",
+   "zielgruppe": "Jugendliche und junge Erwachsene zwischen 14-27 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und Unterstützung beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-020",
+   "name": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen (MJA Ringelbach)",
+   "kurz": "mobile Beratung und Unterstützung von benachteiligten Jugendlichen in Reutlingen",
+   "stichworte": "Ausbildungsplatzverlust, berufl. Orientierung, Beziehungsprobleme, finanzielle Not, Schulden, Integration, Sucht: Drogen Wohnungslosigkeit",
+   "traeger": "Hilfe zur Selbsthilfe gGmbh",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag 14:00 - 18:00 Uhr \nMittwoch 14:00 - 18:00 \nFreitag 14:00 - 18:00 Uhr; \nTermine nach Absprache jederzeit möglich",
+   "kontakt": "Standort: MJA Ringelbach, Heinestr. 74, 72762 Reutlingen\nE-Mail: mja-ringelbach@hilfezurselbsthilfe.org\nTelefon: 07121 / 23164\nWeb: https://hilfezurselbsthilfe.org/jugendsozialarbeit",
+   "zielgruppe": "Jugendliche und junge Erwachsene zwischen 14-27 Jahren",
+   "text": "Beratung und Begleitung bei Themen die junge Menschen beschäftigen, z.B. Ärger mit einer Behörde (Jobcenter, Ausländerbehörde), Wohnungsverlust/Obdachlosigkeit, Schulden, Stress in der Schule / in der Partnerschaft etc. Zusammenarbeit mit unterschiedlichen Behörden und anderen Institutionen zur Verbesserung der Lebenssituation der jungen Menschen, um der Jugend Gehör zu verschaffen. Begleitung von jungen Menschen zu Terminen, bei der Suche nach Praktika, Ausbildungsplätzen oder Arbeitsstellen, wenn dies gewünscht ist, und Unterstützung beim Verfassen von Bewerbungsunterlagen. Arbeitsprinzipien sind Freiwilligkeit, Akzeptanz, Parteilichkeit, und Transparenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ]
   },
   {
@@ -928,6 +2070,95 @@
    ]
   },
   {
+   "id": "RT-041",
+   "name": "Regionale Beratungsstelle kompetent vor Ort Landkreis Reutlingen",
+   "kurz": "Beratung für Jugendliche, die sich von rechtsextremen Kreisen lösen wollen, Beratung für Jugendliche, die mit rechtsextremen Inhalten in Berührung kommen, sich davon aber distanzieren möchten. Beratung für Opfer menschenfeindlicher Angriffe",
+   "stichworte": "Menschenfeindlichkeit, Rechtsextremismus, religiöser Extremismus, Intoleranz, Rassismus",
+   "traeger": "Regionale Beratungsstelle kompetent vor Ort Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kontaktaufnahme per Mail oder Telefon",
+   "kontakt": "Adresse: Bismarckstr. 47, 72764 Reutlingen\nE-Mail: beratungsnetzwerk@kreis-reutlingen.de\nTelefon: 07121 / 480 2271; 07121 / 480 4252",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Sowohl individuelle Beratung als auch Aufklärung mit Gruppen, Bei Kontaktaufnahme erfolgt eine individuelle Beratung zur Sachlage und zum Bedarf. Gemeinsam wird das Angebot passgenau definiert.",
+   "schlag": " ",
+   "kacheln": [
+    "MOBBING"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-007",
+   "name": "Schulung von Jugendgruppen",
+   "kurz": "",
+   "stichworte": "HIV, Geschlechtskrankheiten",
+   "traeger": "Beratungsstelle für sexuelle Gesundheit Landkreis Reutlingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Kontaktaufnahme per Mail sinnvoll",
+   "kontakt": "Adresse: Sankt-Wolfgang-Str. 13, 72764 Reutlingen\nE-Mail: std@kreis-reutlingen.de\nTelefon: 07121 / 480 4313\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Gesundheitsamt/Gesundheitsschutz/Angebot-der-Beratungsstelle-fuer-sexuelle-Gesundheit",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Schulungen für Jugendgruppen zum Thema \"Vorbeugen und Erkennen von Geschlechtskrankheiten\". Damit es keine Missverständnisse gibt, arbeiten wir kultursensibel und genderneutral.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-038",
+   "name": "Schwangeren- und Schwangerschaftskonfliktberatung",
+   "kurz": "",
+   "stichworte": "(ungewollte) Schwangerschaft, Konflikte und Krisen rund um Fragen von Schwangerschaft und Sexualität",
+   "traeger": "pro familia Kreisverband Tübingen/Reutlingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag, 9:00 - 12:00 Uhr und 15:00 - 17:00 Uhr, Mittwoch 9:00 - 12:00 Uhr, Donnerstag 9:00 - 12:00 Uhr, Freitag 9:00 - 11:00 Uhr",
+   "kontakt": "Adresse: Schillerstr. 16, 72764 Reutlingen\nE-Mail: reutlingen@profamilia.de\nTelefon: 07121 / 492122\nWeb: https://www.profamilia.de/angebote-vor-ort/baden-wuerttemberg/reutlingen",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Beratung zu finanziellen und praktischen Hilfen rund um Schwangerschaft und Geburt. Nach Abschluss der Beratung stellen wir die Beratungsbescheinigung aus. Alle Mitarbeitenden stehen unter Schweigepflicht.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
+   "id": "RT-037",
+   "name": "Sexuelle Bildung für Jugendliche",
+   "kurz": "",
+   "stichworte": "sexuelle Bildung",
+   "traeger": "pro familia Kreisverband Tübingen/Reutlingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Montag, 9:00 - 12:00 Uhr und 15:00 - 17:00 Uhr, Mittwoch 9:00 - 12:00 Uhr, Donnerstag 9:00 - 12:00 Uhr, Freitag 9:00 - 11:00 Uhr",
+   "kontakt": "Adresse: Schillerstr. 16, 72764 Reutlingen\nE-Mail: reutlingen@profamilia.de\nTelefon: 07121 / 492122\nWeb: https://www.profamilia.de/angebote-vor-ort/baden-wuerttemberg/reutlingen",
+   "zielgruppe": "Jugendliche und junge Erwachsene von 14-21 Jahren",
+   "text": "Körperwissen, Sexualität, Pubertät, „Erste Male“. Die Beratungsstelle steht unter Schweigepflicht. Anonyme Beratung ist auf Wunsch möglich.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ]
+  },
+  {
    "id": "staatlich-anerkannte-schwangerschafts-und-schwange",
    "name": "Staatlich anerkannte Schwangerschafts- und Schwangerschaftskonfliktberatung",
    "kurz": "",
@@ -1042,6 +2273,29 @@
    ]
   },
   {
+   "id": "DE-001",
+   "name": "Antidiskriminierungsberatung",
+   "kurz": "Einzelfallberatung für Menschen, die direkt oder indirekt von Diskriminierung betroffen sind.",
+   "stichworte": "Umgang mit Rassismus, Diskriminierung aufgrund von: Geschlecht, Behinderung, Religion, Alter, sexuelle Identität",
+   "traeger": "adis e.V.",
+   "typ": "online",
+   "gebiet": "bundesweit",
+   "zeiten": "Kontaktaufnahme per Email oder Onlineplattform",
+   "kontakt": "E-Mail: beratung@adis-ev.de\nWeb: https://adis-ev.de/beratung/antidiskriminierungsberatung",
+   "zielgruppe": "jedes Alter",
+   "text": "Themen in der Arbeit: Abwertung oder Benachteiligung mit Bezug auf ein (tatsächliches oder unterstelltes) Merkmal wie Hautfarbe, Herkunft, rassistische Zuschreibung, Sprache, Geschlecht, sexuelle Orientierung, Religion, Alter, Behinderung, Aussehen oder sozialer Status. Zuhören und Ernstnehmen, Stärkung, sich gegen Diskriminierung zu wehren. Aufklärung über Rechte, Beratung zu Handlungsmöglichkeiten, z.B. auch Übernahme von Vermittlungsgesprächen, Unterstützung bei Beschwerdebriefen. Kontaktaufnahme mit Dritten nur in Absprache.",
+   "schlag": " ",
+   "kacheln": [
+    "MOBBING",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
+  },
+  {
    "id": "bke-jugendberatung",
    "name": "bke-Jugendberatung",
    "kurz": "Online-Beratung durch Fachkräfte & moderierter Peergroup-Austausch",
@@ -1059,6 +2313,30 @@
     "MOBBING",
     "LIEBE",
     "SCHULE"
+   ],
+   "h24": false,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
+  },
+  {
+   "id": "DE-002",
+   "name": "HateAid",
+   "kurz": "Kostenfreie Beratung und Unterstützung bei digitaler Gewalt, Cybermobbing und ungewollt verbreiteten Bildern",
+   "stichworte": "Digitale Gewalt, Cybermobbing, Bildrechtsverletzungen",
+   "traeger": "HateAid gGmbH / save-me-online",
+   "typ": "online",
+   "gebiet": "bundesweit",
+   "zeiten": "Erreichbarkeit über Online-Meldeformular und Beratungstermine nach Vereinbarung",
+   "kontakt": "E-Mail: beratung@hateaid.org\nWeb: https://hateaid.org | https://www.save-me-online.de",
+   "zielgruppe": "Jugendliche, junge Erwachsene und Betroffene digitaler Gewalt (bundesweit)",
+   "text": "Kostenfreie, vertrauliche Erst- und Prozessberatung bei digitaler Gewalt, Cybermobbing, Doxing, Stalking im Netz sowie dem unbefugten Teilen intimer Bilder. Unterstützung bei der Beweissicherung, Meldung auf Plattformen und emotionaler Stabilisierung.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT",
+    "MOBBING",
+    "RECHT"
    ],
    "h24": false,
    "regional": false,
@@ -1128,6 +2406,29 @@
    "kacheln": [
     "GEWALT",
     "MOBBING"
+   ],
+   "h24": false,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ]
+  },
+  {
+   "id": "DE-003",
+   "name": "Lambda Online",
+   "kurz": "Kostenlose Peer- und Fachberatung für queere Jugendliche (LSBTIQ*)",
+   "stichworte": "Beratung queere Jugendliche, sexuelle Orientierung, Trans*, Identitätskrisen",
+   "traeger": "Jugendnetzwerk Lambda e.V.",
+   "typ": "online",
+   "gebiet": "bundesweit",
+   "zeiten": "Mailberatung: jederzeit | Chatzeiten: laut aktueller Übersicht auf der Website",
+   "kontakt": "E-Mail: beratung@lambda-online.de\nWeb: https://www.lambda-online.de",
+   "zielgruppe": "Queere Kinder, Jugendliche und junge Erwachsene bis 27 Jahre (bundesweit)",
+   "text": "Bundesweites, kostenfreies und anonymes Online-Beratungsangebot (Mail und Chat) von und für junge LSBTIQ*-Menschen zu Coming-out, sexueller Orientierung, geschlechtlicher Identität (Trans*, Nicht-Binär), Diskriminierung sowie Stress in Familie oder Schule.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
    ],
    "h24": false,
    "regional": false,
