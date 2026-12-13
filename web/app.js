@@ -1,5 +1,9 @@
 const $ = s => document.querySelector(s), app = $("#app");
-let D, lastCode = "";
+let D, lastCode = "", SEL = null;
+// Gewaehlter Ort (PLZ) wird im Browser gemerkt; nichts davon wird an einen Server gesendet
+const KEY = "wegweiser.ort";
+const lade = () => { try { const o = JSON.parse(localStorage.getItem(KEY)); return o && D.regionen[o.kreis] ? o : null; } catch (e) { return null; } };
+const merke = o => { SEL = o; try { o ? localStorage.setItem(KEY, JSON.stringify(o)) : localStorage.removeItem(KEY); } catch (e) {} };
 const tileIc = c => `<span class="plate"><svg viewBox="0 0 48 48" aria-hidden="true" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">${ICON48[c]}</svg></span>`;
 const ic = p => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 // Kachel-Symbole (gezeichnet, viewBox 48; Flaechen mit class f nehmen die Kachelfarbe an)
@@ -45,17 +49,39 @@ const badge = a => `<span class="badge ${a.typ}">${TYP[a.typ][1]}${TYP[a.typ][0]
 const TYPK = {pers:"Persönlich", online:"Online / Telefon", beides:"Persönlich + online"};
 const sbadge = a => `<span class="badge ${a.typ}">${TYP[a.typ][1]}${TYPK[a.typ]}</span>` + (a.h24 ? '<span class="badge h24">24/7</span>' : "");
 // Reihenfolge: zuerst Angebote im Landkreis, darin 24/7 zuerst, dann alphabetisch
-const ord = (a, b) => (b.regional - a.regional) || (b.h24 - a.h24) || a.name.localeCompare(b.name, "de");
+const lokal = a => D.plz ? !!SEL && a.kreise.includes(SEL.kreis) : a.regional;
+const sichtbar = () => !D.plz ? D.angebote : D.angebote.filter(a => a.kreise.includes("DE") || (SEL && a.kreise.includes(SEL.kreis)));
+const ord = (a, b) => (lokal(b) - lokal(a)) || (b.h24 - a.h24) || a.name.localeCompare(b.name, "de");
 const otile = (a, code) => `<li><a class="otile c-${code || a.kacheln[0]}" href="#/a/${a.id}">${tileIc(code || a.kacheln[0])}<strong>${esc(a.name)}</strong><span class="bd">${sbadge(a)}</span></a></li>`;
 function grid(items, code) {
-  const loc = items.filter(a => a.regional).sort(ord), oth = items.filter(a => !a.regional).sort(ord);
+  const loc = items.filter(lokal).sort(ord), oth = items.filter(a => !lokal(a)).sort(ord);
   const g = l => `<ul class="otiles">${l.map(a => otile(a, code)).join("")}</ul>`;
-  return !items.length ? "<p>Hier gibt es noch keine Angebote.</p>"
-    : loc.length && oth.length ? `<h2>Im Landkreis Tübingen</h2>${g(loc)}<h2>Überregional und online</h2>${g(oth)}` : g(loc.concat(oth));
+  const luecke = D.plz && SEL && !D.angebote.some(a => a.kreise.includes(SEL.kreis))
+    ? `<p class="note">Für ${esc(D.regionen[SEL.kreis])} liegen noch keine geprüften Angebote vor. Hier siehst du die bundesweiten Angebote.</p>` : "";
+  return luecke + (!items.length ? "<p>Hier gibt es noch keine Angebote.</p>"
+    : loc.length && oth.length ? `<h2>${D.plz ? "Bei dir vor Ort: " + esc(D.regionen[SEL.kreis]) : "Im Landkreis Tübingen"}</h2>${g(loc)}<h2>Überregional und online</h2>${g(oth)}` : g(loc.concat(oth)));
 }
-function start() {
+const PIN = '<path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/>';
+function ortBox(aendern) {
+  if (!D.plz) return "";
+  if (SEL && !aendern) return `<p class="ort">${ic(PIN)}<span><strong>${esc(SEL.plz)} ${esc(SEL.ort)}</strong> · ${esc(D.regionen[SEL.kreis])}</span><a href="#/ort">Ändern</a></p>`;
+  return `<form id="pf" class="plzbox" autocomplete="off"><label for="plz">Wo bist du? Gib deine Postleitzahl ein, dann zeige ich dir Angebote in deiner Nähe.</label>
+   <input id="plz" inputmode="numeric" pattern="[0-9]*" maxlength="5" autocomplete="postal-code" placeholder="z. B. 72074"><div id="pz" aria-live="polite"></div></form>`;
+}
+app.addEventListener("input", e => {
+  if (e.target.id !== "plz") return;
+  const v = e.target.value = e.target.value.replace(/\D/g, "").slice(0, 5), out = $("#pz"); out.innerHTML = "";
+  if (v.length < 5) return;
+  const t = D.plz[v];
+  if (!t) { out.innerHTML = '<p class="note">Diese Postleitzahl kenne ich in Baden-Württemberg nicht. Bitte prüfe die Eingabe.</p>'; return; }
+  const wahl = (ort, kreis) => { merke({plz: v, ort, kreis}); location.hash === "#/ort" ? (location.hash = "#/") : route(); };
+  if (t.length === 1) return wahl(t[0][0], t[0][1]);
+  out.innerHTML = `<p>Welcher Ort ist es?</p>` + t.map(([o, k], i) => `<button type="button" class="btn" data-i="${i}">${esc(o)} · ${esc(D.regionen[k])}</button>`).join("");
+  out.onclick = ev => { const b = ev.target.closest("button[data-i]"); if (b) wahl(...t[+b.dataset.i]); };
+});
+function start(aendern) {
   lastCode = "";
-  app.innerHTML = `<h1>Wobei brauchst du Unterstützung?</h1>
+  app.innerHTML = `<h1>Wobei brauchst du Unterstützung?</h1>${ortBox(aendern)}
    <div class="tiles">${D.kacheln.map(t => `<a class="tile ${t.code}" href="#/k/${t.code}">${tileIc(t.code)}<span>${esc(t.name)}</span></a>`).join("")}</div>`;
 }
 // Suchfeld fuer die Unterseiten (durchsucht immer alle Angebote)
@@ -70,14 +96,14 @@ function list(code) {
   lastCode = code;
   const extra = code === "SOFORT" ? '<p class="note notruf">Bei akuter Gefahr rufe den Notruf <a href="tel:112"><strong>112</strong></a> an.</p>'
     : code === "GEWALT" ? '<p class="note"><a class="btn" href="https://www.google.de" onclick="location.replace(this.href);return false">Seite schnell verlassen</a><br>Hinweis: Der Verlauf deines Browsers kann diese Seite weiterhin anzeigen.</p>' : "";
-  app.innerHTML = `<h1>${esc(t.name)}</h1>${extra}` + grid(D.angebote.filter(a => a.kacheln.includes(code)), code) + searchBox();
+  app.innerHTML = `<h1>${esc(t.name)}</h1>${ortBox()}${extra}` + grid(sichtbar().filter(a => a.kacheln.includes(code)), code) + searchBox();
 }
 const norm = s => String(s).toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ");
 // Treffer: Wortanfang; bei laengeren Woertern auch ohne die letzten 1-2 Buchstaben (Endungen wie "lesbische"); sehr kurze Woerter nur exakt
 const has = (a, x) => x.length <= 2 ? a.idx.includes(" " + x + " ") : a.idx.includes(" " + x) || (x.length >= 6 && a.idx.includes(" " + x.slice(0, -1))) || (x.length >= 7 && a.idx.includes(" " + x.slice(0, -2)));
 function search(q) {
   const w = norm(q).split(" ").filter(Boolean); lastCode = "";
-  const hit = w.length ? D.angebote.filter(a => w.every(x => has(a, x))) : [];
+  const hit = w.length ? sichtbar().filter(a => w.every(x => has(a, x))) : [];
   app.innerHTML = `<h1>Suche: „${esc(q)}“</h1>` + (hit.length ? grid(hit, "") : "<p>Dazu habe ich nichts gefunden. Probiere ein anderes Wort.</p>") + searchBox(q);
 }
 function detail(id) {
@@ -109,12 +135,14 @@ function hope(k) {
 }
 function route() {
   const [path, qs] = location.hash.slice(1).split("?"), p = new URLSearchParams(qs || ""), s = path.split("/").filter(Boolean);
-  ({k: () => list(s[1]), a: () => detail(s[1]), s: () => search(p.get("q") || "")}[s[0]] || start)();
+  ({k: () => list(s[1]), a: () => detail(s[1]), s: () => search(p.get("q") || ""), ort: () => start(true)}[s[0]] || (() => start()))();
   if (s[0] === "k" && D.kacheln.some(k => k.code === s[1])) hope(s[1]); else if (s[0] === "a" && D.angebote.some(a => a.id === s[1])) hope("offer");
   window.scrollTo(0, 0); app.focus();
 }
-fetch("data/angebote.json").then(r => r.json()).then(d => {
-  D = d; D.angebote.forEach(a => a.idx = " " + norm([a.name, a.stichworte, a.kurz, a.schlag, a.zielgruppe, a.traeger, a.gebiet, a.text, ...a.kacheln.map(c => D.kacheln.find(k => k.code === c).name)].join(" ")) + " ");
-  $("#foot").textContent = `Datenstand: ${d.erzeugt}. Alle Angaben ohne Gewähr, bitte direkt beim Angebot prüfen.`;
+Promise.all([fetch("data/angebote.json").then(r => r.json()),
+  fetch("data/plz.json").then(r => r.ok ? r.json() : null).catch(() => null)]).then(([d, plz]) => {
+  D = d; D.plz = plz; SEL = plz ? lade() : null;
+  D.angebote.forEach(a => a.idx = " " + norm([a.name, a.stichworte, a.kurz, a.schlag, a.zielgruppe, a.traeger, a.gebiet, a.text, ...a.kacheln.map(c => D.kacheln.find(k => k.code === c).name)].join(" ")) + " ");
+  $("#foot").textContent = `Datenstand: ${d.erzeugt}. Alle Angaben ohne Gewähr, bitte direkt beim Angebot prüfen.` + (plz ? " Postleitzahlen: GeoNames, CC BY 4.0." : "");
   addEventListener("hashchange", route); route();
 }).catch(() => { app.innerHTML = "<p>Die Daten konnten nicht geladen werden. Bitte lade die Seite neu.</p>"; });

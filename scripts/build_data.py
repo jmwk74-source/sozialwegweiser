@@ -5,6 +5,8 @@ from pathlib import Path
 from openpyxl import load_workbook
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from regionen import REGIONEN, BUNDESWEIT, STANDARD
 KACHELN = [("SOFORT","Ich brauche sofort Hilfe"),("PSYCHE","Mir geht es psychisch schlecht"),
  ("FAMILIE","Stress zu Hause / in der Familie"),("GEWALT","Gewalt, Missbrauch, Bedrohung"),
  ("MOBBING","Mobbing, Hass, Diskriminierung"),("LIEBE","Liebe, Sexualität, Schwangerschaft"),
@@ -32,11 +34,12 @@ def h24(g_text):
 
 zws = load_workbook(ROOT/"data/zuordnung.xlsx")["Zuordnung"]
 head = [c.value for c in zws[1]]
+gi = head.index("Gebiet (Kreisschlüssel)") if "Gebiet (Kreisschlüssel)" in head else None   # optional, von Hand gepflegt, hat Vorrang
 ks = [head.index(h) for h in ("Schlagworte (für die Suche)","Zusatz-Schlagworte (manuell)") if h in head]
 zmap = {}
 for r in zws.iter_rows(min_row=2, values_only=True):
     if r[0] is None: continue
-    zmap[int(r[0])] = {"name":r[1], "typ":r[3], "s":" ".join(str(r[j] or "") for j in ks), "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
+    zmap[int(r[0])] = {"name":r[1], "typ":r[3], "g":[x for x in re.split(r"[,; ]+", str(r[gi] or "").strip()) if x] if gi is not None else [], "s":" ".join(str(r[j] or "") for j in ks), "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
 
 ws = load_workbook(ROOT/"data/angebote.xlsx")["Übersicht"]
 out, errors, ids = [], [], set()
@@ -52,13 +55,18 @@ for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
     while i_d in ids: i_d = f"{slug(name)}-{n}"; n += 1
     ids.add(i_d)
     g = lambda x: str(x).strip() if x else ""
+    regional = bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))
+    # Gebiet: von Hand (Spalte "Gebiet (Kreisschlüssel)") hat Vorrang; sonst aus Spalte F abgeleitet
+    kreise = z["g"] or ([STANDARD] + ([BUNDESWEIT] if re.search(r"bundesweit", g(r[5]), re.I) else []) if regional else [BUNDESWEIT])
+    for k in kreise:
+        if k != BUNDESWEIT and k not in REGIONEN: errors.append(f"Zeile {i}: unbekannter Kreisschlüssel '{k}'")
     cc = c.replace("\n", " "); full = voll(c)
     kurz = anonym(cc[len(full):].lstrip(" –:-")) if cc.startswith(full) else anonym(c)
     out.append({"id":i_d, "name":full, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
       "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
       "zielgruppe":g(r[8]), "text":anonym(g(r[9])), "schlag":z["s"], "kacheln":z["k"],
       "h24": h24(g(r[6])),
-      "regional": bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))})
+      "regional": regional, "kreise": kreise})
 for a in out:
     if not a["kontakt"] and not a["zeiten"]: print(f"WARNUNG: '{a['name']}' hat weder Kontakt noch Zeiten (Spalte G/H leer)")
 if errors:
@@ -66,7 +74,7 @@ if errors:
 # Reihenfolge: 24/7 zuerst, dann regional, dann alphabetisch
 out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
 data = {"erzeugt": datetime.date.today().strftime("%d.%m.%Y"),
-        "kacheln":[{"code":c,"name":n} for c,n in KACHELN], "angebote":out}
+        "kacheln":[{"code":c,"name":n} for c,n in KACHELN], "regionen":REGIONEN, "angebote":out}
 (ROOT/"web/data").mkdir(parents=True, exist_ok=True)
 (ROOT/"web/data/angebote.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(out)} Angebote, {sum(a['h24'] for a in out)} mit 24/7, {sum(a['regional'] for a in out)} regional -> web/data/angebote.json")

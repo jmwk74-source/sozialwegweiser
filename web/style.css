@@ -98,3 +98,11 @@ dd a{word-break:break-word}
 /* Zuspruch: gross und gut sichtbar */
 .hope{display:flex;align-items:center;gap:14px;padding:18px 20px;margin:4px 0 22px;font-size:1.3rem;line-height:1.35;font-weight:700;border-left:10px solid #4fa56b;border-radius:16px}
 .hope .hi svg{width:2em;height:2em;fill:#4fa56b;stroke:#123a22;stroke-width:1.6}
+
+/* Ortswahl per Postleitzahl */
+.plzbox{margin:0 0 18px}.plzbox label{display:block;margin:0 0 8px;font-weight:600}
+.plzbox input{width:9em;flex:none;min-height:48px;font-size:1.1rem;letter-spacing:.08em}
+#pz{margin-top:8px}#pz .btn{margin:0 8px 8px 0}
+.ort{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 18px;padding:8px 14px;border:2px solid var(--line);border-radius:12px;background:var(--card)}
+.ort a{margin-left:auto;font-weight:650;color:var(--acc)}
+.ort{flex-wrap:nowrap}.ort span{flex:1;min-width:0}
