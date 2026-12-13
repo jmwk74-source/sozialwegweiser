@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Liest data/angebote.xlsx (Blatt 'Übersicht') + data/zuordnung.xlsx und schreibt web/data/angebote.json."""
-import json, re, sys, datetime
+import json, re, sys, datetime, os
 from pathlib import Path
 from openpyxl import load_workbook
 
@@ -47,7 +47,10 @@ def einlesen(ws, zmap, quelle, region=False):
     """region=True: Regionsdatei; nur Zeilen mit Pruefstatus 'freigegeben...', stabile ID aus Spalte K."""
     for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
         if not r[2]: continue
-        if region and not str(r[13] or "").strip().lower().startswith("freigegeben"): continue
+        if region:
+            st = str(r[13] or "").strip().lower()
+            # Entwuerfe nur lokal zum Testen: ENTWUERFE=1 python scripts/build_data.py (nie fuer die veroeffentlichte Version)
+            if not (st.startswith("freigegeben") or (os.environ.get("ENTWUERFE") == "1" and st.startswith("entwurf"))): continue
         c, name = str(r[2]).strip(), short(str(r[2]))
         z = zmap.get(i)
         if not z: errors.append(f"{quelle} Zeile {i}: keine Zuordnung"); continue

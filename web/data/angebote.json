@@ -94,6 +94,52 @@
  },
  "angebote": [
   {
+   "id": "UL-004",
+   "name": "Frauenberatungsstelle und Frauenhaus Ulm (Frauen helfen Frauen e.V.)",
+   "kurz": "",
+   "stichworte": "Häusliche Gewalt, sexualisierte Gewalt, Frauenhaus",
+   "traeger": "Frauen helfen Frauen e.V.",
+   "typ": "beides",
+   "gebiet": "Ulm",
+   "zeiten": "Telefonische Beratung und Anmeldung. Der Flyer nennt außerdem eine Erreichbarkeit nachts, an Feiertagen und am Wochenende (rund um die Uhr, kostenlos, vertraulich); die dazugehörige Nummer war im Auszug nicht lesbar – bitte prüfen",
+   "kontakt": "Frauenberatungsstelle, Olgastraße 143, 89073 Ulm\nTel.: 0731 61 99 06\nMail: info@fhf-ulm.de\nwww.fhf-ulm.de",
+   "zielgruppe": "Erwachsene Frauen mit häuslicher oder sexualisierter Gewalt (Frauenhaus: Frauen mit Kindern); laut Frauenhaus-Verband bei sexualisierter Gewalt junge Frauen ab 16",
+   "text": "Beratung, Begleitung und Information für Frauen mit häuslicher oder sexualisierter Gewalt; im Notfall Schutz im Frauenhaus (Adresse des Frauenhauses nicht öffentlich).",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "08111-001",
+   "name": "Notaufnahmebereich des Jugendamts Stuttgart (24-Stunden-Hotline)",
+   "kurz": "Rund um die Uhr geöffneter Notaufnahmebereich für Kinder, Jugendliche und Familien in Krisen; Anlaufstelle in Notsituationen.",
+   "stichworte": "Krise, Notsituation, Gewalt, Konflikt zu Hause",
+   "traeger": "Landeshauptstadt Stuttgart, Jugendamt",
+   "typ": "online",
+   "gebiet": "Stuttgart",
+   "zeiten": "Rund um die Uhr (24/7) erreichbar",
+   "kontakt": "Tel.: 0711 216-89438 (24-Stunden-Hotline)",
+   "zielgruppe": "Kinder, Jugendliche und Familien in Krisen",
+   "text": "Rund um die Uhr geöffneter Notaufnahmebereich für Kinder, Jugendliche und Familien in Krisen; Anlaufstelle in Notsituationen.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
    "id": "soziales-hilfetelefon-im-landkreis-tuebingen-24-7-",
    "name": "Soziales Hilfetelefon im Landkreis Tübingen (24/7-Vermittlung)",
    "kurz": "",
@@ -115,6 +161,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "UL-005",
+   "name": "Vertrauliche Spurensicherung nach sexueller Gewalt (Universitätsfrauenklinik Ulm)",
+   "kurz": "",
+   "stichworte": "Sexualisierte Gewalt, Spurensicherung, Soforthilfe",
+   "traeger": "Universitätsfrauenklinik Ulm",
+   "typ": "beides",
+   "gebiet": "Ulm (laut Flyer unabhängig vom Wohnort)",
+   "zeiten": "Rund um die Uhr (24 h)",
+   "kontakt": "Universitätsfrauenklinik, Prittwitzstraße 43, 89075 Ulm\nTel.: 0731 500 58688 (Zentrale Notaufnahme)\nwww.soforthilfe-nach-vergewaltigung.de",
+   "zielgruppe": "Opfer sexueller Gewalt, die (zunächst) keine Anzeige erstatten möchten, bis zu drei Tage nach der Tat; Altersgrenze nicht angegeben",
+   "text": "Vertrauliche Spurensicherung ohne Anzeige; es gilt die ärztliche Schweigepflicht. Informationen unter soforthilfe-nach-vergewaltigung.de.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "GEWALT"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08421"
    ]
   },
   {
@@ -480,6 +549,28 @@
    ]
   },
   {
+   "id": "08115-006",
+   "name": "Amila, Beratungsstelle bei häuslicher Gewalt (Frauen helfen Frauen e.V. Kreis Böblingen)",
+   "kurz": "Beratungsstelle bei häuslicher Gewalt. Frauen- und Kinderschutzhaus in Herrenberg laut Stuttgarter Zeitung erst ab Ende 2027.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Frauen helfen Frauen e.V. Kreis Böblingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Stuttgarter Straße 17, 71032 Böblingen\nTel.: 07031 632808",
+   "zielgruppe": "Frauen (häusliche Gewalt)",
+   "text": "Beratungsstelle bei häuslicher Gewalt. Frauen- und Kinderschutzhaus in Herrenberg laut Stuttgarter Zeitung erst ab Ende 2027.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
    "id": "anlaufstelle-sexualisierte-gewalt-maennerberatung",
    "name": "Anlaufstelle sexualisierte Gewalt & Männerberatung",
    "kurz": "",
@@ -521,6 +612,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08115-011",
+   "name": "Arbeitskreis Leben Böblingen und Leonberg (Suizidprävention)",
+   "kurz": "Beratung in Lebenskrisen und bei Suizidgedanken (laut Wegweiser Psychiatrie).",
+   "stichworte": "Suizid, Krise",
+   "traeger": "Arbeitskreis Leben Böblingen e.V. / Leonberg e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Kontakt in der Quelle nicht enthalten",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben",
+   "text": "Beratung in Lebenskrisen und bei Suizidgedanken (laut Wegweiser Psychiatrie).",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
    ]
   },
   {
@@ -1023,6 +1137,28 @@
    ]
   },
   {
+   "id": "08116-005",
+   "name": "Beratungsstelle Sucht und Prävention des Landkreises Esslingen (inkl. Jugend- und Drogenberatung)",
+   "kurz": "Psychosoziale Beratungsstelle für legale und illegale Suchtmittel, Medien- und Glücksspielsucht; hervorgegangen aus Jugend- und Drogenberatung.",
+   "stichworte": "Sucht, Drogen, Alkohol, Medien",
+   "traeger": "Landkreis Esslingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Termine nach Vereinbarung (laut Flyer: 'Information und Terminvereinbarung')",
+   "kontakt": "Tel.: 0711 3902-48480\nMail: info@suchtundpraevention-es.de\nStandorte: Nürtingen, Kirchstraße 17; Esslingen, Wehrneckarstraße 2; Kirchheim unter Teck, Marktstraße 48\nwww.suchtundpraevention-es.de",
+   "zielgruppe": "Jugendliche, junge Erwachsene, Erwachsene, Angehörige",
+   "text": "Psychosoziale Beratungsstelle für legale und illegale Suchtmittel, Medien- und Glücksspielsucht; hervorgegangen aus Jugend- und Drogenberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
    "id": "beratungsstelle-und-interventionsstelle-haeusliche",
    "name": "Beratungsstelle und Interventionsstelle Häusliche Gewalt & Autonomes Frauenhaus",
    "kurz": "",
@@ -1042,6 +1178,75 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "UL-012",
+   "name": "Beratungsstelle zu Transsexualität, Transgender und Intersexualität (Netzwerk LSBTTIQ BW) in Ulm",
+   "kurz": "",
+   "stichworte": "Transsexualität, Transgender, Intersexualität, Beratung",
+   "traeger": "Netzwerk LSBTTIQ Baden-Württemberg",
+   "typ": "beides",
+   "gebiet": "Ulm (laut Quelle)",
+   "zeiten": "Zeiten nicht angegeben",
+   "kontakt": "Furttenbachstraße 14, 89077 Ulm\nTel.: 0731 37 880 406\nMobil: 0152 55 992 731\nMail: beratung-tti@netzwerk-lsbttiq.net",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Beratungsstelle für trans*, inter* und nicht-binäre Menschen.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "08111-003",
+   "name": "Beratungszentren Jugend und Familie des Jugendamts Stuttgart",
+   "kurz": "Elf Beratungszentren: täglich offene Beratung zur Klärung persönlicher Anliegen, Sozial- und Lebensberatung, Jugendberatung, Jugendhilfe im Strafverfahren, Trennungs- und Scheidungsberatung. Beratung kostenfrei, vertraulich, auf Wunsch anonym. Online-Beratung der bke: www.bke-jugendberatung.de (ab 14 Jahren).",
+   "stichworte": "Familienkonflikte, Jugendberatung, Strafverfahren, Trennung",
+   "traeger": "Landeshauptstadt Stuttgart, Jugendamt",
+   "typ": "beides",
+   "gebiet": "Stuttgart (nach Wohnort-Bezirk)",
+   "zeiten": "Täglich offene Beratung; Zeiten je Zentrum (z. B. BZ Wangen Mo–Do 9–16 Uhr). Genaue Zeiten je Zentrum prüfen",
+   "kontakt": "Jugendamt zentral: Wilhelmstraße 3, 70182 Stuttgart, Tel.: 0711 216-55555, poststelle.jugendamt@stuttgart.de\nBZ Mitte: Wilhelmstraße 3, Tel.: 0711 216-57447, poststelle.51bzmitte@stuttgart.de\nBZ Ost: Schönbühlstraße 65, Tel.: 0711 216-57841, jugendamt.bz-ost@stuttgart.de\nBZ Süd: Jella-Lepman-Straße 3, Tel.: 0711 216-57806, jugendamt.bz-sued@stuttgart.de\nBZ West: Bebelstraße 22, Tel.: 0711 216-57666, jugendamt.bz-west@stuttgart.de\nBZ Bad Cannstatt: Daimlerstraße 75, Tel.: 0711 216-96855, jugendamt.bz-cannstatt@stuttgart.de\nBZ Feuerbach/Weilimdorf: Kärntner Straße 16, Tel.: 0711 216-98414, jugendamt.bz-weil-feu@stuttgart.de\nBZ Möhringen: Vaihinger Straße 49, Tel.: 0711 216-96907, jugendamt.bz-moehringen@stuttgart.de\nBZ Vaihingen: Industriestraße 3, Tel.: 0711 216-59293\nBZ Wangen (Hedelfingen, Ober-/Untertürkheim, Wangen): Inselstraße 3, Tel.: 0711 216-57678\nBZ Mühlhausen/Münster/Hallschlag: Am Römerkastell 73\nBZ Zuffenhausen/Stammheim: Burgunderstraße 5\nwww.stuttgart.de/buergerinnen-und-buerger/familie/familienberatung/beratungszentren-jugend-und-familie",
+   "zielgruppe": "Jugendliche, Erwachsene, Familien in Stuttgart",
+   "text": "Elf Beratungszentren: täglich offene Beratung zur Klärung persönlicher Anliegen, Sozial- und Lebensberatung, Jugendberatung, Jugendhilfe im Strafverfahren, Trennungs- und Scheidungsberatung. Beratung kostenfrei, vertraulich, auf Wunsch anonym. Online-Beratung der bke: www.bke-jugendberatung.de (ab 14 Jahren).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "UL-014",
+   "name": "Berufsberatung der Agentur für Arbeit Ulm",
+   "kurz": "",
+   "stichworte": "Berufsberatung vor dem Erwerbsleben, Ausbildungssuche",
+   "traeger": "Agentur für Arbeit Ulm",
+   "typ": "beides",
+   "gebiet": "Ulm (Agentur für Arbeit Ulm)",
+   "zeiten": "Zeiten nicht übernommen",
+   "kontakt": "Tel.: 0800 4 5555 00 (bundesweit, kostenfrei)\nwww.arbeitsagentur.de/vor-ort/ulm/berufsberatung-vor-dem-erwerbsleben",
+   "zielgruppe": "Jugendliche und junge Erwachsene bei Berufswahl und Ausbildungssuche",
+   "text": "Berufsberatung vor dem Erwerbsleben; das BiZ Ulm informiert zu Ausbildung, Studium und Bewerbung.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
    ]
   },
   {
@@ -1089,6 +1294,29 @@
    ]
   },
   {
+   "id": "08111-016",
+   "name": "Caritas Stuttgart, Psychologische und soziale Beratungsstelle",
+   "kurz": "Allgemeine Lebensberatung, Erziehungs- und Familienberatung, Trennungs- und Scheidungsberatung (laut Jugendamts-Übersicht 2024). Ein weiterer Eintrag in der Übersicht nennt Erwachsene bis 26 Jahre (Träger unklar).",
+   "stichworte": "Familie, Erziehung, Lebensberatung",
+   "traeger": "Caritasverband für Stuttgart e.V.",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "Süd: Fangelsbachstraße 19A, Tel.: 0711 601703-0, beratung@caritas-stuttgart.de\nBad Cannstatt: Heinrich-Ebner-Straße 1, Tel.: 0711 9334106-11, Pb-cannstatt@caritas-stuttgart.de\nwww.caritas-stuttgart.de/beratungsstelle",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Allgemeine Lebensberatung, Erziehungs- und Familienberatung, Trennungs- und Scheidungsberatung (laut Jugendamts-Übersicht 2024). Ein weiterer Eintrag in der Übersicht nennt Erwachsene bis 26 Jahre (Träger unklar).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
    "id": "direx-fex",
    "name": "DIREX & FEX",
    "kurz": "Ausstiegs-/Distanzierungsberatung (Jugendliche) & Fallberatung (Fachkräfte)",
@@ -1108,6 +1336,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08111-015",
+   "name": "Evangelische Psychologische Beratungsstelle Stuttgart (West und Degerloch)",
+   "kurz": "Allgemeine Lebensberatung, Erziehungs- und Familienberatung, Trennungs- und Scheidungsberatung (laut Jugendamts-Übersicht 2024).",
+   "stichworte": "Familie, Erziehung, Lebensberatung",
+   "traeger": "Evangelischer Kirchenkreis Stuttgart",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "West: Augustenstraße 39b, Tel.: 0711 669590, info@beratungsstelle-stuttgart.de\nDegerloch: Löwenstraße 115, Tel.: 0711 7657151, degerloch@beratungsstelle-stuttgart.de\nwww.beratungsstelle-stuttgart.de",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Allgemeine Lebensberatung, Erziehungs- und Familienberatung, Trennungs- und Scheidungsberatung (laut Jugendamts-Übersicht 2024).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
    ]
   },
   {
@@ -1181,6 +1432,118 @@
    ]
   },
   {
+   "id": "08111-013",
+   "name": "Fetz e.V., Frauenberatung (u. a. für lesbische, bisexuelle, trans und queere Frauen* und Mädchen*)",
+   "kurz": "Allgemeine psychologische Beratung, Beratung und Informationen nach Vergewaltigung und sexuellen Übergriffen sowie Beratung für lesbische, bisexuelle, trans und queere Frauen* und Mädchen*.",
+   "stichworte": "Sexualisierte Gewalt, queer, psychologische Beratung",
+   "traeger": "Fetz e.V.",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "www.frauenberatung-fetz.de (Telefon in der Quelle nicht enthalten)",
+   "zielgruppe": "Frauen* und Mädchen*",
+   "text": "Allgemeine psychologische Beratung, Beratung und Informationen nach Vergewaltigung und sexuellen Übergriffen sowie Beratung für lesbische, bisexuelle, trans und queere Frauen* und Mädchen*.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "GEWALT",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08111-006",
+   "name": "Frauen helfen Frauen e.V. Stuttgart, Beratung und Autonomes Frauenhaus",
+   "kurz": "Beratung und Information für Frauen; Autonomes Frauenhaus mit Schutz und sicherer Unterkunft. Hinweis in der Quelle: Krisen- und Notfalldienst Stuttgart (bis 24 Uhr) 0711 6465120; Hilfetelefon Gewalt gegen Frauen 116 016.",
+   "stichworte": "Häusliche Gewalt, Frauenhaus",
+   "traeger": "Frauen helfen Frauen e.V. Stuttgart",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Römerstraße 30, 70180 Stuttgart\nTel.: 0711 649 45 50\nMail: bif@fhf-stuttgart.de\nwww.fhf-stuttgart.de\nOnline-Beratung: fhf-stuttgart.beranet.info",
+   "zielgruppe": "Frauen, die Gewalt erlebt haben (Autonomes Frauenhaus: unabhängig von Alter, Nationalität, Konfession)",
+   "text": "Beratung und Information für Frauen; Autonomes Frauenhaus mit Schutz und sicherer Unterkunft. Hinweis in der Quelle: Krisen- und Notfalldienst Stuttgart (bis 24 Uhr) 0711 6465120; Hilfetelefon Gewalt gegen Frauen 116 016.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08116-008",
+   "name": "Frauen helfen Frauen Esslingen e.V., Beratungsstelle und Frauenhaus",
+   "kurz": "Beratungsstelle für Frauen und Frauenhaus.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Frauen helfen Frauen Esslingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Beratungsstelle: Franziskanergasse 3, 73728 Esslingen, Tel.: 0711 357212, frauenberatung@frauenhelfenfrauen-es.de\nFrauenhaus: Tel.: 0711 371041\nwww.frauenhelfenfrauen-es.de",
+   "zielgruppe": "Frauen mit Gewalterfahrung, Kinder im Frauenhaus",
+   "text": "Beratungsstelle für Frauen und Frauenhaus.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08116-009",
+   "name": "Frauen helfen Frauen Filder e.V., Beratungsstelle für Frauen mit Gewalterfahrungen",
+   "kurz": "Beratung für Frauen mit Gewalterfahrungen.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Frauen helfen Frauen Filder e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen (Filder)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tübinger Straße 7, 70794 Filderstadt\nTel.: 0711 7949414\nMail: beratung@frauenhelfenfrauenfilder.de\nwww.frauenhelfenfrauenfilder.de",
+   "zielgruppe": "Frauen",
+   "text": "Beratung für Frauen mit Gewalterfahrungen.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08111-005",
+   "name": "FrauenFanal, Beratungsstelle bei häuslicher Gewalt und Stalking (Stadt Stuttgart)",
+   "kurz": "Beratung bei häuslicher Gewalt und Stalking, auch bei Trennung, Frauenhaus-Fragen und Lebenskrisen.",
+   "stichworte": "Häusliche Gewalt, Stalking",
+   "traeger": "Landeshauptstadt Stuttgart, Amt für Soziales und Teilhabe",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten in der Quelle teilweise lesbar (z. B. Mi 9–12:30, Do 13–15:30, Fr 9–12:30) – prüfen",
+   "kontakt": "Senefelderstraße 73, 70176 Stuttgart\nTel.: 0711 4800212\nMail: frauenberatung@stuttgart.de\nwww.stuttgart.de/frauenberatung-frauenfanal\nAnonyme Online-Beratung: www.stuttgart.de/frauenberatung",
+   "zielgruppe": "Frauen (auch Angehörige, Unterstützer*innen, Fachkräfte); Altersgrenze nicht angegeben",
+   "text": "Beratung bei häuslicher Gewalt und Stalking, auch bei Trennung, Frauenhaus-Fragen und Lebenskrisen.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
    "id": "RT-047",
    "name": "Frühstückstreff für junge Mütter und Väter",
    "kurz": "",
@@ -1201,6 +1564,29 @@
    "regional": true,
    "kreise": [
     "08415"
+   ]
+  },
+  {
+   "id": "08111-008",
+   "name": "Gewaltambulanz Stuttgart (Spurensicherung)",
+   "kurz": "Die Stadtseite 'Hilfe bei Gewalt' verweist auf die Gewaltambulanz Stuttgart für die Spurensicherung. Details (Telefon, Zeiten, Altersgrenzen) fehlen im Auszug.",
+   "stichworte": "Gewalt, Spurensicherung",
+   "traeger": "Stadt Stuttgart (Hilfe bei Gewalt)",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten und Nummer in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Informationen: www.stuttgart.de/gewaltschutz",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Die Stadtseite 'Hilfe bei Gewalt' verweist auf die Gewaltambulanz Stuttgart für die Spurensicherung. Details (Telefon, Zeiten, Altersgrenzen) fehlen im Auszug.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
    ]
   },
   {
@@ -1245,6 +1631,29 @@
    "regional": true,
    "kreise": [
     "08415"
+   ]
+  },
+  {
+   "id": "08116-006",
+   "name": "HaLT, Hart am LimiT (Alkoholprävention und Sofortintervention, Landkreis Esslingen)",
+   "kurz": "Sofortintervention und Risiko-Check nach Alkoholvergiftung oder riskantem Konsum, Elternabende, Workshops.",
+   "stichworte": "Alkohol, Rausch",
+   "traeger": "Landkreis Esslingen, Beratungsstelle Sucht und Prävention",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0711 3902-48480\nMail: info@suchtundpraevention-es.de",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene bis 21 Jahre mit riskantem Alkoholkonsum; Eltern",
+   "text": "Sofortintervention und Risiko-Check nach Alkoholvergiftung oder riskantem Konsum, Elternabende, Workshops.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
    ]
   },
   {
@@ -1434,6 +1843,30 @@
    ]
   },
   {
+   "id": "UL-001",
+   "name": "Jugendberatungsstelle der Stadt Ulm",
+   "kurz": "Beratung für junge Menschen",
+   "stichworte": "Streit in der Familie, Beziehungsprobleme, Schulprobleme, Antriebslosigkeit, Konzentrationsschwierigkeiten, Aggressionen, Essstörungen",
+   "traeger": "Stadt Ulm",
+   "typ": "beides",
+   "gebiet": "Stadt Ulm (Zuständigkeit nicht ausdrücklich belegt)",
+   "zeiten": "Sekretariat (telefonisch und persönlich): Di 9–12 & 14–17 Uhr, Mi 13–17 Uhr, Fr 9–14 Uhr; außerhalb Anrufbeantworter. Beratungstermine Mo–Fr nach Vereinbarung, auch Abendtermine und Termine für Soforthilfen bei akuten Problemen; kostenfrei",
+   "kontakt": "Herrenkellergasse 1, 89073 Ulm\nTel.: 0731 161-5450\nMail: jbs@ulm.de\nwww.jugendberatung.ulm.de\nwww.jbs-online.de",
+   "zielgruppe": "Jugendliche und junge Erwachsene, laut Uni-Ulm-Liste 14–17 Jahre; bei Minderjährigen Beratung auch ohne Einverständnis der Eltern",
+   "text": "Städtische Beratungsstelle (gegründet 1973) mit Sozialpädagog*innen und Psycholog*innen. Themen u. a. Antriebslosigkeit, Konzentrationsschwierigkeiten, Streit in der Familie, Beziehungsprobleme, Schulprobleme, Aggressionen, Essstörungen. Seit 2023 auch Beratung bei psychischem Trauma.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
    "id": "jugendberufsagentur-tuebingen-jubatue-berufsberatu",
    "name": "Jugendberufsagentur Tübingen (jubaTÜ) & Berufsberatung Agentur für Arbeit",
    "kurz": "",
@@ -1453,6 +1886,28 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08115-003",
+   "name": "Jugendgerichtshilfe des Landratsamts Böblingen",
+   "kurz": "Beratung und Begleitung von Jugendlichen im Strafverfahren; Sozialpädagoginnen und Sozialarbeiter des Amts für Jugend ('keine Ankläger und keine Verteidiger').",
+   "stichworte": "Strafverfahren, Jugendgericht",
+   "traeger": "Landratsamt Böblingen, Amt für Jugend",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Landratsamt Böblingen, Parkstraße 16, Gebäude C (Eingang Steinbeisstraße), 71034 Böblingen\nTel.: 07031 663-1388\nMail: jgh@lrabb.de",
+   "zielgruppe": "Jugendliche im Strafverfahren",
+   "text": "Beratung und Begleitung von Jugendlichen im Strafverfahren; Sozialpädagoginnen und Sozialarbeiter des Amts für Jugend ('keine Ankläger und keine Verteidiger').",
+   "schlag": " ",
+   "kacheln": [
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
    ]
   },
   {
@@ -1521,6 +1976,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "UL-011",
+   "name": "Jugendmigrationsdienst (JMD) Ulm",
+   "kurz": "IN VIA",
+   "stichworte": "Integration, Jugendmigrationsdienst",
+   "traeger": "IN VIA (Jugendmigrationsdienst)",
+   "typ": "beides",
+   "gebiet": "Ulm",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Wengengasse 15, 89073 Ulm\nTel.: 0731 38852221\nMail: jmd.ulm@invia-drs.de",
+   "zielgruppe": "Zielgruppe nicht in der Ulmer Quelle angegeben",
+   "text": "Jugendmigrationsdienst in der Liste der Beratungsstellen der Stadt Ulm.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
    ]
   },
   {
@@ -1661,6 +2139,73 @@
    ]
   },
   {
+   "id": "UL-002",
+   "name": "Kinder-/Jugendnotruf des Kinderschutzbundes Ulm/Neu-Ulm",
+   "kurz": "",
+   "stichworte": "Gewalt, Notruftelefon, Kinder und Jugendliche mit Gewalterfahrung",
+   "traeger": "Kinderschutzbund Ulm/Neu-Ulm e.V.",
+   "typ": "beides",
+   "gebiet": "Ulm / Neu-Ulm (laut Vereinsname)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0731 280 42\nMail: info@kinderschutzbund-ulm.de\nwww.kinderschutzbund-ulm.de",
+   "zielgruppe": "Kinder und Jugendliche, Familien, Fachkräfte",
+   "text": "Notruftelefon und Anlaufstelle für Kinder und Jugendliche, die Gewalt erfahren haben. Beratung von Kindern, Familien und Fachkräften. Der Kinderschutzbund Ulm betreibt laut Uni-Ulm-Liste auch eine psychologische Beratungsstelle.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "UL-003",
+   "name": "Kinderschutzstelle der Stadt Ulm",
+   "kurz": "",
+   "stichworte": "Kindeswohlgefährdung, Verdacht auf Gefährdung melden",
+   "traeger": "Stadt Ulm",
+   "typ": "online",
+   "gebiet": "Stadt Ulm",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0731 161-6161",
+   "zielgruppe": "Privatpersonen und Institutionen bei Verdacht auf Kindeswohlgefährdung",
+   "text": "Beratung bei Verdacht auf Kindeswohlgefährdung für Privatpersonen und Institutionen.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "UL-013",
+   "name": "Klinik für Kinder- und Jugendpsychiatrie/Psychotherapie, Universitätsklinikum Ulm",
+   "kurz": "",
+   "stichworte": "Kinder- und Jugendpsychiatrie, Psychotherapie",
+   "traeger": "Universitätsklinikum Ulm",
+   "typ": "beides",
+   "gebiet": "Ulm",
+   "zeiten": "Sprechstunden: Details auf der Klinikseite (nicht übernommen)",
+   "kontakt": "Krankenhausweg 3, 89075 Ulm\nTel.: 0731 500-61636\nwww.uniklinik-ulm.de",
+   "zielgruppe": "Kinder und Jugendliche (Altersgrenzen nicht übernommen)",
+   "text": "Ambulanz und Klinik für Kinder- und Jugendpsychiatrie; die Klinik gehört zum Universitätsklinikum Ulm.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
    "id": "kommunale-suchtbeauftragte-suchthilfe-netzwerk-lan",
    "name": "Kommunale Suchtbeauftragte & Suchthilfe-Netzwerk Landkreis Tübingen",
    "kurz": "",
@@ -1724,6 +2269,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08111-002",
+   "name": "Krisen- und Notfalldienst der eva (KND Stuttgart)",
+   "kurz": "Krisen- und Notfalldienst; kein 24-Stunden-Dienst, Nacht nicht abgedeckt.",
+   "stichworte": "Krise, Notfall, psychische Krise",
+   "traeger": "Evangelische Gesellschaft Stuttgart (eva)",
+   "typ": "online",
+   "gebiet": "Stuttgart",
+   "zeiten": "Mo–Fr 16–24 Uhr, Wochenenden und Feiertage 12–24 Uhr",
+   "kontakt": "Tel.: 0711 6465120",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben (Seite des Jugendamts verweist darauf)",
+   "text": "Krisen- und Notfalldienst; kein 24-Stunden-Dienst, Nacht nicht abgedeckt.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
    ]
   },
   {
@@ -1913,6 +2481,51 @@
    ]
   },
   {
+   "id": "UL-010",
+   "name": "Mobile Jugendarbeit der Stadt Ulm",
+   "kurz": "",
+   "stichworte": "Wohnungslosigkeit junger Menschen, benachteiligte junge Menschen, aufsuchende Arbeit",
+   "traeger": "Stadt Ulm",
+   "typ": "pers",
+   "gebiet": "Stadt Ulm",
+   "zeiten": "Kontaktzeiten nicht gefunden",
+   "kontakt": "Kontaktdaten nicht gefunden",
+   "zielgruppe": "Sozial benachteiligte und ausgegrenzte junge Menschen",
+   "text": "Jugendsozialarbeit nach § 13 SGB VIII und Jugendarbeit nach § 11 SGB VIII, regelmäßig aufsuchend im öffentlichen Raum. Schwerpunkt 2023: Wohnungslosigkeit junger Menschen. Laut Stellenausschreibung gibt es eine Notschlafstelle für junge wohnungslose Erwachsene.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "08111-010",
+   "name": "Mädchen.Sucht.Auswege, Suchtberatung und Prävention für Mädchen (LAGAYA e.V.)",
+   "kurz": "Flexible Suchtberatung und Prävention für Mädchen.",
+   "stichworte": "Sucht, Mädchen",
+   "traeger": "LAGAYA – Verein zur Hilfe suchtmittelabhängiger Frauen e.V.",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "Informationen: stuttgart.de/microsite/frauennetz (Mädchen.Sucht.Auswege)",
+   "zielgruppe": "Mädchen und junge Frauen (laut Angebotsname)",
+   "text": "Flexible Suchtberatung und Prävention für Mädchen.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
    "id": "ombudschaft-jugendhilfe-baden-wuerttemberg-regiona",
    "name": "Ombudschaft Jugendhilfe Baden-Württemberg (Regionalzuständigkeit LK Tübingen)",
    "kurz": "",
@@ -1954,6 +2567,29 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08116-010",
+   "name": "pro familia Kreisverband Esslingen",
+   "kurz": "Beratung, Information und sozialpädagogische Unterstützung zu Sexualität, Beziehungen und Familienplanung; Verhütung, Schwangerschaft, Partnerschaft; ärztliche Angebote.",
+   "stichworte": "Sexualität, Verhütung, Schwangerschaft",
+   "traeger": "pro familia Kreisverband Esslingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 07021 36 97",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Beratung, Information und sozialpädagogische Unterstützung zu Sexualität, Beziehungen und Familienplanung; Verhütung, Schwangerschaft, Partnerschaft; ärztliche Angebote.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
    ]
   },
   {
@@ -2024,6 +2660,29 @@
    ]
   },
   {
+   "id": "08116-011",
+   "name": "Psychologische Beratung des Kreisdiakonieverbands Esslingen",
+   "kurz": "Psychologische Beratung, in der Regel kostenfrei zugänglich.",
+   "stichworte": "Psychische Gesundheit, Einsamkeit",
+   "traeger": "Kreisdiakonieverband Esslingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Mail: pbs.es@kdv-es.de",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben; Zeitungsartikel nennt Jugendliche mit Einsamkeit",
+   "text": "Psychologische Beratung, in der Regel kostenfrei zugänglich.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
    "id": "psychologische-beratungsstelle-brueckenstrasse-mit",
    "name": "Psychologische Beratungsstelle Brückenstraße (mit Außenstelle Rottenburg)",
    "kurz": "",
@@ -2044,6 +2703,122 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "UL-007",
+   "name": "Psychologische Beratungsstelle des Evangelischen Diakonieverbands Ulm/Alb-Donau",
+   "kurz": "",
+   "stichworte": "Erziehungs-, Familien- und Jugendberatung, Lebensberatung",
+   "traeger": "Ev. Diakonieverband Ulm/Alb-Donau",
+   "typ": "pers",
+   "gebiet": "Ulm (Außenstelle Blaubeuren)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Grüner Hof 3, 89073 Ulm\nTel.: 0731 1538-400\nMail: PsychBeratungsstelle@kirche-diakonie-ulm.de\nwww.diakonie-ulm.de/psychol-beratung",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben",
+   "text": "Integrierte Beratungsstelle für Erziehungs-, Familien- und Jugendberatung sowie Lebensberatung (laut Stellenausschreibung, Text abgeschnitten); Außenstelle in Blaubeuren.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "08116-001",
+   "name": "Psychologische Beratungsstelle für Familie und Jugend Esslingen (Landkreis Esslingen)",
+   "kurz": "Beratung bei Erziehungs- und Familienfragen, Krisen und Entwicklungsfragen; kostenlos, anonym möglich; mit Beratung für Schwangere und junge Eltern; bke-Gütesiegel (Konzeption).",
+   "stichworte": "Familie, Erziehung, Jugend, Krise",
+   "traeger": "Landkreis Esslingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Mo–Mi 9–16 Uhr, Do 9–18 Uhr, Fr 9–12 Uhr (hilfe-portal-missbrauch.de)",
+   "kontakt": "Pulverwiesen 11, 73726 Esslingen am Neckar\nTel.: 0711 3902-42671\nMail: psychoes@lra-es.de\nwww.psychologische-beratung-esslingen.de",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene von 0 bis 21 Jahren und deren Eltern; Fachkräfte",
+   "text": "Beratung bei Erziehungs- und Familienfragen, Krisen und Entwicklungsfragen; kostenlos, anonym möglich; mit Beratung für Schwangere und junge Eltern; bke-Gütesiegel (Konzeption).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08116-002",
+   "name": "Psychologische Beratungsstelle für Familie und Jugend Nürtingen (Landkreis Esslingen)",
+   "kurz": "Psychologische Beratung für Familie und Jugend; Mitwirkung an der bke-Onlineberatung für Jugendliche und Eltern.",
+   "stichworte": "Familie, Jugend, Krise",
+   "traeger": "Landkreis Esslingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Mo–Mi 13:30–16 Uhr, Do 13:30–18 Uhr; offene Sprechstunde Do 17–18 Uhr (Anmeldung empfohlen) oder jederzeit per E-Mail (Flyer 2017/2023)",
+   "kontakt": "Am Obertor 29, 72622 Nürtingen\nTel.: 0711 3902-42828\nMail: psychont@lra-es.de\nOnline: www.bke-beratung.de",
+   "zielgruppe": "Eltern, werdende Eltern, Kinder, Jugendliche und junge Erwachsene",
+   "text": "Psychologische Beratung für Familie und Jugend; Mitwirkung an der bke-Onlineberatung für Jugendliche und Eltern.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08115-001",
+   "name": "Psychologische Beratungsstelle für Jugend- und Familienberatung, Ehe-, Paar- und Lebensberatung (Landkreis Böblingen)",
+   "kurz": "Einzel-, Familien- und Paarberatung, auch Telefon- und Onlineberatung; vier Standorte. Kostenfrei.",
+   "stichworte": "Familie, Jugend, Beziehung, Krise",
+   "traeger": "Landkreis Böblingen, Evangelische und Katholische Kirche",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Flyer: Mo–Mi 13:30–16:30 Uhr, Do 13:30–18:00 Uhr (Zuordnung im Auszug unklar); Böblingen laut hilfe-portal-missbrauch.de: Mo–Fr 8–17 Uhr",
+   "kontakt": "Böblingen: Calwer Straße 7, 71034 Böblingen, Tel.: 07031 223083, beratungsstelle-boeblingen@lrabb.de\nHerrenberg: Tübinger Straße 48, 71083 Herrenberg, Tel.: 07031 663-2420, beratungsstelle-herrenberg@lrabb.de\nLeonberg: Rutesheimer Straße 50/1, 71229 Leonberg, Tel.: 07031 663-4120, beratungsstelle-leonberg@lrabb.de\nSindelfingen: Corbeil-Essonnes-Platz 10, 71063 Sindelfingen, Tel.: 07031 663-4100, beratungsstelle-sindelfingen@lrabb.de\nOnline-Anmeldung: www.lrabb.de",
+   "zielgruppe": "Alle Ratsuchenden unabhängig von Alter; Jugendliche, Eltern, Paare",
+   "text": "Einzel-, Familien- und Paarberatung, auch Telefon- und Onlineberatung; vier Standorte. Kostenfrei.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "UL-006",
+   "name": "Psychosoziale Beratungsstelle der Drogenhilfe Ulm/Alb-Donau e.V.",
+   "kurz": "",
+   "stichworte": "Illegale Drogen, Cannabis, junge Konsumierende, Medien- und Onlineabhängigkeit",
+   "traeger": "Drogenhilfe Ulm/Alb-Donau e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Ulm und Alb-Donau-Kreis",
+   "zeiten": "Telefonisch Mo 9–12 Uhr; offene Sprechstunde Do 14–18 Uhr; Beratungstermine nach Vereinbarung (Jahresberichte 2023/2024; bitte aktuell prüfen)",
+   "kontakt": "Radgasse 3, 89073 Ulm\nTel.: 0731 92 60 93 0\nMail: beratung@drogenhilfe-ulm-alb-donau.de\nwww.drogenhilfe-ulm-alb-donau.de\nOnline: www.suchtberatung.digital",
+   "zielgruppe": "Konsumentinnen und Konsumenten illegaler Substanzen und von Cannabis, überwiegend junge Menschen (Jahresberichte)",
+   "text": "Kern des Vereins ist die psychosoziale Beratungsstelle. Seit 01.02.2024 Video-, Online- und Chatberatung für die Stadt Ulm und den Alb-Donau-Kreis.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
    ]
   },
   {
@@ -2092,6 +2867,141 @@
    ]
   },
   {
+   "id": "08111-009",
+   "name": "Release U21, Beratung für suchtgefährdete Jugendliche unter 21",
+   "kurz": "Drogenberatungs- und Präventionseinrichtung für Menschen unter 21; Alkohol, Nikotin und Cannabis sind die häufigsten Themen.",
+   "stichworte": "Drogen, Cannabis, Alkohol, Nikotin",
+   "traeger": "Release Stuttgart e.V.",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "www.release-stuttgart.de\nAngehörige können per Telefon oder Mail einen Erstgesprächstermin vereinbaren (Nummer in der Quelle nicht enthalten)",
+   "zielgruppe": "Jugendliche und junge Menschen unter 21 mit Suchtgefährdung, Angehörige",
+   "text": "Drogenberatungs- und Präventionseinrichtung für Menschen unter 21; Alkohol, Nikotin und Cannabis sind die häufigsten Themen.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08111-017",
+   "name": "Ruf und Rat, Psychologische Beratungsstelle (Diözese Rottenburg-Stuttgart)",
+   "kurz": "Psychologische Beratung (Lebens-, Erziehungs-, Familienberatung).",
+   "stichworte": "Familie, Lebensberatung, sexualisierte Gewalt (Männer)",
+   "traeger": "Diözese Rottenburg-Stuttgart",
+   "typ": "beides",
+   "gebiet": "Stuttgart (Stadtmitte)",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "Hospitalstraße 26, 70174 Stuttgart\nTel.: 0711 226 20 55\nMail: beratungszentrum@ruf-und-rat.de\nruf-und-rat.de/beratungsstelle/",
+   "zielgruppe": "Zielgruppe nicht angegeben; die Stelle berät laut Stadtseite auch Männer, die sexualisierte Gewalt erfahren haben",
+   "text": "Psychologische Beratung (Lebens-, Erziehungs-, Familienberatung).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08115-009",
+   "name": "Schuldnerberatung des Landratsamts Böblingen",
+   "kurz": "Schuldnerberatung und Schuldenprävention (Präventionsinitiative 'Bevor die Schuldenfalle zuschnappt').",
+   "stichworte": "Schulden, Prävention",
+   "traeger": "Landratsamt Böblingen, Amt für Soziales und Teilhabe",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Landratsamt Böblingen, Amt für Soziales und Teilhabe, Parkstraße 16, 71034 Böblingen\nTel.: 07031 663-1691",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben",
+   "text": "Schuldnerberatung und Schuldenprävention (Präventionsinitiative 'Bevor die Schuldenfalle zuschnappt').",
+   "schlag": " ",
+   "kacheln": [
+    "GELD"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "UL-009",
+   "name": "Schuldnerberatung und Wohnraumsicherung der Stadt Ulm",
+   "kurz": "",
+   "stichworte": "Schulden, Wohnraumsicherung, geringes Einkommen",
+   "traeger": "Stadt Ulm",
+   "typ": "beides",
+   "gebiet": "Stadt Ulm (laut Faltblatt für die Sozialräume Weststadt u. a.; Zuständigkeit stadtweit nicht belegt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Moltkestraße 20, 89077 Ulm\nTel.: 0731 161-5361",
+   "zielgruppe": "Menschen mit geringem Einkommen (Zitat abgeschnitten)",
+   "text": "Beratung bei Schulden und zur Wohnraumsicherung (Faltblatt Sozialraum Weststadt).",
+   "schlag": " ",
+   "kacheln": [
+    "GELD"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
+   "id": "08111-014",
+   "name": "Schulpsychologische Beratungsstelle Stuttgart (ZSL)",
+   "kurz": "Beratung und Unterstützung für Schülerinnen und Schüler, Erziehungsberechtigte, Lehrkräfte und Schulleitungen aller Schularten.",
+   "stichworte": "Schule, Schulpsychologie",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung, Regionalstelle Stuttgart",
+   "typ": "beides",
+   "gebiet": "Stadtkreis Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "Bebelstraße 48, 70193 Stuttgart\nTel.: 0711 6376-3\nMail: poststelle.spbs-s@zsl-rs-s.kv.bwl.de",
+   "zielgruppe": "Schülerinnen und Schüler, Eltern, Lehrkräfte, Schulleitungen",
+   "text": "Beratung und Unterstützung für Schülerinnen und Schüler, Erziehungsberechtigte, Lehrkräfte und Schulleitungen aller Schularten.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "UL-008",
+   "name": "Schulpsychologische Beratungsstelle Ulm (Zentrum für Schulqualität und Lehrerbildung)",
+   "kurz": "",
+   "stichworte": "Schulpsychologische Beratung",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung (ZSL), Land Baden-Württemberg",
+   "typ": "beides",
+   "gebiet": "Ulm",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Griesbadgasse 30, 89073 Ulm\nTel.: 0731 27011510\nMail: poststelle.spbs-ul@zsl-rs-tue.kv.bwl.de",
+   "zielgruppe": "Zielgruppe nicht in der Quelle angegeben",
+   "text": "Schulpsychologische Beratungsstelle (in der Liste der Beratungsstellen der Stadt Ulm).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08421"
+   ]
+  },
+  {
    "id": "RT-007",
    "name": "Schulung von Jugendgruppen",
    "kurz": "",
@@ -2137,6 +3047,74 @@
    ]
   },
   {
+   "id": "08116-003",
+   "name": "Schwangeren- und Schwangerschaftskonfliktberatung (Psychologische Beratungsstelle Esslingen, staatlich anerkannt)",
+   "kurz": "Staatlich anerkannte Schwangeren- und Schwangerschaftskonfliktberatung; kostenlos und vertraulich.",
+   "stichworte": "Schwangerschaft, Konfliktberatung",
+   "traeger": "Landkreis Esslingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen",
+   "zeiten": "Termine nach telefonischer Voranmeldung; Sprechzeiten laut familienplanung.de u. a. Do 13:30–17:30 Uhr (Auszug unvollständig)",
+   "kontakt": "Pulverwiesen 11, 73726 Esslingen am Neckar\nTel.: 0711 3902-42671\nMail: psychoes@lra-es.de",
+   "zielgruppe": "Schwangere, junge Eltern",
+   "text": "Staatlich anerkannte Schwangeren- und Schwangerschaftskonfliktberatung; kostenlos und vertraulich.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08115-008",
+   "name": "Schwangerschaftsberatung des Gesundheitsamts Böblingen",
+   "kurz": "Schwangerschaftsberatung nach § 2 SchKG und Schwangerschaftskonfliktberatung nach § 219 StGB; kostenlos, vertraulich, auf Wunsch anonym.",
+   "stichworte": "Schwangerschaft, Konfliktberatung",
+   "traeger": "Landratsamt Böblingen, Gesundheitsamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Landratsamt Böblingen, Gesundheitsamt\nTelefon: siehe familienplanung.de",
+   "zielgruppe": "Schwangere Frauen und Angehörige",
+   "text": "Schwangerschaftsberatung nach § 2 SchKG und Schwangerschaftskonfliktberatung nach § 219 StGB; kostenlos, vertraulich, auf Wunsch anonym.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "08115-007",
+   "name": "Seehaus Leonberg, Opfer- und Traumaberatung",
+   "kurz": "Opfer- und Traumaberatung, auch für Angehörige (zum Beispiel nach häuslicher Gewalt).",
+   "stichworte": "Traumaberatung, Opferhilfe",
+   "traeger": "Seehaus e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen (Leonberg)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "www.seehaus-ev.de/traumaberatung/",
+   "zielgruppe": "Kinder, Jugendliche, Erwachsene und Familien, die Opfer oder Zeugen einer Straftat wurden",
+   "text": "Opfer- und Traumaberatung, auch für Angehörige (zum Beispiel nach häuslicher Gewalt).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
    "id": "RT-037",
    "name": "Sexuelle Bildung für Jugendliche",
    "kurz": "",
@@ -2156,6 +3134,76 @@
    "regional": true,
    "kreise": [
     "08415"
+   ]
+  },
+  {
+   "id": "08115-002",
+   "name": "Sozialer Dienst des Kreisjugendamts Böblingen (Amt für Jugend)",
+   "kurz": "Anlaufstelle bei Fragen und Problemen, die die Familie betreffen: Beratung, Hilfen zur Erziehung, Kinderschutz.",
+   "stichworte": "Familie, Kinderschutz, Hilfen zur Erziehung",
+   "traeger": "Landratsamt Böblingen, Amt für Jugend",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen (nach Wohnort; Leonberg: Leonberg, Renningen, Rutesheim, Weil der Stadt, Weissach)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Böblingen: Calwer Straße 7, 71034 Böblingen, Tel.: 07031 663-1368, sozialerdienst.boeblingen@lrabb.de\nHerrenberg: Tübinger Straße 48, 71083 Herrenberg, Tel.: 07031 663-2447 (ältere Quelle: 07032 7972-0)\nLeonberg: Rutesheimer Straße 50/2A, 71229 Leonberg, Tel.: 07031 663-4070 (Sekretariat), sozialerdienst.leonberg@lrabb.de\nSindelfingen: Corbeil-Essonnes-Platz 6, 71063 Sindelfingen, Tel.: 07031 663-3050, sozialerdienst.sindelfingen@lrabb.de",
+   "zielgruppe": "Kinder, Jugendliche, Familien",
+   "text": "Anlaufstelle bei Fragen und Problemen, die die Familie betreffen: Beratung, Hilfen zur Erziehung, Kinderschutz.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "08116-004",
+   "name": "Sozialer Dienst des Landkreises Esslingen (Kreisjugendamt)",
+   "kurz": "Beratung und Hilfe bei Fragen und Problemen in Familien, Kinderschutz, Hilfen zur Erziehung.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Landratsamt Esslingen, Kreisjugendamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Esslingen (nach Wohnort)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Esslingen Süd: Pulverwiesen 11, 73726 Esslingen, Tel.: 0711 3902-48340\nEsslingen Nord: Mülbergerstraße 146, 73728 Esslingen, Tel.: 0711 3902-42560\nFilderstadt: Gottlieb-Daimler-Straße 2, 70794 Filderstadt, Tel.: 0711 3902-42980\nNürtingen (Stadtgebiet): Marienstraße 4 (Martin-Luther-Hof), 72622 Nürtingen, Tel.: 0711 3902-48344\nweitere Dienststellen: www.landkreis-esslingen.de/sozialerdienst",
+   "zielgruppe": "Kinder, Jugendliche, Familien",
+   "text": "Beratung und Hilfe bei Fragen und Problemen in Familien, Kinderschutz, Hilfen zur Erziehung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
+   ]
+  },
+  {
+   "id": "08115-010",
+   "name": "Sozialpsychiatrischer Dienst des Evangelischen Diakonieverbands im Landkreis Böblingen",
+   "kurz": "Beratung und Unterstützung bei psychischen Erkrankungen; kostenlos.",
+   "stichworte": "Psychische Erkrankung, Krise",
+   "traeger": "Evangelischer Diakonieverband im Landkreis Böblingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Landhausstraße 58, 71032 Böblingen\nTel.: 07031 216511\nMail: info@diakonie-boeblingen.de\nwww.edivbb.de",
+   "zielgruppe": "Psychisch erkrankte Menschen und Angehörige im Landkreis (Altersgrenze nicht angegeben)",
+   "text": "Beratung und Unterstützung bei psychischen Erkrankungen; kostenlos.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
    ]
   },
   {
@@ -2182,6 +3230,73 @@
    ]
   },
   {
+   "id": "08111-004",
+   "name": "Städtische Beratungsstelle für Schwangerschaftsfragen und Schwangerschaftskonflikte Stuttgart",
+   "kurz": "Allgemeine Schwangerschaftsberatung, Beratung im Schwangerschaftskonflikt nach § 219 StGB, Verhütungsberatung, auf Wunsch Dolmetscher kostenlos.",
+   "stichworte": "Schwangerschaft, Verhütung, Schwangerschaftskonflikt",
+   "traeger": "Landeshauptstadt Stuttgart, Jugendamt",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Telefonische Sprechzeiten: Montag 8:30–12 und 13–16 Uhr (weitere Tage in der Quelle nicht lesbar – prüfen)",
+   "kontakt": "Wilhelmstraße 3, 70182 Stuttgart\nTel.: 0711 216-80324\nMail: schwanger@stuttgart.de",
+   "zielgruppe": "Schwangere und ihre Angehörigen",
+   "text": "Allgemeine Schwangerschaftsberatung, Beratung im Schwangerschaftskonflikt nach § 219 StGB, Verhütungsberatung, auf Wunsch Dolmetscher kostenlos.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08111-007",
+   "name": "Städtisches Frauenhaus Stuttgart",
+   "kurz": "Schutz, Unterkunft und Beratung nach häuslicher Gewalt.",
+   "stichworte": "Häusliche Gewalt, Frauenhaus",
+   "traeger": "Landeshauptstadt Stuttgart, Sozialamt",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Mo–Do 9–13 und 14–17 Uhr, Fr 9–13 und 14–16 Uhr; ab Fr 16 Uhr bis So Notfalldienst (Nummer in der Quelle: 01805 110444 – prüfen)",
+   "kontakt": "Tel.: 0711 4142430\nMail: poststelle.frauenhaus@stuttgart.de\nwww.stuttgart.de/frauenhaus",
+   "zielgruppe": "Frauen und Kinder bei häuslicher Gewalt",
+   "text": "Schutz, Unterkunft und Beratung nach häuslicher Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08111-011",
+   "name": "Suchtberatung im Gemeindepsychiatrischen Zentrum Ost (Klinikum Stuttgart)",
+   "kurz": "Beratung zu legalen und illegalen Suchtmitteln und Verhaltenssüchten; kostenfrei, von der Stadt gefördert.",
+   "stichworte": "Sucht, Verhaltenssucht",
+   "traeger": "Klinikum Stuttgart, Klinik für Suchtmedizin und Abhängiges Verhalten",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0711 278 29300",
+   "zielgruppe": "Betroffene und Angehörige (kein Jugendangebot im engeren Sinn)",
+   "text": "Beratung zu legalen und illegalen Suchtmitteln und Verhaltenssüchten; kostenfrei, von der Stadt gefördert.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
    "id": "suchtberatung-tuebingen-diakonie-jugend-und-drogen",
    "name": "Suchtberatung Tübingen (Diakonie) & Jugend- und Drogenberatung (bw-lv)",
    "kurz": "",
@@ -2201,6 +3316,95 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08115-004",
+   "name": "Suchthilfezentren im Landkreis Böblingen (Böblingen, Herrenberg, Leonberg, Sindelfingen)",
+   "kurz": "Einzel-, Paar- und Familienberatung, Informations- und Motivationsgruppen, Vermittlung in Suchtbehandlung; Prävention und Frühintervention für Jugendliche.",
+   "stichworte": "Sucht, Alkohol, Drogen, Medien",
+   "traeger": "Suchthilfezentren (Verein für Jugendhilfe, Evangelischer Diakonieverband Böblingen und Leonberg)",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Suchthilfezentrum Böblingen: Landhausstraße 58, 71032 Böblingen, Tel.: 07031 2165-14, suchthilfezentrum@diakonie-boeblingen.de\nHerrenberg und Sindelfingen sowie Leonberg: Kontakt siehe Flyer\nOnline-Beratung: www.suchtberatung.digital",
+   "zielgruppe": "Menschen mit Suchtproblemen, Angehörige; Frühintervention für Jugendliche (XX-Halt) in Sindelfingen",
+   "text": "Einzel-, Paar- und Familienberatung, Informations- und Motivationsgruppen, Vermittlung in Suchtbehandlung; Prävention und Frühintervention für Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "08115-005",
+   "name": "thamar, Beratungsstelle gegen sexualisierte Gewalt (Frauen helfen Frauen e.V. Kreis Böblingen)",
+   "kurz": "Beratung und Unterstützung bei sexualisierter Gewalt gegen Kinder, Jugendliche und Frauen im Landkreis Böblingen; anonym und kostenlos.",
+   "stichworte": "Sexualisierte Gewalt, Missbrauch",
+   "traeger": "Frauen helfen Frauen e.V. Kreis Böblingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Böblingen",
+   "zeiten": "Mo–Do 10–16 Uhr (hilfe-portal-missbrauch.de)",
+   "kontakt": "Stuttgarter Straße 17, 71032 Böblingen\nTel.: 07031 22 20 66\nwww.thamar.de",
+   "zielgruppe": "Kinder, Jugendliche und Frauen, Angehörige",
+   "text": "Beratung und Unterstützung bei sexualisierter Gewalt gegen Kinder, Jugendliche und Frauen im Landkreis Böblingen; anonym und kostenlos.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08115"
+   ]
+  },
+  {
+   "id": "08111-012",
+   "name": "Weissenburg e.V., Zentrum LSBTTIQ Stuttgart (Beratung)",
+   "kurz": "Beratungsstelle mit Schwerpunkt auf Angebote für transsexuelle, transgender, intersexuelle und nicht-binäre Menschen sowie bisexuelle und schwule Jungen und Männer im Raum Stuttgart.",
+   "stichworte": "Queer, Trans*, Inter*, Coming-out",
+   "traeger": "Weissenburg e.V.",
+   "typ": "beides",
+   "gebiet": "Stuttgart",
+   "zeiten": "Zeiten nicht angegeben – bitte prüfen",
+   "kontakt": "www.zentrum-weissenburg.de (Telefon in der Quelle nicht enthalten)",
+   "zielgruppe": "Transsexuelle, transgender, intergeschlechtliche und nicht-binäre Menschen sowie bisexuelle und schwule Jungen und Männer",
+   "text": "Beratungsstelle mit Schwerpunkt auf Angebote für transsexuelle, transgender, intersexuelle und nicht-binäre Menschen sowie bisexuelle und schwule Jungen und Männer im Raum Stuttgart.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08111"
+   ]
+  },
+  {
+   "id": "08116-007",
+   "name": "Wildwasser Esslingen e.V., Beratung bei sexualisierter Gewalt",
+   "kurz": "Beratung bei sexualisierter Gewalt, kostenlos.",
+   "stichworte": "Sexualisierte Gewalt",
+   "traeger": "Wildwasser Esslingen e.V.",
+   "typ": "beides",
+   "gebiet": "Esslingen / Landkreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0711 35 55 89",
+   "zielgruppe": "Kinder, Jugendliche, Frauen und Männer, die sexualisierte Gewalt erleben oder erlebt haben",
+   "text": "Beratung bei sexualisierter Gewalt, kostenlos.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08116"
    ]
   },
   {
