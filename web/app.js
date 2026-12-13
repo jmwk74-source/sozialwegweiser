@@ -1,5 +1,5 @@
 const $ = s => document.querySelector(s), app = $("#app");
-let D, filter = "alle", lastList = "#/", lastCode = "", fresh = null;
+let D, lastCode = "";
 const tileIc = c => `<span class="plate"><svg viewBox="0 0 48 48" aria-hidden="true" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" fill="none">${ICON48[c]}</svg></span>`;
 const ic = p => `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
 // Kachel-Symbole (gezeichnet, viewBox 48; Flaechen mit class f nehmen die Kachelfarbe an)
@@ -42,43 +42,43 @@ const lin = s => String(s ?? "").split("\n").map(line => {
   });
 }).join("\n");
 const badge = a => `<span class="badge ${a.typ}">${TYP[a.typ][1]}${TYP[a.typ][0]}</span>` + (a.h24 ? '<span class="badge h24">24/7</span>' : "");
-const F = [["pers","Persönlich vor Ort"],["online","Online / Telefon"]];
-const withF = (base, f) => `${base}${base.includes("?") ? "&" : "?"}f=${f}`;
-const vis = a => filter === "alle" || a.typ === "beides" || a.typ === filter;
-const bar = base => `<p class="sub" id="fl">Wie möchtest du Kontakt aufnehmen? (optional, zum Abwählen erneut antippen)</p><div class="chips" role="group" aria-labelledby="fl">${F.map(([k,l]) => `<a class="chip ${k}" aria-current="${filter === k}" href="${withF(base, filter === k ? "alle" : k)}">${l}</a>`).join("")}</div>`;
-const card = (a, code) => `<li><a class="card c-${code || a.kacheln[0]}" href="#/a/${a.id}"><strong>${esc(a.name)}</strong><span>${badge(a)}</span><span class="sub">${esc(a.gebiet)}</span><span class="txt">${esc(a.kurz)}</span></a></li>`;
-function cards(items, base, showFilter, code) {
-  const v = items.filter(vis);
-  return (showFilter ? bar(base) : "") + (v.length ? `<ul class="list">${v.map(a => card(a, code)).join("")}</ul>`
-    : `<p>Mit diesem Filter gibt es keine Treffer.</p><a class="btn" href="${withF(base,"alle")}">Filter entfernen</a>`);
+const TYPK = {pers:"Persönlich", online:"Online / Telefon", beides:"Persönlich + online"};
+const sbadge = a => `<span class="badge ${a.typ}">${TYP[a.typ][1]}${TYPK[a.typ]}</span>` + (a.h24 ? '<span class="badge h24">24/7</span>' : "");
+// Reihenfolge: zuerst Angebote im Landkreis, darin 24/7 zuerst, dann alphabetisch
+const ord = (a, b) => (b.regional - a.regional) || (b.h24 - a.h24) || a.name.localeCompare(b.name, "de");
+const otile = (a, code) => `<li><a class="otile c-${code || a.kacheln[0]}" href="#/a/${a.id}">${tileIc(code || a.kacheln[0])}<strong>${esc(a.name)}</strong><span class="bd">${sbadge(a)}</span></a></li>`;
+function grid(items, code) {
+  const loc = items.filter(a => a.regional).sort(ord), oth = items.filter(a => !a.regional).sort(ord);
+  const g = l => `<ul class="otiles">${l.map(a => otile(a, code)).join("")}</ul>`;
+  return !items.length ? "<p>Hier gibt es noch keine Angebote.</p>"
+    : loc.length && oth.length ? `<h2>Im Landkreis Tübingen</h2>${g(loc)}<h2>Überregional und online</h2>${g(oth)}` : g(loc.concat(oth));
 }
 function start() {
-  filter = "alle"; lastList = "#/"; lastCode = "";
+  lastCode = "";
   app.innerHTML = `<h1>Wobei brauchst du Unterstützung?</h1>
    <div class="tiles">${D.kacheln.map(t => `<a class="tile ${t.code}" href="#/k/${t.code}">${tileIc(t.code)}<span>${esc(t.name)}</span></a>`).join("")}</div>`;
 }
 // Suchfeld fuer die Unterseiten (durchsucht immer alle Angebote)
 const SEARCH = '<circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/>';
-const searchBox = (q = "") => `<form id="sf" role="search"><input id="q" name="q" type="search" value="${esc(q)}" placeholder="In allen Angeboten suchen, z. B. lesbisch" aria-label="Suchbegriff"><button class="btn" aria-label="Suchen">${ic(SEARCH)}<span>Suchen</span></button></form>`;
+const searchBox = (q = "") => `<form id="sf" role="search"><input id="q" name="q" type="search" value="${esc(q)}" placeholder="Suchen, z. B. lesbisch" aria-label="Suchbegriff"><button class="btn" aria-label="Suchen">${ic(SEARCH)}<span>Suchen</span></button></form>`;
 app.addEventListener("submit", e => {
   if (e.target.id !== "sf") return; e.preventDefault();
   const q = e.target.q.value.trim(); if (q) location.hash = "#/s?q=" + encodeURIComponent(q);
 });
 function list(code) {
   const t = D.kacheln.find(k => k.code === code); if (!t) return start();
-  const base = "#/k/" + code; lastList = location.hash; lastCode = code;
+  lastCode = code;
   const extra = code === "SOFORT" ? '<p class="note notruf">Bei akuter Gefahr rufe den Notruf <a href="tel:112"><strong>112</strong></a> an.</p>'
     : code === "GEWALT" ? '<p class="note"><a class="btn" href="https://www.google.de" onclick="location.replace(this.href);return false">Seite schnell verlassen</a><br>Hinweis: Der Verlauf deines Browsers kann diese Seite weiterhin anzeigen.</p>' : "";
-  app.innerHTML = `<h1>${esc(t.name)}</h1>${extra}${searchBox()}` + cards(D.angebote.filter(a => a.kacheln.includes(code)), base, code !== "SOFORT", code);
+  app.innerHTML = `<h1>${esc(t.name)}</h1>${extra}` + grid(D.angebote.filter(a => a.kacheln.includes(code)), code) + searchBox();
 }
 const norm = s => String(s).toLowerCase().replace(/ä/g, "ae").replace(/ö/g, "oe").replace(/ü/g, "ue").replace(/ß/g, "ss").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, " ");
 // Treffer: Wortanfang; bei laengeren Woertern auch ohne die letzten 1-2 Buchstaben (Endungen wie "lesbische"); sehr kurze Woerter nur exakt
 const has = (a, x) => x.length <= 2 ? a.idx.includes(" " + x + " ") : a.idx.includes(" " + x) || (x.length >= 6 && a.idx.includes(" " + x.slice(0, -1))) || (x.length >= 7 && a.idx.includes(" " + x.slice(0, -2)));
 function search(q) {
-  const w = norm(q).split(" ").filter(Boolean); lastList = location.hash; lastCode = "";
+  const w = norm(q).split(" ").filter(Boolean); lastCode = "";
   const hit = w.length ? D.angebote.filter(a => w.every(x => has(a, x))) : [];
-  app.innerHTML = `<h1>Suche: „${esc(q)}“</h1>${searchBox(q)}` + (hit.length ? cards(hit, "#/s?q=" + encodeURIComponent(q), true)
-    : `<p>Dazu habe ich nichts gefunden. Probiere ein anderes Wort oder wähle eine Kachel.</p><a class="btn" href="#/">Zu den Kacheln</a>`);
+  app.innerHTML = `<h1>Suche: „${esc(q)}“</h1>` + (hit.length ? grid(hit, "") : "<p>Dazu habe ich nichts gefunden. Probiere ein anderes Wort.</p>") + searchBox(q);
 }
 function detail(id) {
   const a = D.angebote.find(x => x.id === id); if (!a) return start();
@@ -88,9 +88,6 @@ function detail(id) {
    ${a.typ === "pers" ? '<p class="note">Die Beratung findet vor Ort statt. Wie du den ersten Kontakt aufnimmst, steht unter „Erreichbarkeit“.</p>' : ""}
    <dl>${row("Wofür", a.kurz)}${row("Für wen", a.zielgruppe)}${row("Wo", a.gebiet)}${row("Erreichbarkeit", a.zeiten, 1)}${row("Kontakt", a.kontakt, 1)}${row("Mehr Informationen", a.text)}</dl></section>`;
 }
-const ARROW = '<path d="M19 12H5M12 5l-7 7 7 7"/>';
-const RESET = '<path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/>';
-const endTiles = back => `<div class="tiles endnav"><a class="tile nav ZURUECK" href="${back}"><span class="plate">${ic(ARROW)}</span><span>Zurück</span></a><a class="tile nav NEU" href="#/"><span class="plate">${ic(RESET)}</span><span>Neu starten</span></a></div>`;
 // Kurze, ruhige Zuspruchstexte: bewusst ohne Versprechen ("alles wird gut") und ohne Euphorie
 const MSG = {
  SOFORT: "Gut, dass du jetzt Hilfe suchst. Du bist damit nicht allein.",
@@ -105,23 +102,17 @@ const MSG = {
  RECHT: "Gut, dass du dich informierst. Wissen gibt Sicherheit.",
  LEBENSLAGE: "Du darfst so sein, wie du bist. Hier findest du Angebote, die sich auskennen.",
  offer: "Eine Nachricht oder ein Anruf ist ein guter erster Schritt."};
+const HEART = '<path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11z"/>';
 function hope(k) {
   const h = app.querySelector("h1");
-  if (h && MSG[k]) h.insertAdjacentHTML("afterend", `<p class="hope" role="status">${esc(MSG[k])}</p>`);
+  if (h && MSG[k]) h.insertAdjacentHTML("afterend", `<p class="hope"><span class="hi">${ic(HEART)}</span><span>${esc(MSG[k])}</span></p>`);
 }
 function route() {
   const [path, qs] = location.hash.slice(1).split("?"), p = new URLSearchParams(qs || ""), s = path.split("/").filter(Boolean);
-  if (s[0] === "k" || s[0] === "s") filter = p.get("f") || "alle";
   ({k: () => list(s[1]), a: () => detail(s[1]), s: () => search(p.get("q") || "")}[s[0]] || start)();
-  if (s.length && !app.querySelector(".tile:not(.nav)")) app.insertAdjacentHTML("beforeend", endTiles(s[0] === "a" ? lastList : "#/"));
-  if (fresh) { hope(fresh); fresh = null; }
+  if (s[0] === "k" && D.kacheln.some(k => k.code === s[1])) hope(s[1]); else if (s[0] === "a" && D.angebote.some(a => a.id === s[1])) hope("offer");
   window.scrollTo(0, 0); app.focus();
 }
-app.addEventListener("click", e => {   // Zuspruch nur bei bewusster Auswahl einer Kachel oder eines Angebots
-  const a = e.target.closest("a.tile:not(.nav), a.card"); if (!a) return;
-  const k = a.classList.contains("card") ? "offer" : a.getAttribute("href").split("/")[2];
-  fresh = k;
-});
 fetch("data/angebote.json").then(r => r.json()).then(d => {
   D = d; D.angebote.forEach(a => a.idx = " " + norm([a.name, a.stichworte, a.kurz, a.schlag, a.zielgruppe, a.traeger, a.gebiet, a.text, ...a.kacheln.map(c => D.kacheln.find(k => k.code === c).name)].join(" ")) + " ");
   $("#foot").textContent = `Datenstand: ${d.erzeugt}. Alle Angaben ohne Gewähr, bitte direkt beim Angebot prüfen.`;

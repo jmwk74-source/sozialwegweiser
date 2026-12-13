@@ -79,3 +79,22 @@ dd a{word-break:break-word}
 .note.notruf a{color:#1f0a00;font-size:1.15em}
 @keyframes notruf{0%,100%{background:#ff6a3d}50%{background:#ffb08f}}
 @media(prefers-reduced-motion:reduce){.note.notruf{animation:none}}
+
+/* Zweite Ebene: Angebote als kleine Kacheln in der Farbe ihres Bereichs (Schrift dunkel, Kontrast mindestens 7:1) */
+.otiles{list-style:none;margin:0 0 8px;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+@media(min-width:620px){.otiles{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.otile{--pers:#1f6f43;--online:#1d4f91;--beides:#5b3e91;--sos:#b3261e;display:flex;flex-direction:column;align-items:flex-start;gap:8px;height:100%;padding:12px;background:var(--edge);color:#14202a;border:2px solid rgba(20,32,42,.35);border-radius:16px;text-decoration:none;overflow-wrap:break-word;hyphens:auto;font-size:.92rem;line-height:1.25}
+.otile:hover{box-shadow:0 0 0 3px rgba(20,32,42,.55)}
+.otile strong{display:-webkit-box;-webkit-line-clamp:5;-webkit-box-orient:vertical;overflow:hidden}
+.otile .plate{width:48px;height:48px}.otile .plate svg{width:34px;height:34px;color:#14202a;stroke:#14202a}.otile .plate .f{fill:var(--edge)}
+.otile .bd{display:flex;flex-wrap:wrap;gap:4px;margin-top:auto}
+.otile .badge{font-size:.78rem;padding:1px 8px;margin:0;background:#fff}
+
+/* Suche unten und schlank */
+#sf{margin:24px 0 4px;gap:6px}
+#sf input{min-height:44px;font-size:.95rem;padding:0 12px}
+#sf .btn{min-height:44px;padding:0 12px}#sf .btn span{display:none}
+
+/* Zuspruch: gross und gut sichtbar */
+.hope{display:flex;align-items:center;gap:14px;padding:18px 20px;margin:4px 0 22px;font-size:1.3rem;line-height:1.35;font-weight:700;border-left:10px solid #4fa56b;border-radius:16px}
+.hope .hi svg{width:2em;height:2em;fill:#4fa56b;stroke:#123a22;stroke-width:1.6}

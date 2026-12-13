@@ -15,6 +15,13 @@ codes = [c for c,_ in KACHELN]
 
 def short(c):
     return re.split(r"\s[–-]\s|:\s", c.replace("\n"," ").strip())[0][:80]
+def voll(c):
+    """Voller Angebotsname fuer die Anzeige (short() kuerzt auf 80 Zeichen und dient nur dem Abgleich mit zuordnung.xlsx)."""
+    return re.split(r"\s[–-]\s|:\s", c.replace("\n"," ").strip())[0]
+def anonym(t):
+    """Klarnamen der Ombudschaft durch Funktionsbeschreibung ersetzen."""
+    t = re.sub(r"Ansprechpartnerin LK TÜ:[^\n]*", "Regionale Ansprechperson Landkreis Tübingen", t)
+    return re.sub(r"\n?Mail:\s*silcher@\S+", "", t)
 def slug(s):
     s = s.lower().replace("ä","ae").replace("ö","oe").replace("ü","ue").replace("ß","ss")
     return re.sub(r"[^a-z0-9]+","-",s).strip("-")[:50]
@@ -45,10 +52,11 @@ for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
     while i_d in ids: i_d = f"{slug(name)}-{n}"; n += 1
     ids.add(i_d)
     g = lambda x: str(x).strip() if x else ""
-    kurz = c[len(name):].lstrip(" –:-") if c.startswith(name) else c
-    out.append({"id":i_d, "name":name, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
-      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":g(r[7]),
-      "zielgruppe":g(r[8]), "text":g(r[9]), "schlag":z["s"], "kacheln":z["k"],
+    cc = c.replace("\n", " "); full = voll(c)
+    kurz = anonym(cc[len(full):].lstrip(" –:-")) if cc.startswith(full) else anonym(c)
+    out.append({"id":i_d, "name":full, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
+      "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
+      "zielgruppe":g(r[8]), "text":anonym(g(r[9])), "schlag":z["s"], "kacheln":z["k"],
       "h24": h24(g(r[6])),
       "regional": bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))})
 for a in out:
@@ -56,16 +64,9 @@ for a in out:
 if errors:
     print("FEHLER:\n  " + "\n  ".join(errors)); sys.exit(1)
 # Reihenfolge: 24/7 zuerst, dann regional, dann alphabetisch
-# Klarnamen der Ombudschaft durch Funktionsbeschreibung ersetzen
-def anonym(t):
-    t = re.sub(r"Ansprechpartnerin LK TÜ:[^\n]*", "Regionale Ansprechperson Landkreis Tübingen", t)
-    t = re.sub(r"\n?Mail:\s*silcher@\S+", "", t)
-    return t
-for a in out:
-    for k in ("kontakt", "text", "zielgruppe", "kurz"):
-        a[k] = anonym(a[k])
-        out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
+out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
 data = {"erzeugt": datetime.date.today().strftime("%d.%m.%Y"),
         "kacheln":[{"code":c,"name":n} for c,n in KACHELN], "angebote":out}
+(ROOT/"web/data").mkdir(parents=True, exist_ok=True)
 (ROOT/"web/data/angebote.json").write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
 print(f"{len(out)} Angebote, {sum(a['h24'] for a in out)} mit 24/7, {sum(a['regional'] for a in out)} regional -> web/data/angebote.json")
