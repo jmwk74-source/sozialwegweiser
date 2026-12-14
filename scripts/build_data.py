@@ -7,6 +7,7 @@ from openpyxl import load_workbook
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from regionen import REGIONEN, BUNDESWEIT, STANDARD
+from schlagwortlogik import erzeuge
 KACHELN = [("SOFORT","Ich brauche sofort Hilfe"),("PSYCHE","Mir geht es psychisch schlecht"),
  ("FAMILIE","Stress zu Hause / in der Familie"),("GEWALT","Gewalt, Missbrauch, Bedrohung"),
  ("MOBBING","Mobbing, Hass, Diskriminierung"),("LIEBE","Liebe, Sexualität, Schwangerschaft"),
@@ -14,6 +15,7 @@ KACHELN = [("SOFORT","Ich brauche sofort Hilfe"),("PSYCHE","Mir geht es psychisc
  ("RECHT","Jugendamt, Recht, Strafverfahren"),("LEBENSLAGE","Besondere Lebenslage")]
 TYP = {"persönlich":"pers","online/telefonisch":"online","beides":"beides"}
 codes = [c for c,_ in KACHELN]
+TYP_KEY = {"persönlich":"persönlich","online/telefonisch":"online/telefonisch","beides":"beides"}
 
 def short(c):
     return re.split(r"\s[–-]\s|:\s", c.replace("\n"," ").strip())[0][:80]
@@ -43,6 +45,7 @@ def lade_zuordnung(zws):
     return zmap
 
 out, errors, ids = [], [], set()
+LANDESWEIT_IDS = {"leuchtlinie"}   # Tuebinger Eintraege, die in ganz Baden-Wuerttemberg gelten
 def einlesen(ws, zmap, quelle, region=False):
     """region=True: Regionsdatei; nur Zeilen mit Pruefstatus 'freigegeben...', stabile ID aus Spalte K."""
     for i, r in enumerate(ws.iter_rows(min_row=3, values_only=True), 3):
@@ -69,6 +72,8 @@ def einlesen(ws, zmap, quelle, region=False):
         regional = bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))
         # Gebiet: von Hand (Spalte "Gebiet (Kreisschlüssel)") hat Vorrang; sonst aus Spalte F abgeleitet
         kreise = z["g"] or ([STANDARD] + ([BUNDESWEIT] if re.search(r"bundesweit", g(r[5]), re.I) else []) if regional else [BUNDESWEIT])
+        # "BW" = landesweit: gilt in allen 44 Kreisen; bestimmte Tuebinger Angebote (LANDESWEIT_IDS) ebenfalls
+        if "BW" in kreise or i_d in LANDESWEIT_IDS: kreise = sorted(REGIONEN)
         if region:
             if not z["g"]: errors.append(f"{quelle} Zeile {i}: Gebiet (Kreisschlüssel) fehlt")
             regional = kreise != [BUNDESWEIT]
@@ -78,7 +83,7 @@ def einlesen(ws, zmap, quelle, region=False):
         kurz = anonym(cc[len(full):].lstrip(" –:-")) if cc.startswith(full) else anonym(c)
         out.append({"id":i_d, "name":full, "kurz":kurz, "stichworte":g(r[1]), "traeger":g(r[3]),
           "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
-          "zielgruppe":g(r[8]), "text":anonym(g(r[9])), "schlag":z["s"], "kacheln":z["k"],
+          "zielgruppe":g(r[8]), "text":anonym(g(r[9])), "schlag": z["s"] if (z["s"].strip() or not region) else erzeuge(r[0], r[1], short(c), TYP_KEY.get(z["typ"]) or z["typ"], z["k"]), "kacheln":z["k"],
           "h24": h24(g(r[6])),
           "regional": regional, "kreise": kreise})
 
@@ -93,6 +98,12 @@ for a in out:
     if not a["kontakt"] and not a["zeiten"]: print(f"WARNUNG: '{a['name']}' hat weder Kontakt noch Zeiten (Spalte G/H leer)")
 if errors:
     print("FEHLER:\n  " + "\n  ".join(errors)); sys.exit(1)
+# letzter erfolgreicher Abruf der Quellseiten (monatliche Pruefung, scripts/pruefung.py)
+_ps = ROOT/"data/pruefstand.json"
+_stand = json.load(open(_ps, encoding="utf-8")).get("angebote", {}) if _ps.exists() else {}
+for a in out:
+    d = _stand.get(a["id"], {}).get("geprueft", "")
+    a["geprueft"] = f"{d[5:7]}/{d[:4]}" if len(d) >= 7 else ""
 # Reihenfolge: 24/7 zuerst, dann regional, dann alphabetisch
 out.sort(key=lambda a: (not a["h24"], not a["regional"], a["name"].lower()))
 data = {"erzeugt": datetime.date.today().strftime("%d.%m.%Y"),

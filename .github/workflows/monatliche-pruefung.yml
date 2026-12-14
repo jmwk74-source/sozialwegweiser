@@ -1,0 +1,32 @@
+name: Monatliche Quellenprüfung
+
+on:
+  schedule:
+    - cron: "23 4 1 * *"   # am 1. jedes Monats, 04:23 UTC
+  workflow_dispatch: {}      # zusätzlich per Hand startbar (Reiter "Actions")
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  pruefen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Quellen prüfen (ändert keine Angebotsdaten)
+        run: python scripts/pruefung.py
+      - name: Pull Request mit Prüfbericht öffnen
+        uses: peter-evans/create-pull-request@v7
+        with:
+          branch: pruefung/${{ github.run_id }}
+          commit-message: "Monatliche Quellenprüfung: Bericht und Prüfstand"
+          title: "Monatliche Quellenprüfung"
+          body: "Automatischer Prüfbericht. Bitte die Datei im Ordner `pruefbericht/` lesen, Auffälligkeiten in den Excel-Dateien unter `data/regionen/` korrigieren und dann diesen Pull Request zusammenführen. Er enthält nur den Bericht und `data/pruefstand.json`, keine Änderung an den Angeboten."
+          add-paths: |
+            pruefbericht/
+            data/pruefstand.json

@@ -112,7 +112,7 @@ function detail(id) {
   const code = lastCode && a.kacheln.includes(lastCode) ? lastCode : a.kacheln[0];
   app.innerHTML = `<section class="detail c-${code}"><h1>${esc(a.name)}</h1><p>${badge(a)}</p>
    ${a.typ === "pers" ? '<p class="note">Die Beratung findet vor Ort statt. Wie du den ersten Kontakt aufnimmst, steht unter „Erreichbarkeit“.</p>' : ""}
-   <dl>${row("Wofür", a.kurz)}${row("Für wen", a.zielgruppe)}${row("Wo", a.gebiet)}${row("Erreichbarkeit", a.zeiten, 1)}${row("Kontakt", a.kontakt, 1)}${row("Mehr Informationen", a.text)}</dl></section>`;
+   <dl>${row("Wofür", a.kurz)}${row("Für wen", a.zielgruppe)}${row("Wo", a.gebiet)}${row("Erreichbarkeit", a.zeiten, 1)}${row("Kontakt", a.kontakt, 1)}${row("Mehr Informationen", a.text)}${row("Quelle zuletzt automatisch geprüft", a.geprueft)}</dl></section>`;
 }
 // Kurze, ruhige Zuspruchstexte: bewusst ohne Versprechen ("alles wird gut") und ohne Euphorie
 const MSG = {
