@@ -94,29 +94,6 @@
  },
  "angebote": [
   {
-   "id": "08425-003",
-   "name": "Frauen helfen Frauen e.V. Ulm, Frauenberatungsstelle und Frauenhaus",
-   "kurz": "Frauenberatung und Frauenhaus mit Angabe 24-Stunden-Erreichbarkeit laut Flyer.",
-   "stichworte": "Gewalt, Notfall",
-   "traeger": "Frauen helfen Frauen e.V. Ulm",
-   "typ": "beides",
-   "gebiet": "Raum Ulm; Alb-Donau-Kreis im Flyer nicht erwähnt",
-   "zeiten": "Flyer (Oktober 2018): Beratung nachts, an Feiertagen und am Wochenende kostenlos und vertraulich rund um die Uhr erreichbar; reguläre Öffnungszeiten nicht angegeben",
-   "kontakt": "Frauenberatungsstelle/Frauenhaus: Olgastraße 143 (Flyer 2018, mites.gob.es) bzw. Olgastraße 137 (Ministeriumsliste), 89073 Ulm\nTel.: 0731 619906\nMail: info@fhf-ulm.de\nwww.fhf-ulm.de",
-   "zielgruppe": "Frauen aus allen Kulturkreisen mit körperlicher, seelischer oder sexueller Gewalt (Partnerschaftsgewalt, Belästigung, Vergewaltigung, Missbrauch in der Kindheit, Zwangsheirat, Stalking)",
-   "text": "Frauenberatung und Frauenhaus mit Angabe 24-Stunden-Erreichbarkeit laut Flyer.",
-   "schlag": " ",
-   "kacheln": [
-    "SOFORT",
-    "GEWALT"
-   ],
-   "h24": true,
-   "regional": true,
-   "kreise": [
-    "08425"
-   ]
-  },
-  {
    "id": "UL-004",
    "name": "Frauenberatungsstelle und Frauenhaus Ulm (Frauen helfen Frauen e.V.)",
    "kurz": "",
@@ -159,6 +136,99 @@
    "regional": true,
    "kreise": [
     "08226"
+   ]
+  },
+  {
+   "id": "08221-N10",
+   "name": "Gewaltambulanz Heidelberg (Rechtsmedizin Universitätsklinikum)",
+   "kurz": "Kostenlose Untersuchung und Spurensicherung, ohne Anzeigepflicht.",
+   "stichworte": "Gewalt, Spurensicherung",
+   "traeger": "Rechtsmedizinisches Institut, Universitätsklinikum Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg (Region laut Quelle nicht eingegrenzt)",
+   "zeiten": "Rund um die Uhr erreichbar",
+   "kontakt": "Voßstraße 2, Gebäude 4420, 69115 Heidelberg\nTel.: 0152 54648393",
+   "zielgruppe": "Opfer körperlicher und sexueller Gewalt",
+   "text": "Kostenlose Untersuchung und Spurensicherung, ohne Anzeigepflicht.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "GEWALT"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08221-N11",
+   "name": "Klinik für Allgemeine Psychiatrie Heidelberg (Universitätsklinikum), Notfallkontakt",
+   "kurz": "Von der Stadt Heidelberg als Notkontakt (psychiatrischer Notfall) gelistet.",
+   "stichworte": "Psychische Krise, Notfall",
+   "traeger": "Universitätsklinikum Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Rund um die Uhr erreichbar",
+   "kontakt": "Voßstraße 4, 69115 Heidelberg\nTel.: 06221 564466",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Von der Stadt Heidelberg als Notkontakt (psychiatrischer Notfall) gelistet.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "PSYCHE"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08231-N08",
+   "name": "Medizinische Soforthilfe nach Vergewaltigung, Helios Klinikum Pforzheim",
+   "kurz": "Untersuchung und Spurensicherung ohne Anzeige möglich, ärztliche Schweigepflicht.",
+   "stichworte": "Vergewaltigung, Spurensicherung",
+   "traeger": "Helios Klinikum Pforzheim",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim (Region laut Quelle nicht eingegrenzt)",
+   "zeiten": "Rund um die Uhr; bis zu drei Tage nach der Tat",
+   "kontakt": "Zentrale Notaufnahme, Helios Klinikum Pforzheim\nTel.: 07231 969 425 70\nwww.soforthilfe-nach-vergewaltigung.de",
+   "zielgruppe": "Betroffene nach Vergewaltigung",
+   "text": "Untersuchung und Spurensicherung ohne Anzeige möglich, ärztliche Schweigepflicht.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "GEWALT"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08121-008",
+   "name": "Mitternachtsmission Heilbronn, Fachberatungsstelle für Betroffene von Menschenhandel",
+   "kurz": "Fachberatung bei Menschenhandel.",
+   "stichworte": "Menschenhandel, Ausbeutung",
+   "traeger": "Mitternachtsmission Heilbronn",
+   "typ": "beides",
+   "gebiet": "Heilbronn",
+   "zeiten": "Notfälle rund um die Uhr erreichbar (laut Wegweiser 2025); reguläre Beratungszeiten tagsüber, Details in der Quelle",
+   "kontakt": "Steinstr. 8+12, 74072 Heilbronn\nBeratung Tel.: 07131 9644-877\nNotfall Tel.: 07131 9644-888",
+   "zielgruppe": "Frauen, Kinder, Jugendliche bei Gewalt oder Zwangsheirat; obdachlose oder bedrohte Kinder, Jugendliche, Familien",
+   "text": "Frauen- und Kinderschutzhaus, Beratung bei Gewalt, Zwangsheirat, Menschenhandel und Obdachlosigkeit.",
+   "schlag": " ",
+   "kacheln": [
+    "SOFORT",
+    "GEWALT",
+    "LEBENSLAGE"
+   ],
+   "h24": true,
+   "regional": true,
+   "kreise": [
+    "08121"
    ]
   },
   {
@@ -784,6 +854,52 @@
    ]
   },
   {
+   "id": "08417-N02",
+   "name": "Allgemeiner Sozialer Dienst des Kreisjugendamts Zollernalbkreis (Balingen, Albstadt, Hechingen, Meßstetten)",
+   "kurz": "Hilfe bei Familienproblemen, Information zu weiteren Hilfen und zu psychologischer Hilfe. Bei Notfällen: Polizei, die den Sozialdienst einschalten kann.",
+   "stichworte": "Familie, Krisen",
+   "traeger": "Landratsamt Zollernalbkreis, Kreisjugendamt",
+   "typ": "beides",
+   "gebiet": "Zollernalbkreis (nach Gemeinden auf Standorte verteilt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Balingen: Steinachstraße 19/3, 72336 Balingen, Tel. 07433 92-1419, sozialerdienst@zollernalbkreis.de\nAlbstadt: Tel. 07431 8000-1260\nHechingen: Tel. 07471 9309-1640",
+   "zielgruppe": "Kinder, Jugendliche und Erwachsene mit Problemen",
+   "text": "Hilfe bei Familienproblemen, Information zu weiteren Hilfen und zu psychologischer Hilfe. Bei Notfällen: Polizei, die den Sozialdienst einschalten kann.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08417"
+   ]
+  },
+  {
+   "id": "08425-N02",
+   "name": "Allgemeiner Sozialer Dienst des Landkreises Alb-Donau (Ehingen)",
+   "kurz": "Allgemeiner Sozialer Dienst; Quelle beschreibt ihn nur für Geflüchtete.",
+   "stichworte": "Soziale Hilfen",
+   "traeger": "Landratsamt Alb-Donau-Kreis, Dezernat Jugend und Soziales",
+   "typ": "pers",
+   "gebiet": "Alb-Donau-Kreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Sternplatz 5, 89584 Ehingen (Donau)\nTel.: 07391 779-0",
+   "zielgruppe": "Laut Quelle Geflüchtete in Anschlussunterbringung sowie anerkannte und geduldete Geflüchtete",
+   "text": "Allgemeiner Sozialer Dienst; Quelle beschreibt ihn nur für Geflüchtete.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
+   ]
+  },
+  {
    "id": "08216-009",
    "name": "Allgemeiner Sozialer Dienst des Landkreises Rastatt (Standorte Bühl, Gaggenau, Rastatt)",
    "kurz": "Allgemeiner Sozialer Dienst; Quelle beschreibt ihn nur für Ältere.",
@@ -1126,6 +1242,28 @@
    ]
   },
   {
+   "id": "08121-N11",
+   "name": "Arbeitskreis Leben Heilbronn, Hilfe in suizidalen Krisen",
+   "kurz": "Hilfe in suizidalen Krisen; kein 24-h-Dienst belegt.",
+   "stichworte": "Suizidgedanken, Krise",
+   "traeger": "Arbeitskreis Leben",
+   "typ": "beides",
+   "gebiet": "Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Mo/Di/Fr 10–12 Uhr, Mi 15–17 Uhr, Do 13–15 Uhr",
+   "kontakt": "Bahnhofstr. 13, 74072 Heilbronn\nTel.: 07131 164251",
+   "zielgruppe": "Suizidgefährdete, Menschen nach Suizidversuch, Trauernde",
+   "text": "Hilfe in suizidalen Krisen; kein 24-h-Dienst belegt.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08212-017",
    "name": "Arbeitskreis Leben Karlsruhe e.V., Hilfe in Lebenskrisen und bei Suizidgefahr",
    "kurz": "Krisenintervention, Beratung, Trauergruppe nach Suizid, Suizidprävention.",
@@ -1213,6 +1351,29 @@
    "regional": true,
    "kreise": [
     "08311"
+   ]
+  },
+  {
+   "id": "08135-N02",
+   "name": "AWO Schwangerenberatungsstelle Heidenheim",
+   "kurz": "Schwangerschafts- und Konfliktberatung, Beratung zu finanziellen und rechtlichen Fragen, Sexualpädagogik und Prävention, Gruppen für junge werdende Eltern.",
+   "stichworte": "Schwangerschaft",
+   "traeger": "AWO Kreisverband Heidenheim e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Heidenheim",
+   "zeiten": "Offene Sprechzeit werktags 8:30–11 Uhr und Do 16–18 Uhr; Termine an jedem Werktag",
+   "kontakt": "Bergstr. 8, 89518 Heidenheim\nTel.: 07321 21503\nMail: schwangerenberatung@awo-heidenheim.de",
+   "zielgruppe": "Schwangere, junge werdende Eltern",
+   "text": "Schwangerschafts- und Konfliktberatung, Beratung zu finanziellen und rechtlichen Fragen, Sexualpädagogik und Prävention, Gruppen für junge werdende Eltern.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08135"
    ]
   },
   {
@@ -1785,6 +1946,28 @@
    ]
   },
   {
+   "id": "08222-N11",
+   "name": "Beratungsstelle Amalie Mannheim",
+   "kurz": "Beratungsstelle im Verzeichnis gewaltbetroffener Frauen.",
+   "stichworte": "Gewalt, Beratung",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Draisstraße 1, 68169 Mannheim\nTel.: 0621 46299530",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben (im Verzeichnis für gewaltbetroffene Frauen gelistet)",
+   "text": "Beratungsstelle im Verzeichnis gewaltbetroffener Frauen.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "beratungsstelle-aufwind-fachstelle-eigensinn",
    "name": "Beratungsstelle Aufwind & Fachstelle eigenSinn",
    "kurz": "",
@@ -1854,6 +2037,29 @@
    ]
   },
   {
+   "id": "08135-N01",
+   "name": "Beratungsstelle für Eltern, Kinder und Jugendliche des Landkreises Heidenheim (Erziehungsberatung, Standort Giengen)",
+   "kurz": "Beratungsstelle für Eltern, Kinder und Jugendliche; Gruppenangebot für Kinder (7–10 J.) aus Trennungs- und Scheidungsfamilien, kostenlos.",
+   "stichworte": "Erziehung, Familie, Trennung",
+   "traeger": "Landratsamt Heidenheim",
+   "typ": "beides",
+   "gebiet": "Landkreis Heidenheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Heidenheimer Str. 15, 89537 Giengen\nTel.: 07321 321-1671\nMail: ebgie@landkreis-heidenheim.de\nwww.landkreis-heidenheim.de/familienberatung",
+   "zielgruppe": "Kinder, Jugendliche, Eltern",
+   "text": "Beratungsstelle für Eltern, Kinder und Jugendliche; Gruppenangebot für Kinder (7–10 J.) aus Trennungs- und Scheidungsfamilien, kostenlos.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08135"
+   ]
+  },
+  {
    "id": "08315-002",
    "name": "Beratungsstelle für Eltern, Kinder und Jugendliche des Landratsamts (Standort Müllheim)",
    "kurz": "Psychologische Beratungsstelle des Landkreises; im Treffer eine Elterngruppe zum Thema Pubertät (kostenlos, telefonisches Vorgespräch).",
@@ -1875,6 +2081,77 @@
    "regional": true,
    "kreise": [
     "08315"
+   ]
+  },
+  {
+   "id": "08326-N01",
+   "name": "Beratungsstelle für Eltern, Kinder und Jugendliche des Schwarzwald-Baar-Kreises (Villingen, Donaueschingen, Furtwangen)",
+   "kurz": "Kostenlose Familienberatung, Beratung bei Trennung/Scheidung, Familienmediation, Therapie für Kinder und Jugendliche, Kindergruppen.",
+   "stichworte": "Familie, Erziehung, Trennung",
+   "traeger": "Landratsamt Schwarzwald-Baar-Kreis (Jugendamt)",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis",
+   "zeiten": "Telefonische Anmeldung Villingen: Mo, Di, Do, Fr 8:30–11:30 Uhr und Mo–Do 14–16 Uhr; Donaueschingen Mo–Fr 8:30–11:30 Uhr; Furtwangen Mo–Do 13–16 Uhr, Fr 9–12 Uhr",
+   "kontakt": "Villingen (Hauptstelle): Am Hoptbühl 7, 78048 Villingen-Schwenningen, Tel. 07721 913-7676\nDonaueschingen: An der Donauhalle 5, 78166, Tel. 0771 3001\nFurtwangen: Marktplatz 27, 78120, Tel. 07723 7643",
+   "zielgruppe": "Eltern, Familien, Kinder und Jugendliche",
+   "text": "Kostenlose Familienberatung, Beratung bei Trennung/Scheidung, Familienmediation, Therapie für Kinder und Jugendliche, Kindergruppen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
+   "id": "08121-N01",
+   "name": "Beratungsstelle für Familie und Erziehung (BFE) der Stadt Heilbronn",
+   "kurz": "Kostenfreie psychologische/pädagogische Beratung, Einzel-, Eltern- und Familiengespräche, Beratung für Kinder und Jugendliche auch ohne Eltern, anonyme Fallberatung für Fachkräfte; Themen u. a. Erziehung, Verhütung, Schwangerschaftskonflikt.",
+   "stichworte": "Erziehung, Familie, Verhaltensauffälligkeiten",
+   "traeger": "Stadt Heilbronn, Amt für Familie, Jugend und Senioren",
+   "typ": "beides",
+   "gebiet": "Stadt Heilbronn",
+   "zeiten": "Mo–Do 8–12 Uhr; Mo–Mi 14–16 Uhr, Do 14–18 Uhr; Fr 8–12:30 Uhr (Wegweiser 2025)",
+   "kontakt": "Wollhausstr. 20, 74072 Heilbronn\nTel.: 07131 56-2648\nMail: bfe@heilbronn.de",
+   "zielgruppe": "Familien, Jugendliche und junge Volljährige bis 21 J., werdende Eltern, Fachkräfte",
+   "text": "Kostenfreie psychologische/pädagogische Beratung, Einzel-, Eltern- und Familiengespräche, Beratung für Kinder und Jugendliche auch ohne Eltern, anonyme Fallberatung für Fachkräfte; Themen u. a. Erziehung, Verhütung, Schwangerschaftskonflikt.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08125-N01",
+   "name": "Beratungsstelle für Familie und Jugend des Landkreises Heilbronn (Erziehungsberatung)",
+   "kurz": "Erziehungsberatung; Beratung zu Partnerschaft, Trennung und Scheidung, Personensorge und Umgangsrecht; Hilfe bei Lebensgestaltung, Schule, Ausbildung, Freundschaften und familiären Konflikten; Frühe Hilfen.",
+   "stichworte": "Erziehung, Familie, Trennung",
+   "traeger": "Landratsamt Heilbronn",
+   "typ": "beides",
+   "gebiet": "Landkreis Heilbronn",
+   "zeiten": "Mo–Fr 8–12 Uhr; Mo/Di/Do 13:30–15:30 Uhr; Mi 13:30–18 Uhr",
+   "kontakt": "Lerchenstr. 40, 74072 Heilbronn\nTel.: 07131 994-338\n(Beratung an mehreren Standorten im Landkreis)",
+   "zielgruppe": "Kinder und Jugendliche mit Wohnsitz im Landkreis, Eltern; junge Erwachsene bis 21 J. eigenständig",
+   "text": "Erziehungsberatung; Beratung zu Partnerschaft, Trennung und Scheidung, Personensorge und Umgangsrecht; Hilfe bei Lebensgestaltung, Schule, Ausbildung, Freundschaften und familiären Konflikten; Frühe Hilfen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
    ]
   },
   {
@@ -2055,6 +2332,28 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08215-N04",
+   "name": "Beratungsstelle Libelle Bruchsal bei häuslicher Gewalt",
+   "kurz": "Fachberatung bei häuslicher Gewalt, gleiche Adresse wie das Frauenhaus Geschütztes Wohnen.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Landkreis Karlsruhe (Standort Bruchsal)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Prinz-Wilhelm-Straße 3, 76646 Bruchsal\nTel.: 07251 7130323",
+   "zielgruppe": "Von häuslicher Gewalt Betroffene (laut Quelle Beratungsstelle für Frauen)",
+   "text": "Fachberatung bei häuslicher Gewalt, gleiche Adresse wie das Frauenhaus Geschütztes Wohnen.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08215"
    ]
   },
   {
@@ -2350,6 +2649,29 @@
    "regional": true,
    "kreise": [
     "08127"
+   ]
+  },
+  {
+   "id": "08231-N09",
+   "name": "BIOS-BW, psychotherapeutische Akutversorgung für Gewaltopfer",
+   "kurz": "Psychotherapeutische Akutversorgung.",
+   "stichworte": "Gewalterfahrung, Trauma",
+   "traeger": "BIOS-BW e.V.",
+   "typ": "beides",
+   "gebiet": "Baden-Württemberg (im Pforzheimer Flyer genannt)",
+   "zeiten": "Mo–Fr 11–15 Uhr",
+   "kontakt": "Tel.: 0721 669 82 089\nwww.hilfe-fuer-opfer.de",
+   "zielgruppe": "Betroffene von Gewalt- und Sexualstraftaten",
+   "text": "Psychotherapeutische Akutversorgung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
    ]
   },
   {
@@ -2737,6 +3059,30 @@
    ]
   },
   {
+   "id": "08235-N06",
+   "name": "Caritas Zentrum Calw, Katholische Schwangerschaftsberatung",
+   "kurz": "Schwangerschaftsberatung und allgemeine Sozialberatung.",
+   "stichworte": "Schwangerschaft, Sozialberatung",
+   "traeger": "Caritas Schwarzwald-Gäu",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw (Raum Calw)",
+   "zeiten": "Erreichbar Di, Mi, Do (genaue Zeiten nicht angegeben); laut Frühe-Hilfen-Übersicht Di–Fr 9–12 Uhr",
+   "kontakt": "Hermann-Hesse-Platz 6, 75365 Calw\nTel.: 07051 92590",
+   "zielgruppe": "Schwangere, werdende Väter, Paare, junge Menschen, Alleinerziehende",
+   "text": "Schwangerschaftsberatung und allgemeine Sozialberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
    "id": "08417-004",
    "name": "Caritas, Beratungs- und Interventionsstellen Häusliche Gewalt (Albstadt, Balingen, Hechingen)",
    "kurz": "Beratungs- und Interventionsstellen Häusliche Gewalt.",
@@ -2942,6 +3288,28 @@
    ]
   },
   {
+   "id": "08317-N14",
+   "name": "Childhood-Haus Ortenau (Ortenauklinikum Offenburg-Kehl)",
+   "kurz": "Fachliche Anlaufstelle bei Verdacht auf Kindesmisshandlung/-missbrauch.",
+   "stichworte": "Kinderschutz, Misshandlung",
+   "traeger": "Ortenauklinikum Offenburg-Kehl",
+   "typ": "beides",
+   "gebiet": "Ortenaukreis",
+   "zeiten": "Mo–Fr 8–12 Uhr (laut Suchthilfenetzwerk)",
+   "kontakt": "Ebertplatz 12, 77654 Offenburg\nTel.: 0781 472-2360",
+   "zielgruppe": "Laut Infoblatt vor allem Fachkräfte (medizinisches Personal); Kinder bei Verdacht auf Misshandlung",
+   "text": "Fachliche Anlaufstelle bei Verdacht auf Kindesmisshandlung/-missbrauch.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
    "id": "08211-004",
    "name": "Cora Baden-Baden e.V., Verein gegen Missbrauch und Gewalt",
    "kurz": "Beratung anonym und kostenfrei, vor Ort und telefonisch (Deutsch, Englisch, Französisch); Themen u. a. Prävention, sexualisierte Gewalt über digitale Medien, rituelle Gewalt, Kinder/Jugendliche mit übergriffigem Verhalten; Zusatzangebot Therapie- oder traumapädagogische Unterstützung.",
@@ -2962,6 +3330,29 @@
    "regional": true,
    "kreise": [
     "08211"
+   ]
+  },
+  {
+   "id": "08221-N07",
+   "name": "Courage, Beratungsstelle für Frauen (Frauen helfen Frauen e.V. Heidelberg)",
+   "kurz": "Beratung bei Gewalt in der Beziehung und bei Trennung.",
+   "stichworte": "Partnerschaftsgewalt, Trennung",
+   "traeger": "Frauen helfen Frauen e.V. Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo, Di, Do 9:30–12 Uhr; Mi 14–17 Uhr",
+   "kontakt": "Mannheimer Straße 226, 69123 Heidelberg\nTel.: 06221 840740",
+   "zielgruppe": "Frauen in Gewaltbeziehungen sowie in Trennung oder Scheidung",
+   "text": "Beratung bei Gewalt in der Beziehung und bei Trennung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -3012,6 +3403,53 @@
    ]
   },
   {
+   "id": "08235-N08",
+   "name": "Deutscher Kinderschutzbund Kreisverband Calw",
+   "kurz": "Angebote des Kinderschutzbunds; Inhalte in der Quelle nicht beschrieben.",
+   "stichworte": "Kinderschutz, Familie",
+   "traeger": "Deutscher Kinderschutzbund KV Calw",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Nonnengasse 2, Calw\nTel.: 07051 934469",
+   "zielgruppe": "Kinder, Jugendliche, Familien (sinngemäß)",
+   "text": "Angebote des Kinderschutzbunds; Inhalte in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
+   "id": "08121-N13",
+   "name": "Deutscher Kinderschutzbund Kreisverband Heilbronn mit Hotline",
+   "kurz": "Beratung bei familiären Problemen, Vernachlässigung, Misshandlung.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Deutscher Kinderschutzbund, Kreisverband Heilbronn",
+   "typ": "beides",
+   "gebiet": "Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Hotline täglich 10–22 Uhr",
+   "kontakt": "Weinsberger Str. 91, 74076 Heilbronn\nTel.: 07131 178272\nHotline: 0162 898 77 68",
+   "zielgruppe": "Kinder, Jugendliche, Eltern",
+   "text": "Beratung bei familiären Problemen, Vernachlässigung, Misshandlung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08436-012",
    "name": "Deutscher Kinderschutzbund Kreisverband Ravensburg (Ortsverbände Isny, Bad Waldsee)",
    "kurz": "Kinderschutz; Hilfe bei Gewalt gegen Kinder (laut Presse).",
@@ -3032,6 +3470,29 @@
    "regional": true,
    "kreise": [
     "08436"
+   ]
+  },
+  {
+   "id": "08235-N09",
+   "name": "Deutscher Kinderschutzbund Ortsverband Oberes Nagoldtal (Nagold)",
+   "kurz": "Angebote des Kinderschutzbunds; Inhalte in der Quelle nicht beschrieben.",
+   "stichworte": "Kinderschutz, Familie",
+   "traeger": "Deutscher Kinderschutzbund OV Oberes Nagoldtal",
+   "typ": "beides",
+   "gebiet": "Raum Nagold (Landkreis Calw)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Zwingerweg 3, Nagold\nTel.: 07452 6648-0",
+   "zielgruppe": "Kinder, Jugendliche, Familien (sinngemäß)",
+   "text": "Angebote des Kinderschutzbunds; Inhalte in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -3124,6 +3585,53 @@
    "regional": true,
    "kreise": [
     "08436"
+   ]
+  },
+  {
+   "id": "08235-N04",
+   "name": "Diakonie Schuldnerberatung Nagold und Calw",
+   "kurz": "Schuldnerberatung.",
+   "stichworte": "Schulden",
+   "traeger": "Diakonie",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Nagold: Telefon Mo/Mi 10–12 Uhr, offen Di 15–17:30 Uhr; Calw: Telefon Di/Do 10–12:30 Uhr, offen Do 15–17:30 Uhr",
+   "kontakt": "Nagold: Tel. 07452 841042\nCalw: Tel. 07051 92487-218",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Schuldnerberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
+   "id": "08235-N03",
+   "name": "Diakonie Sozial- und Lebensberatung im Landkreis Calw (Calw, Nagold, Neuenbürg)",
+   "kurz": "Ehe-, Familien- und Lebensberatung, Sozialberatung.",
+   "stichworte": "Familie, Lebenskrise",
+   "traeger": "Diakonie",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Nagold Mo 11–12, Mi 14–15 Uhr; Calw Di und Do 11–12 Uhr; Neuenbürg Do 10:30–11:30 und 14–16 Uhr",
+   "kontakt": "Nagold: Hohe Str. 8, Tel. 07452 841029\nCalw: Badstr. 27, Tel. 07051 92487-0\nNeuenbürg: Poststr. 17, Tel. 07082 848010",
+   "zielgruppe": "Zielgruppe nicht angegeben",
+   "text": "Ehe-, Familien- und Lebensberatung, Sozialberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -3267,6 +3775,29 @@
    ]
   },
   {
+   "id": "08125-N05",
+   "name": "Diakonische Bezirksstelle Brackenheim, Lebens- und Sozialberatung",
+   "kurz": "Lebens- und Sozialberatung bei finanziellen und persönlichen Sorgen.",
+   "stichworte": "Soziale Hilfen, Geldsorgen",
+   "traeger": "Diakonie",
+   "typ": "pers",
+   "gebiet": "Raum Brackenheim (Landkreis Heilbronn)",
+   "zeiten": "Di 10–12 Uhr, Do 16–18 Uhr",
+   "kontakt": "Kirchstr. 10, 74336 Brackenheim\nTel.: 07135 9884-0",
+   "zielgruppe": "Zielgruppe nicht ausdrücklich angegeben",
+   "text": "Lebens- und Sozialberatung bei finanziellen und persönlichen Sorgen.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
+   ]
+  },
+  {
    "id": "08117-004",
    "name": "Diakonische Bezirksstelle Göppingen, Ehe-, Familien- und Lebensberatung",
    "kurz": "Beratung in Ehe-, Familien- und Lebensfragen.",
@@ -3313,6 +3844,29 @@
    ]
   },
   {
+   "id": "08316-N03",
+   "name": "Diakonisches Werk Emmendingen, Beratungsstelle für Schwangerschaft, Familienplanung und Sexualpädagogik",
+   "kurz": "Schwangerschaftskonfliktberatung mit Beratungsschein, Pränataldiagnostik, Begleitung bis zum 3. Lebensjahr, Verhütung/Familienplanung, Sexualpädagogik für Gruppen und Schulklassen, Gruppen für Alleinerziehende; Dolmetscher bei Bedarf.",
+   "stichworte": "Schwangerschaft, Sexualpädagogik, Familienplanung",
+   "traeger": "Diakonisches Werk Emmendingen",
+   "typ": "beides",
+   "gebiet": "Landkreis Emmendingen",
+   "zeiten": "Mo, Di, Do 9–12 und 14–16 Uhr; Mi, Fr 9–12 Uhr; Termine telefonisch",
+   "kontakt": "Karl-Friedrichstraße 20, 79312 Emmendingen\nTel.: 07641 91812 (Beratungstelefon 07641 918512)\nMail: info@diakonie-emmendingen.de",
+   "zielgruppe": "Schwangere, Paare, Alleinerziehende; Schulklassen und Gruppen (Sexualpädagogik)",
+   "text": "Schwangerschaftskonfliktberatung mit Beratungsschein, Pränataldiagnostik, Begleitung bis zum 3. Lebensjahr, Verhütung/Familienplanung, Sexualpädagogik für Gruppen und Schulklassen, Gruppen für Alleinerziehende; Dolmetscher bei Bedarf.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08316"
+   ]
+  },
+  {
    "id": "08336-008",
    "name": "Diakonisches Werk im Landkreis Lörrach, Schwangerschaftsberatung inkl. Konfliktberatung",
    "kurz": "Ergebnisoffene, auf Wunsch anonyme Beratung; Beratungsschein nach §§ 5, 6 SchKG; Mittel der Bundesstiftung Mutter und Kind; pränataldiagnostische Beratung.",
@@ -3355,6 +3909,52 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08325-N02",
+   "name": "donum vitae Kreisverband Rottweil, Schwangerschaftsberatungsstelle",
+   "kurz": "Persönliche Beratung, Beratungsschein nach §§ 5, 6 SchKG, Pränataldiagnostik, Beratung nach Abbruch, Prävention; Hilfe bei Geld, Partnerproblemen, Wohnung, Rechtsansprüchen bis zum 3. Lebensjahr des Kindes.",
+   "stichworte": "Schwangerschaft, Partnerschaft, Geld",
+   "traeger": "donum vitae Kreisverband Rottweil e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Rottweil",
+   "zeiten": "Mo und Do 13–16 Uhr; Di, Mi, Fr 9–12 Uhr; Termine auch nach Vereinbarung",
+   "kontakt": "Schützenstraße 7, 78628 Rottweil\nTel.: 0741 9420955",
+   "zielgruppe": "Schwangere in Not oder im Konflikt; auch Menschen mit Migrationshintergrund oder Behinderung; Beratung auch auf Englisch und Russisch",
+   "text": "Persönliche Beratung, Beratungsschein nach §§ 5, 6 SchKG, Pränataldiagnostik, Beratung nach Abbruch, Prävention; Hilfe bei Geld, Partnerproblemen, Wohnung, Rechtsansprüchen bis zum 3. Lebensjahr des Kindes.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08325"
+   ]
+  },
+  {
+   "id": "08237-N02",
+   "name": "donum vitae Kreisverein Freudenstadt (Schwangerenberatung, Horb am Neckar)",
+   "kurz": "Beratung bei Schwangerschaft und Geburt (bis zum 3. Lebensjahr des Kindes), Schwangerschaftskonflikt nach § 219 StGB, vertrauliche Geburt, Verhütung/Familienplanung, Partnerschafts- und Familienfragen; Beratungsschein; Mittel der Bundesstiftung Mutter und Kind. Kostenlos, auf Wunsch anonym.",
+   "stichworte": "Schwangerschaft, Familienplanung, Partnerschaft",
+   "traeger": "donum vitae Kreisverein Freudenstadt e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Freudenstadt",
+   "zeiten": "Öffnungszeiten laut Verzeichnis auf der Homepage des Trägers (donum-vitae-freudenstadt.de); Termine telefonisch vereinbaren",
+   "kontakt": "Schillerstraße 14, 72160 Horb a. N.\nTel.: 07451 6250810\nMail: info@donum-vitae-fds.de",
+   "zielgruppe": "Frauen, Männer, Paare, Familien und junge Menschen, unabhängig von Nationalität und Religion",
+   "text": "Beratung bei Schwangerschaft und Geburt (bis zum 3. Lebensjahr des Kindes), Schwangerschaftskonflikt nach § 219 StGB, vertrauliche Geburt, Verhütung/Familienplanung, Partnerschafts- und Familienfragen; Beratungsschein; Mittel der Bundesstiftung Mutter und Kind. Kostenlos, auf Wunsch anonym.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08237"
    ]
   },
   {
@@ -3450,6 +4050,73 @@
    ]
   },
   {
+   "id": "08425-N04",
+   "name": "Drogenhilfe Ulm/Alb-Donau e.V.",
+   "kurz": "Drogenhilfe; Angebote in der abgerufenen Quelle nicht beschrieben.",
+   "stichworte": "Drogen",
+   "traeger": "Drogenhilfe Ulm/Alb-Donau e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Ulm und Alb-Donau-Kreis (nach Vereinsname)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Radgasse 3, 89073 Ulm\nTel.: 0731 926093-0",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Drogenhilfe; Angebote in der abgerufenen Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
+   ]
+  },
+  {
+   "id": "08222-N05",
+   "name": "Drogenverein Mannheim e.V., Suchtberatung",
+   "kurz": "Beratung bei Drogenkonsum.",
+   "stichworte": "Illegale Drogen",
+   "traeger": "Drogenverein Mannheim e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Mo–Mi 9–17, Do 9–19, Fr 9–12 Uhr; offene Sprechstunde Di 10–13 und Do 16–19 Uhr",
+   "kontakt": "K 3, 11-14, 68159 Mannheim\nTel.: 0621 159000\nMail: info@drogenverein.de",
+   "zielgruppe": "Menschen mit illegalem Substanzgebrauch (laut Seitentext); Jugendangebote nicht angegeben",
+   "text": "Beratung bei Drogenkonsum.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
+   "id": "08326-N08",
+   "name": "Ehe-, Familien- und Lebensberatung / Psychologische Beratungsstelle Villingen (katholisch)",
+   "kurz": "Beratung bei Einzel- und Partnerschaftskrisen, Trennungsmediation, Therapie für Kinder und Jugendliche; Kosten nach Vereinbarung.",
+   "stichworte": "Familie, Partnerschaft",
+   "traeger": "Katholische Kirche (Träger in der Quelle als 'Kath. Kirchengemeinde Villingen' genannt)",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis (Raum Villingen)",
+   "zeiten": "Telefonische Terminvergabe Mo, Di, Do, Fr 9–11 Uhr, Di auch 15–17 Uhr; keine Terminvergabe per Mail",
+   "kontakt": "Kanzleigasse 30, 78050 Villingen-Schwenningen\nTel.: 07721 51090",
+   "zielgruppe": "Einzelne, Paare, Familien",
+   "text": "Beratung bei Einzel- und Partnerschaftskrisen, Trennungsmediation, Therapie für Kinder und Jugendliche; Kosten nach Vereinbarung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
    "id": "08425-004",
    "name": "ela Ulm, Beratung für Menschen in Prostitution",
    "kurz": "Beratung für Menschen in Prostitution.",
@@ -3539,6 +4206,54 @@
    "regional": true,
    "kreise": [
     "08226"
+   ]
+  },
+  {
+   "id": "08126-N01",
+   "name": "Erziehungs- und Jugendberatungsstelle Hohenlohekreis (Öhringen, Sprechstunde Künzelsau)",
+   "kurz": "Erziehungs-, Partnerschafts-, Trennungs- und Umgangsberatung; Einzelberatung für Jugendliche und junge Erwachsene; bei akuten Krisen möglichst Termin am selben Tag; Gruppen für Trennungskinder.",
+   "stichworte": "Erziehung, Familie, Jugend",
+   "traeger": "Evangelische Jugendhilfe Friedenshort gGmbH (unter Beteiligung des Landkreises)",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Öhringen Mo–Fr 8–17 Uhr; Künzelsau Mo, Di, Do 9–17 Uhr; Termin nach telefonischer Anmeldung",
+   "kontakt": "Tiele-Winckler-Str. 54, 74613 Öhringen\nTel.: 07941 6084-890\nMail: jugendberatung-hok@friedenshort.de\n(Außensprechstunde Künzelsau, Adresse in der Quelle nicht angegeben)",
+   "zielgruppe": "Eltern, Kinder, Jugendliche und junge Erwachsene bis 27 J.",
+   "text": "Erziehungs-, Partnerschafts-, Trennungs- und Umgangsberatung; Einzelberatung für Jugendliche und junge Erwachsene; bei akuten Krisen möglichst Termin am selben Tag; Gruppen für Trennungskinder.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
+   ]
+  },
+  {
+   "id": "08221-N02",
+   "name": "Erziehungsberatung der Stadt Heidelberg",
+   "kurz": "Kostenlose, vertrauliche Beratung bei Trennung/Scheidung, Pubertät, Erziehungsalltag, Schul- oder Ausbildungsstress, Konflikten zu Hause, Problemen mit Freunden.",
+   "stichworte": "Erziehung, Schulstress, Familienkonflikt",
+   "traeger": "Stadt Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg (Personen mit Wohnsitz in Heidelberg)",
+   "zeiten": "Mo–Do ganztags (laut Quelle), für Freitag keine Angabe",
+   "kontakt": "Plöck 2a, 69117 Heidelberg\nTel.: 06221 58-38080 (Anrufbeantworter)\nMail: erziehungsberatung@heidelberg.de",
+   "zielgruppe": "Eltern, Kinder, Jugendliche und junge Erwachsene; Fachkräfte und Ehrenamtliche zum Kinderschutz",
+   "text": "Kostenlose, vertrauliche Beratung bei Trennung/Scheidung, Pubertät, Erziehungsalltag, Schul- oder Ausbildungsstress, Konflikten zu Hause, Problemen mit Freunden.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -3747,6 +4462,29 @@
    ]
   },
   {
+   "id": "08125-N03",
+   "name": "Fachstelle für Schwangerschafts- und Schwangerschaftskonfliktberatung des Landkreises Heilbronn",
+   "kurz": "Schwangerschafts- und Schwangerschaftskonfliktberatung.",
+   "stichworte": "Schwangerschaft",
+   "traeger": "Landratsamt Heilbronn",
+   "typ": "beides",
+   "gebiet": "Landkreis Heilbronn",
+   "zeiten": "Mo–Fr 8–12 Uhr; Mo/Di/Do 13:30–15:30 Uhr; Mi 13:30–18 Uhr",
+   "kontakt": "Lerchenstr. 40, 74072 Heilbronn\nTel.: 07131 994-649",
+   "zielgruppe": "Einzelpersonen, Paare, Familien mit Fragen zur Schwangerschaft",
+   "text": "Schwangerschafts- und Schwangerschaftskonfliktberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
+   ]
+  },
+  {
    "id": "08231-004",
    "name": "Fachstelle häusliche Gewalt Pforzheim",
    "kurz": "Beratung bei häuslicher Gewalt und Stalking.",
@@ -3767,6 +4505,96 @@
    "regional": true,
    "kreise": [
     "08231"
+   ]
+  },
+  {
+   "id": "08236-N06",
+   "name": "Fachstelle Häusliche Gewalt Pforzheim Enzkreis",
+   "kurz": "Konfliktberatung, Anti-Gewalt-Trainings; nach Absprache Vermittlung eines Wohnplatzes für Wohnungsverwiesene.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Träger laut Mail-Domain: Frauenhaus Pforzheim",
+   "typ": "beides",
+   "gebiet": "Enzkreis (und Stadt Pforzheim)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 07231 457 63 33\nMail: fachstelle.haeuslichegewalt@frauenhaus-pforzheim.de\nwww.frauenhaus-pforzheim.de",
+   "zielgruppe": "Frauen, die von häuslicher oder sexualisierter Gewalt betroffen sind",
+   "text": "Konfliktberatung, Anti-Gewalt-Trainings; nach Absprache Vermittlung eines Wohnplatzes für Wohnungsverwiesene.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
+   "id": "08121-N09",
+   "name": "Fachstelle Internet- und Medienkonsum Heilbronn (Diakonie)",
+   "kurz": "Beratung bei problematischer Internet- und Mediennutzung.",
+   "stichworte": "Mediensucht, Internet, Gaming",
+   "traeger": "Diakonie Heilbronn",
+   "typ": "beides",
+   "gebiet": "Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Sprechzeiten Mo–Do, Termin nötig",
+   "kontakt": "Schellengasse 7–9, 74072 Heilbronn\nTel.: 07131 9644-51",
+   "zielgruppe": "Betroffene aller Altersgruppen und Angehörige",
+   "text": "Beratung bei problematischer Internet- und Mediennutzung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08221-N15",
+   "name": "Fachstelle Queeres Heidelberg (Amt für Chancengleichheit)",
+   "kurz": "Städtische Anlaufstelle für queere Themen und Vernetzung.",
+   "stichworte": "Queer, Vielfalt",
+   "traeger": "Stadt Heidelberg, Amt für Chancengleichheit",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Eppelheimer Straße 13, 69115 Heidelberg\nTel.: 06221 58-15225\nMail: queer@heidelberg.de",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Städtische Anlaufstelle für queere Themen und Vernetzung.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08221-N13",
+   "name": "Fachstelle Rainbow City Kids Heidelberg (IB Jugendtreff Kirchheim)",
+   "kurz": "Gruppe Queer Youth Heidelberg, Prävention und Fortbildung, Unterstützung für Schul-Safer-Spaces.",
+   "stichworte": "Queer, Coming-out, Diskriminierung",
+   "traeger": "Internationaler Bund (IB), Jugendtreff Kirchheim, gefördert von der Stadt Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "IB-Jugendtreff Kirchheim, Hegenichstraße 2a, Heidelberg (Stadtteil Kirchheim)\nMail: queer-youth-heidelberg@ib.de\nInstagram: @queeryouthheidelberg.ib",
+   "zielgruppe": "Queere Kinder und Jugendliche sowie Fachkräfte in Kitas, Schulen, Jugendarbeit",
+   "text": "Gruppe Queer Youth Heidelberg, Prävention und Fortbildung, Unterstützung für Schul-Safer-Spaces.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -3793,6 +4621,50 @@
    ]
   },
   {
+   "id": "08215-N02",
+   "name": "Fachstelle Sucht Bruchsal (bwlv), Suchtberatung mit Kinder- und Jugendgruppe",
+   "kurz": "Beratung bei Alkohol, illegalen Drogen, Nikotin, Medikamenten, Essstörungen, Glücksspiel und problematischer Mediennutzung. Kinder- und Jugendgruppe Bruchsal (ab 12 J.) zweimal im Monat freitags 15–17 Uhr. Suchtprävention in Schulen und Jugendhilfe.",
+   "stichworte": "Alkohol, Drogen, Mediensucht, Essstörung, Glücksspiel",
+   "traeger": "Baden-Württembergischer Landesverband für Prävention und Rehabilitation gGmbH (bwlv)",
+   "typ": "beides",
+   "gebiet": "Raum Bruchsal / nördlicher Landkreis Karlsruhe",
+   "zeiten": "Offene Sprechstunde Bruchsal Mo 14:30–17:00 Uhr; Sekretariat Mo, Di, Fr 9–12 Uhr, Do 9–13 Uhr, Mo 14–17 Uhr, Di–Do 14–16:30 Uhr; Außenstelle Wiesental offene Sprechstunde Mi 14–18 Uhr",
+   "kontakt": "Hildastr. 1, 76646 Bruchsal\nTel.: 07251 932384-0\nMail: fs-bruchsal@bw-lv.de\nAußenstelle Wiesental: Schanzenstr. 1a (St. Franziskushaus), Tel. 07254 953385; Termine über das Büro Bruchsal",
+   "zielgruppe": "Menschen mit Suchtproblemen, Angehörige und Partner; Kinder- und Jugendgruppe ab 12 Jahren; Beratung für Kinder und Jugendliche mit riskanter Mediennutzung und deren Eltern",
+   "text": "Beratung bei Alkohol, illegalen Drogen, Nikotin, Medikamenten, Essstörungen, Glücksspiel und problematischer Mediennutzung. Kinder- und Jugendgruppe Bruchsal (ab 12 J.) zweimal im Monat freitags 15–17 Uhr. Suchtprävention in Schulen und Jugendhilfe.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08215"
+   ]
+  },
+  {
+   "id": "08235-N01",
+   "name": "Fachstelle Sucht Calw (bwlv) mit Außenstellen Nagold und Bad Wildbad-Calmbach",
+   "kurz": "Suchtberatung, Prävention an Schulen (45 Präventionsveranstaltungen im Landkreis laut Jahresbericht).",
+   "stichworte": "Alkohol, Drogen, Essstörung",
+   "traeger": "Baden-Württembergischer Landesverband für Prävention und Rehabilitation gGmbH (bwlv)",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Telefon Mo–Fr 9–12 Uhr; Mo, Di, Mi, Fr 13–14 Uhr; Do 14–16 Uhr. Offene Sprechstunde ohne Termin: Nagold Di 10:30–12:30, Calw Do 13–15 Uhr",
+   "kontakt": "Bahnhofstraße 31, 75365 Calw\nTel.: 07051 93616\nMail: fs-calw@bw-lv.de\nAußenstelle Nagold: Marktstraße 12, 72202 Nagold\nAußenstelle Calmbach: Bahnhofstraße 10, 75323 Bad Wildbad",
+   "zielgruppe": "Menschen mit Suchtproblemen; Prävention für Schülerinnen und Schüler (Essstörungsprävention Klassen 7 und 8 seit 12/2025)",
+   "text": "Suchtberatung, Prävention an Schulen (45 Präventionsveranstaltungen im Landkreis laut Jahresbericht).",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
    "id": "08336-003",
    "name": "Fachstelle Sucht Lörrach (bwlv) mit Standorten Rheinfelden, Weil am Rhein, Zell im Wiesental",
    "kurz": "Suchtberatung (Alkohol, Medikamente, Medien, Glücksspiel, Nikotin).",
@@ -3812,6 +4684,50 @@
    "regional": true,
    "kreise": [
     "08336"
+   ]
+  },
+  {
+   "id": "08222-N06",
+   "name": "Fachstelle Sucht Mannheim (bwlv)",
+   "kurz": "Suchtberatung; Angehörige können Gespräche und Gruppen besuchen.",
+   "stichworte": "Alkohol, Glücksspiel, Internetsucht, Essstörung",
+   "traeger": "Baden-Württembergischer Landesverband für Prävention und Rehabilitation gGmbH (bwlv)",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Mo–Fr 8:30–12 Uhr, Mo/Mi/Do 13–16:30 Uhr, Di 13–19 Uhr; offene Sprechstunde Di 17–19 und Do 10–12 Uhr",
+   "kontakt": "Moltkestraße 2, 68165 Mannheim\nTel.: 0621 84250680\nMail: fs-mannheim@bw-lv.de",
+   "zielgruppe": "Menschen mit Problemen bei Alkohol, Medikamenten, Glücksspiel, Tabak, Internet, Essstörungen (Zuordnung laut Flyer unsicher); Jugendangebote nicht angegeben",
+   "text": "Suchtberatung; Angehörige können Gespräche und Gruppen besuchen.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
+   "id": "08317-N04",
+   "name": "Fachstelle Sucht Offenburg mit Jugend- und Drogenberatung (bwlv)",
+   "kurz": "Beratung, Vermittlung in Therapie, Gruppen; Jugend- und Drogenberatung; Kindergruppe 'Wellenreiter' für Kinder suchtkranker/psychisch kranker Eltern; Raucherentwöhnung u. a.",
+   "stichworte": "Alkohol, Drogen, Cannabis, Medien",
+   "traeger": "Baden-Württembergischer Landesverband für Prävention und Rehabilitation gGmbH (bwlv)",
+   "typ": "beides",
+   "gebiet": "Ortenaukreis (Raum Offenburg)",
+   "zeiten": "Telefon Mo–Fr 9–12, Mo–Do 13–16 Uhr; offene Sprechstunde Do 15–18 Uhr (Flyer 2024). Suchthilfenetzwerk nennt für die Jugend- und Drogenberatung zusätzlich offene Sprechstunde Mo 10–12 Uhr",
+   "kontakt": "Grabenallee 5 (Jugend- und Drogenberatung laut Suchthilfenetzwerk auch Hauptstr. 57), 77652 Offenburg\nTel.: 0781 919348-0\nMail: fs-offenburg@bw-lv.de\n(Außenstellen Achern und Hausach nach Vereinbarung)",
+   "zielgruppe": "Suchtgefährdete, Suchtkranke, Angehörige, Jugendliche und junge Erwachsene",
+   "text": "Beratung, Vermittlung in Therapie, Gruppen; Jugend- und Drogenberatung; Kindergruppe 'Wellenreiter' für Kinder suchtkranker/psychisch kranker Eltern; Raucherentwöhnung u. a.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
    ]
   },
   {
@@ -3878,6 +4794,50 @@
    "regional": true,
    "kreise": [
     "08327"
+   ]
+  },
+  {
+   "id": "08326-N02",
+   "name": "Fachstelle Sucht Villingen-Schwenningen (bwlv) mit Standorten Schwenningen und Donaueschingen",
+   "kurz": "Beratung; Kinder- und Jugendgruppe für Kinder suchtbelasteter Familien; FriDA (Frühintervention für junge Menschen und Familien); zeitnahe Termine für junge Menschen; Sozialpädagogische Familienhilfe Sucht.",
+   "stichworte": "Alkohol, Drogen, Familie",
+   "traeger": "bwlv gGmbH",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis",
+   "zeiten": "Mo–Do 8:30–12:30 Uhr; Mo 14–18 Uhr; Di, Mi 14–16:30 Uhr; Do 14–17 Uhr; Fr 8:30–14 Uhr; sonst nach Vereinbarung (Flyer nennt nicht, für welchen Standort)",
+   "kontakt": "Großherzog-Karl-Straße 6, 78050 Villingen-Schwenningen\nTel.: 07721 878646-0\nMail: fs-sbk@bw-lv.de\nSchwenningen: Marktplatz 14; Donaueschingen: Karlstraße 4",
+   "zielgruppe": "Suchtgefährdete, Angehörige, Kinder und Jugendliche aus suchtbelasteten Familien, junge Menschen",
+   "text": "Beratung; Kinder- und Jugendgruppe für Kinder suchtbelasteter Familien; FriDA (Frühintervention für junge Menschen und Familien); zeitnahe Termine für junge Menschen; Sozialpädagogische Familienhilfe Sucht.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
+   "id": "08337-N01",
+   "name": "Fachstelle Sucht Waldshut mit Jugend- und Drogenberatung und HaLT (bwlv)",
+   "kurz": "HaLT (Hart am Limit): Gespräch mit Jugendlichen unter 18 und Eltern nach Alkoholvorfall, Risikocheck-Gruppe, Prävention; Jugend- und Drogenberatung (seit 1991); Schulprävention.",
+   "stichworte": "Alkohol, Drogen, Sucht",
+   "traeger": "Baden-Württembergischer Landesverband für Prävention und Rehabilitation gGmbH (bwlv)",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Öffnungszeiten in den Quellen nicht angegeben – bitte prüfen; Gruppe 'Junge Hüpfer' laut Selbsthilfeverzeichnis alle zwei Wochen Di 10 Uhr in Lauchringen",
+   "kontakt": "Kaiserstraße 17, 79761 Waldshut-Tiengen\nTel.: 07751 896680\nMail: fs-waldshut@bw-lv.de",
+   "zielgruppe": "Suchtgefährdete, Angehörige, Jugendliche und junge Erwachsene",
+   "text": "HaLT (Hart am Limit): Gespräch mit Jugendlichen unter 18 und Eltern nach Alkoholvorfall, Risikocheck-Gruppe, Prävention; Jugend- und Drogenberatung (seit 1991); Schulprävention.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
    ]
   },
   {
@@ -3948,6 +4908,29 @@
    "regional": true,
    "kreise": [
     "08415"
+   ]
+  },
+  {
+   "id": "08316-N01",
+   "name": "Familienberatung Emmendingen (Beratung bei sexualisierter Gewalt und Prävention, bis 18 Jahre)",
+   "kurz": "Anonyme, kostenlose Beratung zu Prävention, sexualisierter Gewalt durch digitale Medien, Kindern und Jugendlichen, die Übergriffe begehen, und Klientinnen/Klienten mit Fluchthintergrund; pädagogische Hilfe bei Übergriffen unter Minderjährigen und beim Schutzkonzept. Deutsch oder Englisch.",
+   "stichworte": "Sexualisierte Gewalt, digitale Gewalt, Prävention",
+   "traeger": "Träger in der Quelle nicht genannt",
+   "typ": "beides",
+   "gebiet": "Landkreis Emmendingen",
+   "zeiten": "Mo–Fr 8–12 Uhr, Mo–Do 13:30–16 Uhr",
+   "kontakt": "Gartenstraße 30, 79312 Emmendingen\nTelefon/Mail: in der Quelle nicht angegeben (erster Kontakt schriftlich möglich)",
+   "zielgruppe": "Klientinnen und Klienten bis 18 Jahre (alle Geschlechtsidentitäten), Bezugspersonen, Fachkräfte",
+   "text": "Anonyme, kostenlose Beratung zu Prävention, sexualisierter Gewalt durch digitale Medien, Kindern und Jugendlichen, die Übergriffe begehen, und Klientinnen/Klienten mit Fluchthintergrund; pädagogische Hilfe bei Übergriffen unter Minderjährigen und beim Schutzkonzept. Deutsch oder Englisch.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08316"
    ]
   },
   {
@@ -4129,6 +5112,28 @@
    "regional": true,
    "kreise": [
     "08111"
+   ]
+  },
+  {
+   "id": "08425-003",
+   "name": "Frauen helfen Frauen e.V. Ulm, Frauenberatungsstelle und Frauenhaus",
+   "kurz": "Frauenberatung und Frauenhaus mit Angabe 24-Stunden-Erreichbarkeit laut Flyer.",
+   "stichworte": "Gewalt, Notfall",
+   "traeger": "Frauen helfen Frauen e.V. Ulm",
+   "typ": "beides",
+   "gebiet": "Raum Ulm; Alb-Donau-Kreis im Flyer nicht erwähnt",
+   "zeiten": "Laut Flyer von Oktober 2018: Beratung nachts, an Feiertagen und am Wochenende; eine eigene Rufnummer dafür nennt der Flyer nicht. Aktuelle Zeiten bitte erfragen.",
+   "kontakt": "Frauenberatungsstelle/Frauenhaus: Olgastraße 143 (Flyer 2018, mites.gob.es) bzw. Olgastraße 137 (Ministeriumsliste), 89073 Ulm\nTel.: 0731 619906\nMail: info@fhf-ulm.de\nwww.fhf-ulm.de",
+   "zielgruppe": "Frauen aus allen Kulturkreisen mit körperlicher, seelischer oder sexueller Gewalt (Partnerschaftsgewalt, Belästigung, Vergewaltigung, Missbrauch in der Kindheit, Zwangsheirat, Stalking)",
+   "text": "Frauenberatung und Frauenhaus mit Angabe 24-Stunden-Erreichbarkeit laut Flyer.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
    ]
   },
   {
@@ -4561,6 +5566,28 @@
    ]
   },
   {
+   "id": "08222-N12",
+   "name": "Frauen- und Kinderschutzhaus Heckertstift Mannheim (Caritas)",
+   "kurz": "Schutzunterkunft.",
+   "stichworte": "Häusliche Gewalt, Schutzunterkunft",
+   "traeger": "Caritasverband e.V. (laut Quelle)",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Postfach 10 14 55, 68014 Mannheim\nTel.: 0621 411068",
+   "zielgruppe": "Frauen und Kinder bei Gewalt",
+   "text": "Schutzunterkunft.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "08135-003",
    "name": "Frauen- und Kinderschutzhaus Heidenheim",
    "kurz": "Schutzhaus; Adresse aus Schutzgründen nur als Postfach.",
@@ -4625,6 +5652,28 @@
    "regional": true,
    "kreise": [
     "08337"
+   ]
+  },
+  {
+   "id": "08316-N04",
+   "name": "Frauen- und Kinderschutzhaus Landkreis Emmendingen (Caritasverband, in Planung/Bau)",
+   "kurz": "Laut Pressemitteilung des Landes (17.11.2025) wird das erste Frauen- und Kinderschutzhaus im Landkreis mit 22 Plätzen (11 Frauen mit Kindern) gefördert; Caritas übernimmt Fachleitung und Qualitätssicherung.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Caritasverband für den Landkreis Emmendingen e.V.",
+   "typ": "pers",
+   "gebiet": "Landkreis Emmendingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Kontaktdaten nicht angegeben; Träger: Caritasverband für den Landkreis Emmendingen e.V., Lessingstraße 36/1, 79312 Emmendingen, Tel. 07641 9214-0",
+   "zielgruppe": "Frauen und Kinder",
+   "text": "Laut Pressemitteilung des Landes (17.11.2025) wird das erste Frauen- und Kinderschutzhaus im Landkreis mit 22 Plätzen (11 Frauen mit Kindern) gefördert; Caritas übernimmt Fachleitung und Qualitätssicherung.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08316"
    ]
   },
   {
@@ -4852,6 +5901,50 @@
    ]
   },
   {
+   "id": "08215-N03",
+   "name": "Frauenhaus Geschütztes Wohnen Bruchsal",
+   "kurz": "Frauenhaus im Landkreis Karlsruhe; Aufnahmebedingungen nicht belegt.",
+   "stichworte": "Häusliche Gewalt, Schutzunterkunft",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Landkreis Karlsruhe (Standort Bruchsal)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Prinz-Wilhelm-Straße 3, 76646 Bruchsal\nTel.: 07251 7130324",
+   "zielgruppe": "Frauen (und Kinder) bei häuslicher Gewalt; Zielgruppe in der Quelle nicht näher beschrieben",
+   "text": "Frauenhaus im Landkreis Karlsruhe; Aufnahmebedingungen nicht belegt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08215"
+   ]
+  },
+  {
+   "id": "08221-N08",
+   "name": "Frauenhaus Heidelberg (Frauen helfen Frauen e.V.)",
+   "kurz": "Sichere Unterkunft für Frauen mit Kindern.",
+   "stichworte": "Häusliche Gewalt, Schutzunterkunft",
+   "traeger": "Frauen helfen Frauen e.V. Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg (Aufnahme laut Quelle nicht auf Heidelberg beschränkt angegeben)",
+   "zeiten": "Telefon Mo–Fr 9–12 Uhr; Notfallnummer 06221 831282 außerhalb dieser Zeiten",
+   "kontakt": "Postfach 102343, 69013 Heidelberg (anonymer Standort)\nTel.: 06221 833088\nNotfall außerhalb der Zeiten: 06221 831282",
+   "zielgruppe": "Frauen und ihre Kinder nach seelischer, körperlicher oder sexualisierter Gewalt",
+   "text": "Sichere Unterkunft für Frauen mit Kindern.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08119-006",
    "name": "Frauenhaus im Rems-Murr-Kreis (DRK)",
    "kurz": "Frauenhaus; Aufnahmebedingungen nicht belegt.",
@@ -5008,6 +6101,28 @@
    ]
   },
   {
+   "id": "08222-N10",
+   "name": "Fraueninformationszentrum Mannheim (Mannheimer Frauenhaus e.V.)",
+   "kurz": "Beratungsstelle des Vereins Mannheimer Frauenhaus.",
+   "stichworte": "Häusliche Gewalt",
+   "traeger": "Mannheimer Frauenhaus e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Eichendorffstr. 66-68, 68167 Mannheim\nTel.: 0621 379790",
+   "zielgruppe": "Frauen",
+   "text": "Beratungsstelle des Vereins Mannheimer Frauenhaus.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "08226-015",
    "name": "Frauennotruf Heidelberg / Männernotruf (fairmann), nutzbar für Betroffene im Rhein-Neckar-Kreis",
    "kurz": "Notruf und Beratung bei Gewalt.",
@@ -5027,6 +6142,28 @@
    "regional": true,
    "kreise": [
     "08226"
+   ]
+  },
+  {
+   "id": "08221-N09",
+   "name": "Frauennotruf Heidelberg gegen sexuelle Gewalt",
+   "kurz": "Beratung nach sexualisierter Gewalt.",
+   "stichworte": "Sexualisierte Gewalt",
+   "traeger": "Frauennotruf gegen sexuelle Gewalt e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo, Mi, Fr 10–12 Uhr; Di, Do 14–16 Uhr; persönliche Beratung nach Terminvereinbarung",
+   "kontakt": "Bergheimer Straße 135, 69115 Heidelberg\nTel. Beratung: 06221 183643\nTel. allgemein: 06221 181622\nMail: info@frauennotruf-heidelberg.de",
+   "zielgruppe": "Frauen und Mädchen ab 14 Jahren; laut zweiter Stadtseite auch inter, nichtbinäre, trans und agender Personen ab 14 nach sexualisierter Gewalt",
+   "text": "Beratung nach sexualisierter Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -5072,6 +6209,28 @@
    "regional": true,
    "kreise": [
     "08317"
+   ]
+  },
+  {
+   "id": "08337-N06",
+   "name": "Frühe Hilfen und Elternabende des Jugendamts Waldshut",
+   "kurz": "Kostenlose Elternabende (ca. 90 Minuten) zu Erziehungsthemen wie Grenzen, Medienkonsum, Resilienz, Konflikte, Rollenbilder bei Jungen; Anfrage über die Frühe-Hilfen-Kontaktstelle.",
+   "stichworte": "Erziehung, Medien, Familie",
+   "traeger": "Landratsamt Waldshut, Jugendamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Öffnungszeiten in der Quelle nicht angegeben",
+   "kontakt": "Landratsamt Waldshut, Kaiserstraße 110, 79761 Waldshut-Tiengen\nTel.: 07751 86-4341\nMail: Frühe.Hilfen@landkreis-waldshut.de",
+   "zielgruppe": "Eltern; Veranstaltungen in Kita, Schule, Gemeinde oder Verein",
+   "text": "Kostenlose Elternabende (ca. 90 Minuten) zu Erziehungsthemen wie Grenzen, Medienkonsum, Resilienz, Konflikte, Rollenbilder bei Jungen; Anfrage über die Frühe-Hilfen-Kontaktstelle.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
    ]
   },
   {
@@ -5163,6 +6322,28 @@
    "regional": true,
    "kreise": [
     "08435"
+   ]
+  },
+  {
+   "id": "08125-N04",
+   "name": "Gesundheitsamt Landkreis Heilbronn, anonyme HIV- und STI-Beratung",
+   "kurz": "Anonyme HIV-Beratung und -Tests, STI-Sprechstunde.",
+   "stichworte": "HIV, STI",
+   "traeger": "Landratsamt Heilbronn, Gesundheitsamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Heilbronn",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Lerchenstr. 40, 74072 Heilbronn\nTel.: 07131 994-100",
+   "zielgruppe": "Zielgruppe nicht eingegrenzt",
+   "text": "Anonyme HIV-Beratung und -Tests, STI-Sprechstunde.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
    ]
   },
   {
@@ -5300,6 +6481,28 @@
    ]
   },
   {
+   "id": "08221-N20",
+   "name": "Heidelberger Selbsthilfebüro",
+   "kurz": "Vermittlung zu Selbsthilfegruppen.",
+   "stichworte": "Selbsthilfe",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo 10–13, Di 14–16, Mi 10–13, Do 14–18 Uhr",
+   "kontakt": "Alte Eppelheimer Str. 40/1, 69115 Heidelberg\nTel.: 06221 184290",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Vermittlung zu Selbsthilfegruppen.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08212-022",
    "name": "IN VIA Karlsruhe (Mädchen-/Frauentreff, Bahnhofsmission, AMIA-Kontaktstelle)",
    "kurz": "Offener Treff für Mädchen und Frauen, inklusives Mädchenangebot, Bahnhofsmission, Kontaktstelle für Zugewanderte in arbeitsausbeuterischer Beschäftigung.",
@@ -5365,6 +6568,96 @@
    "regional": true,
    "kreise": [
     "08415"
+   ]
+  },
+  {
+   "id": "08126-N04",
+   "name": "Informations- und Kooperationsstelle gegen häusliche und sexuelle Gewalt Künzelsau",
+   "kurz": "Information und Beratung bei häuslicher und sexueller Gewalt.",
+   "stichworte": "Häusliche Gewalt, sexualisierte Gewalt",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Mo–Do 9–17 Uhr (Anrufbeantworter); erreichbar Mo 14–17 Uhr, Di–Do 9–12 Uhr",
+   "kontakt": "Adresse in der Quelle nicht angegeben\nTel.: 07940 939951",
+   "zielgruppe": "Betroffene Mädchen, Jungen und Angehörige",
+   "text": "Information und Beratung bei häuslicher und sexueller Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
+   ]
+  },
+  {
+   "id": "08221-N04",
+   "name": "Institut für analytische Kinder- und Jugendlichen-Psychotherapie Heidelberg, Beratungsstelle",
+   "kurz": "Von der Stadt Heidelberg als Erziehungsberatungsstelle genannt.",
+   "stichworte": "Psychische Belastung, Erziehung",
+   "traeger": "Institut für analytische Kinder- und Jugendlichen-Psychotherapie Heidelberg e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Lessingstraße 24, 69115 Heidelberg",
+   "zielgruppe": "Eltern, Kinder, Jugendliche und junge Erwachsene (allgemein für alle gelisteten Stellen angegeben)",
+   "text": "Von der Stadt Heidelberg als Erziehungsberatungsstelle genannt.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08221-N12",
+   "name": "Internationales Frauen- und Familienzentrum Heidelberg (IFZ)",
+   "kurz": "Sozialrechtliche und psychosoziale Beratung.",
+   "stichworte": "Migration, Sozialberatung",
+   "traeger": "Internationales Frauen- und Familienzentrum e.V. (Träger in der Quelle nicht ausgeschrieben)",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo, Di, Mi, Fr 12–14 Uhr; Do 9–10 Uhr",
+   "kontakt": "Theaterstraße 16, 69117 Heidelberg\nTel.: 06221 182334",
+   "zielgruppe": "Migrantinnen und ihre Familien",
+   "text": "Sozialrechtliche und psychosoziale Beratung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08221-N06",
+   "name": "Interventionsstelle für Frauen und Kinder Heidelberg (Frauen helfen Frauen e.V.)",
+   "kurz": "Beratung bei akuter Beziehungsgewalt, Zwangsheirat, Stalking.",
+   "stichworte": "Häusliche Gewalt, Stalking, Zwangsheirat",
+   "traeger": "Frauen helfen Frauen e.V. Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo, Di, Do 9:30–12 Uhr; Mi 14–17 Uhr",
+   "kontakt": "Mannheimer Straße 226, 69123 Heidelberg\nTel.: 06221 750135",
+   "zielgruppe": "Frauen und Mädchen mit akuter Gewalt in der Beziehung; Mädchen, denen Zwangsheirat droht; Stalking",
+   "text": "Beratung bei akuter Beziehungsgewalt, Zwangsheirat, Stalking.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -5457,6 +6750,50 @@
    "regional": true,
    "kreise": [
     "08212"
+   ]
+  },
+  {
+   "id": "08317-N05",
+   "name": "Jugend- und Drogenberatung Kehl 'Drobs' (bwlv)",
+   "kurz": "Sucht-, Familien- und Medienberatung, Prävention, Freizeitangebote.",
+   "stichworte": "Alkohol, Drogen, Medien",
+   "traeger": "bwlv gGmbH",
+   "typ": "beides",
+   "gebiet": "Raum Kehl/Achern (Ortenaukreis)",
+   "zeiten": "Mo, Di, Mi, Fr 9–12 Uhr; Mo–Do 14–16 Uhr; offene Sprechstunde Mo 16–18 Uhr",
+   "kontakt": "Bankstraße 5, 77694 Kehl\nTel.: 07851 994779-0\nMail: drobs-kehl@bw-lv.de\n(Außenstelle Achern: Tel. 07841 699021)",
+   "zielgruppe": "Jugendliche, junge Erwachsene, Eltern",
+   "text": "Sucht-, Familien- und Medienberatung, Prävention, Freizeitangebote.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08317-N06",
+   "name": "Jugend- und Drogenberatung Lahr (bwlv)",
+   "kurz": "Jugend- und Drogenberatung, Sucht.",
+   "stichworte": "Alkohol, Drogen",
+   "traeger": "bwlv gGmbH",
+   "typ": "beides",
+   "gebiet": "Raum Lahr (Ortenaukreis)",
+   "zeiten": "Mo–Mi 9–12 und 13–16 Uhr; Do 12–18 Uhr; Fr 9–14 Uhr",
+   "kontakt": "Jammstraße 2, 77933 Lahr\nTel.: 07821 923899-0\n(Außenstelle Zell a. H.: Tel. 07835 426761)",
+   "zielgruppe": "Jugendliche, junge Erwachsene, Eltern",
+   "text": "Jugend- und Drogenberatung, Sucht.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
    ]
   },
   {
@@ -5744,6 +7081,29 @@
    ]
   },
   {
+   "id": "08215-N01",
+   "name": "Jugendamt des Landkreises Karlsruhe (Landratsamt Karlsruhe)",
+   "kurz": "Kreisjugendamt als Anlaufstelle für Hilfen zur Erziehung, Beratung und Kinderschutz; konkrete Leistungen in der Quelle nicht beschrieben.",
+   "stichworte": "Familie, Erziehung, Kinderschutz",
+   "traeger": "Landratsamt Karlsruhe, Jugendamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Karlsruhe (ohne Stadt Karlsruhe)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Hausadresse: Wolfartsweierer Straße 5, 76131 Karlsruhe\nPostadresse: Beiertheimer Allee 2, 76137 Karlsruhe\nTel.: 0721 936-50\nMail: jugendamt@landratsamt-karlsruhe.de",
+   "zielgruppe": "Kinder, Jugendliche, Eltern (sinngemäß Jugendamt; Zielgruppe in der Quelle nicht beschrieben)",
+   "text": "Kreisjugendamt als Anlaufstelle für Hilfen zur Erziehung, Beratung und Kinderschutz; konkrete Leistungen in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08215"
+   ]
+  },
+  {
    "id": "08127-001",
    "name": "Jugendamt des Landkreises Schwäbisch Hall (Landratsamt)",
    "kurz": "Kreisjugendamt (Hilfen zur Erziehung, Kinderschutz, Jugendhilfe). Dieselbe Nummer 0791 755-7660 nennt die Broschüre 'Unterstützungsleistungen im Landkreis für Familien' (Stand 10/2025) für die Wirtschaftliche Jugendhilfe.",
@@ -5985,6 +7345,30 @@
    ]
   },
   {
+   "id": "08222-N01",
+   "name": "Jugendamt Mannheim, Bezirkssozialarbeit und Kindesschutzstelle",
+   "kurz": "Soziale Dienste je Stadtregion; Kindesschutzstelle bei akuter Gefährdung; Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche.",
+   "stichworte": "Familie, Kinderschutz, Hilfen zur Erziehung",
+   "traeger": "Stadt Mannheim, Jugendamt",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Jugendamt: R 1, 12, 68161 Mannheim, Tel. 0621 293-3631\nKindesschutzstelle bei dringendem Handlungsbedarf: Tel. 0621 293-3700\nKoordinierungsstelle Kinderschutz (Beratungsfachkraft): Tel. 0621 293-3890, Mail jugendamt.ief@mannheim.de\nBezirkssozialarbeit: Nord Tel. 0621 293-3951 (Speckweg 45-51); Neckarstadt Tel. 0621 293-9178 (Holzbauerstr. 6-8); Innenstadt/Ost Tel. 0621 293-3635 (R 1, 12); Süd Tel. 0621 293-6835 (Salzachstr. 10-12)\nEingliederungshilfe §35a SGB VIII: Tel. 0621 293-6640",
+   "zielgruppe": "Kinder, Jugendliche, Familien; Meldungen bei Kindeswohlgefährdung",
+   "text": "Soziale Dienste je Stadtregion; Kindesschutzstelle bei akuter Gefährdung; Eingliederungshilfe für seelisch behinderte Kinder und Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "RT-009",
    "name": "Jugendberatung",
    "kurz": "",
@@ -6130,6 +7514,54 @@
    ]
   },
   {
+   "id": "08325-N03",
+   "name": "Jugendberufsagentur Schwarzwald-Baar-Heuberg (JUBA, Online-Plattform jubasbh.de)",
+   "kurz": "Bündelt Unterstützung bei Berufsorientierung, Ausbildungsplatzsuche und schwierigen Lebenslagen wie Wohnungslosigkeit, Schulden oder gesundheitlichen Problemen. Kooperationsvereinbarung am 24.04.2026 unterzeichnet.",
+   "stichworte": "Ausbildung, Berufswahl, Lebenslage",
+   "traeger": "Agentur für Arbeit Rottweil – Villingen-Schwenningen mit Jobcentern und den Landkreisen Schwarzwald-Baar, Tuttlingen und Rottweil",
+   "typ": "online",
+   "gebiet": "Landkreise Rottweil, Schwarzwald-Baar, Tuttlingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Online: www.jubasbh.de\nAgentur für Arbeit Rottweil – Villingen-Schwenningen, Lantwattenstraße 2, 78050 Villingen-Schwenningen, Tel. 07721 209-246 (Pressestelle)",
+   "zielgruppe": "Junge Menschen beim Übergang Schule–Beruf",
+   "text": "Bündelt Unterstützung bei Berufsorientierung, Ausbildungsplatzsuche und schwierigen Lebenslagen wie Wohnungslosigkeit, Schulden oder gesundheitlichen Problemen. Kooperationsvereinbarung am 24.04.2026 unterzeichnet.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08325"
+   ]
+  },
+  {
+   "id": "08326-N10",
+   "name": "Jugendberufsagentur Schwarzwald-Baar-Heuberg (JUBA, Online-Plattform jubasbh.de)",
+   "kurz": "Bündelt Unterstützung bei Berufsorientierung, Ausbildungsplatzsuche und schwierigen Lebenslagen wie Wohnungslosigkeit, Schulden oder gesundheitlichen Problemen. Kooperationsvereinbarung am 24.04.2026 unterzeichnet.",
+   "stichworte": "Ausbildung, Berufswahl, Lebenslage",
+   "traeger": "Agentur für Arbeit Rottweil – Villingen-Schwenningen mit Jobcentern und den Landkreisen Schwarzwald-Baar, Tuttlingen und Rottweil",
+   "typ": "online",
+   "gebiet": "Landkreise Schwarzwald-Baar, Rottweil, Tuttlingen",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Online: www.jubasbh.de\nAgentur für Arbeit Rottweil – Villingen-Schwenningen, Lantwattenstraße 2, 78050 Villingen-Schwenningen, Tel. 07721 209-246 (Pressestelle)",
+   "zielgruppe": "Junge Menschen beim Übergang Schule–Beruf",
+   "text": "Bündelt Unterstützung bei Berufsorientierung, Ausbildungsplatzsuche und schwierigen Lebenslagen wie Wohnungslosigkeit, Schulden oder gesundheitlichen Problemen. Kooperationsvereinbarung am 24.04.2026 unterzeichnet.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
    "id": "jugendberufsagentur-tuebingen-jubatue-berufsberatu",
    "name": "Jugendberufsagentur Tübingen (jubaTÜ) & Berufsberatung Agentur für Arbeit",
    "kurz": "",
@@ -6152,6 +7584,53 @@
    ]
   },
   {
+   "id": "08119-N04",
+   "name": "Jugendberufsagentur Waiblingen",
+   "kurz": "Kostenlose und vertrauliche Beratung zu Ausbildung, Studium, Grundsicherung für unter 25-Jährige, Schulabschlüssen sowie sozialen Fragen (Kreisjugendamt bei Problemen zu Hause oder in der Schule).",
+   "stichworte": "Ausbildung, Übergang Schule–Beruf",
+   "traeger": "Agentur für Arbeit Waiblingen mit Jobcenter Rems-Murr, Kreisjugendamt, Staatlichem Schulamt, Beruflichen Schulen, Schulsozialarbeit",
+   "typ": "beides",
+   "gebiet": "Rems-Murr-Kreis (Raum Waiblingen)",
+   "zeiten": "Termin nach Vereinbarung (online buchbar)",
+   "kontakt": "Adresse und Telefon auf der Seite nicht angegeben; Terminbuchung online über die Agentur für Arbeit Waiblingen",
+   "zielgruppe": "Junge Menschen im Übergang Schule–Beruf, auch junge Erwachsene",
+   "text": "Kostenlose und vertrauliche Beratung zu Ausbildung, Studium, Grundsicherung für unter 25-Jährige, Schulabschlüssen sowie sozialen Fragen (Kreisjugendamt bei Problemen zu Hause oder in der Schule).",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08119"
+   ]
+  },
+  {
+   "id": "08221-N19",
+   "name": "Jugendberufshilfe des Kinder- und Jugendamts Heidelberg",
+   "kurz": "Unterstützung beim Übergang Schule–Beruf.",
+   "stichworte": "Schule, Ausbildung, Übergang",
+   "traeger": "Stadt Heidelberg, Kinder- und Jugendamt (Förderung Kultusministerium BW)",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg (Gemeinschaftsschulen, Realschulen, Internationale Gesamtschule)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Plöck 2a, 69117 Heidelberg\nTel.: 06221 58-31850",
+   "zielgruppe": "Benachteiligte Jugendliche ab Klasse 8, Übergang Schule und Beruf",
+   "text": "Unterstützung beim Übergang Schule–Beruf.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08115-003",
    "name": "Jugendgerichtshilfe des Landratsamts Böblingen",
    "kurz": "Beratung und Begleitung von Jugendlichen im Strafverfahren; Sozialpädagoginnen und Sozialarbeiter des Amts für Jugend ('keine Ankläger und keine Verteidiger').",
@@ -6171,6 +7650,28 @@
    "regional": true,
    "kreise": [
     "08115"
+   ]
+  },
+  {
+   "id": "08326-N06",
+   "name": "Jugendhaus Spektrum Villingen-Schwenningen (offener Treff, mobile Jugendarbeit)",
+   "kurz": "Offenes Jugendcafé, Beratung der mobilen Jugendarbeit, kostenlose Hausaufgabenhilfe.",
+   "stichworte": "Freizeit, Jugendarbeit",
+   "traeger": "Stadt Villingen-Schwenningen",
+   "typ": "pers",
+   "gebiet": "Stadt Villingen-Schwenningen (Schwenningen)",
+   "zeiten": "Mo–Fr 15–22 Uhr",
+   "kontakt": "Alleenstraße 16, 78054 Villingen-Schwenningen\nTel.: 07721 82-2233\nMail: Spektrum@villingen-schwenningen.de",
+   "zielgruppe": "Kinder und Jugendliche",
+   "text": "Offenes Jugendcafé, Beratung der mobilen Jugendarbeit, kostenlose Hausaufgabenhilfe.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
    ]
   },
   {
@@ -6474,6 +7975,29 @@
    ]
   },
   {
+   "id": "08317-N08",
+   "name": "Jugendmigrationsdienst Lahr (Diakonisches Werk Ortenau)",
+   "kurz": "Beratung u. a. zu Verfahren, Jobsuche, Anerkennung von Qualifikationen, Ausbildung; Nachhilfe; Mutter-Kind-Treff.",
+   "stichworte": "Migration, Ausbildung, Anerkennung",
+   "traeger": "Diakonisches Werk im Evangelischen Kirchenbezirk Ortenau",
+   "typ": "beides",
+   "gebiet": "Raum Lahr",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Bismarckstraße 2, 77933 Lahr\nTel.: 07821 3299840\nSekretariat Diakonisches Werk: 07821 9237630",
+   "zielgruppe": "Junge Migrantinnen und Migranten, 12–27 Jahre",
+   "text": "Beratung u. a. zu Verfahren, Jobsuche, Anerkennung von Qualifikationen, Ausbildung; Nachhilfe; Mutter-Kind-Treff.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
    "id": "08118-010",
    "name": "Jugendmigrationsdienst Ludwigsburg (Caritas)",
    "kurz": "Jugendmigrationsdienst.",
@@ -6517,6 +8041,98 @@
    "regional": true,
    "kreise": [
     "08336"
+   ]
+  },
+  {
+   "id": "08317-N07",
+   "name": "Jugendmigrationsdienst Offenburg (IN VIA)",
+   "kurz": "Jugendmigrationsdienst; konkrete Leistungen in der Quelle nicht beschrieben.",
+   "stichworte": "Migration, Ausbildung, Integration",
+   "traeger": "IN VIA Katholischer Verband für Mädchen- und Frauensozialarbeit in der Erzdiözese Freiburg e.V.",
+   "typ": "beides",
+   "gebiet": "Raum Offenburg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Wasserstraße 5, 77652 Offenburg\nTel.: 0781 919728340\nwww.invia-freiburg.de",
+   "zielgruppe": "Junge Menschen mit Migrationshintergrund (JMD allgemein 12–27 Jahre; in dieser Quelle nicht ausdrücklich genannt)",
+   "text": "Jugendmigrationsdienst; konkrete Leistungen in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08231-N02",
+   "name": "Jugendmigrationsdienst Pforzheim und Enzkreis (Internationaler Bund)",
+   "kurz": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
+   "stichworte": "Migration, Schule, Ausbildung",
+   "traeger": "Internationaler Bund (IB)",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim und Enzkreis",
+   "zeiten": "Termine nach telefonischer Vereinbarung",
+   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\njugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
+   "zielgruppe": "Junge Menschen mit Migrationshintergrund (Altersgrenze in der Quelle nicht genannt)",
+   "text": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08236-N04",
+   "name": "Jugendmigrationsdienst Pforzheim und Enzkreis (Internationaler Bund)",
+   "kurz": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
+   "stichworte": "Migration, Schule, Ausbildung",
+   "traeger": "Internationaler Bund (IB)",
+   "typ": "beides",
+   "gebiet": "Enzkreis",
+   "zeiten": "Termine nach telefonischer Vereinbarung",
+   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\njugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
+   "zielgruppe": "Junge Menschen mit Migrationshintergrund (Altersgrenze in der Quelle nicht genannt)",
+   "text": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
+   "id": "08326-N04",
+   "name": "Jugendmigrationsdienst Villingen-Schwenningen (Caritas Schwarzwald-Baar-Kreis und Diakonisches Werk)",
+   "kurz": "Jugendmigrationsdienst.",
+   "stichworte": "Migration, Ausbildung, Integration",
+   "traeger": "Caritasverband für den Schwarzwald-Baar-Kreis e.V.; Diakonisches Werk Villingen",
+   "typ": "beides",
+   "gebiet": "Villingen-Schwenningen (Stadt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Caritasverband für den Schwarzwald-Baar-Kreis: Gerwigstraße 6, 78050 VS, Tel. 07721 840-70, info@caritas-sbk.de\nDiakonisches Werk Villingen: Mönchweiler Straße 4, 78048 VS, Tel. 07721 845-150",
+   "zielgruppe": "Junge Zugewanderte, 12–27 Jahre",
+   "text": "Jugendmigrationsdienst.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
    ]
   },
   {
@@ -6706,6 +8322,29 @@
    ]
   },
   {
+   "id": "08125-N02",
+   "name": "JuMeo, Psychologische Jugendberatung des Landkreises Heilbronn",
+   "kurz": "Psychologische Beratung für Jugendliche, auch anonym.",
+   "stichworte": "Jugend, psychische Belastung",
+   "traeger": "Landratsamt Heilbronn",
+   "typ": "beides",
+   "gebiet": "Landkreis Heilbronn",
+   "zeiten": "Mo–Fr 8–12 Uhr; Mo/Di/Do 13:30–15:30 Uhr; Mi 13:30–18 Uhr (laut Wegweiser 2025)",
+   "kontakt": "Lerchenstr. 40, 74072 Heilbronn\nTel.: 07131 994-338",
+   "zielgruppe": "Jugendliche unter 21 J. im Landkreis, auch anonym",
+   "text": "Psychologische Beratung für Jugendliche, auch anonym.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
+   ]
+  },
+  {
    "id": "08125-002",
    "name": "JuMäX, Fachstelle für Hilfe nach sexuellem Missbrauch an Jungen und Mädchen (Landratsamt Heilbronn)",
    "kurz": "Fachstelle für Hilfe nach sexuellem Missbrauch.",
@@ -6798,6 +8437,29 @@
    ]
   },
   {
+   "id": "08126-N07",
+   "name": "Katholische Schwangerschaftsberatung Caritas Künzelsau und Öhringen",
+   "kurz": "Schwangerschaftsberatung.",
+   "stichworte": "Schwangerschaft",
+   "traeger": "Caritas Heilbronn-Hohenlohe",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Caritas-Zentrum Künzelsau: Kirchplatz 12, 74653 Künzelsau, Tel. 07940 93530\nÖhringen: Tel. 07941 2074141",
+   "zielgruppe": "Unabhängig von Religion und Nationalität",
+   "text": "Schwangerschaftsberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
+   ]
+  },
+  {
    "id": "08436-010",
    "name": "Katholische Schwangerschaftsberatung Caritas Ravensburg",
    "kurz": "Schwangerenberatung, Stiftungsmittel; ohne Beratungsschein; auch Onlineberatung.",
@@ -6845,6 +8507,52 @@
    ]
   },
   {
+   "id": "08135-N03",
+   "name": "Katholische Schwangerschaftsberatung Heidenheim (Caritas Ost-Württemberg)",
+   "kurz": "Schwangerschaftsberatung.",
+   "stichworte": "Schwangerschaft",
+   "traeger": "Caritasverband der Diözese Rottenburg-Stuttgart (Caritas Ost-Württemberg, Zentrum Heidenheim)",
+   "typ": "beides",
+   "gebiet": "Landkreis Heidenheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Kurt-Bittel-Str. 8, 89518 Heidenheim\nTel.: 07321 35900",
+   "zielgruppe": "Schwangere und Familien (nicht näher angegeben)",
+   "text": "Schwangerschaftsberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08135"
+   ]
+  },
+  {
+   "id": "08316-N02",
+   "name": "Katholische Schwangerschaftsberatungsstelle Caritasverband für den Landkreis Emmendingen",
+   "kurz": "Beratung zu Schwangerschaft, Verhütung, Anträgen auf finanzielle Hilfen (Bundesstiftung Mutter und Kind), Pränataldiagnostik; stellt keinen Beratungsschein nach §§ 5, 6 SchKG aus.",
+   "stichworte": "Schwangerschaft, Verhütung",
+   "traeger": "Caritasverband für den Landkreis Emmendingen e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Emmendingen",
+   "zeiten": "Mo und Do 14–16 Uhr, Mi und Fr 10–12 Uhr, sonst nach Vereinbarung",
+   "kontakt": "Lessingstraße 36/1, 79312 Emmendingen\nTel.: 07641 92140\nCaritas-Zentrale: 07641 9214-0, kontakt@caritas-emmendingen.de",
+   "zielgruppe": "Schwangere, Alleinerziehende, Familien",
+   "text": "Beratung zu Schwangerschaft, Verhütung, Anträgen auf finanzielle Hilfen (Bundesstiftung Mutter und Kind), Pränataldiagnostik; stellt keinen Beratungsschein nach §§ 5, 6 SchKG aus.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08316"
+   ]
+  },
+  {
    "id": "08225-007",
    "name": "Katholische Schwangerschaftsberatungsstelle des Caritasverbands (Mosbach und Buchen)",
    "kurz": "Beratung vor, während und nach der Schwangerschaft, Fragen zu Sozialleistungen, Hilfen in Notlagen (Bundesstiftung Mutter und Kind), vertrauliche Geburt, Beratung zu Sexualität und Verhütung, Kostenhilfe für Verhütung.",
@@ -6866,6 +8574,29 @@
    "regional": true,
    "kreise": [
     "08225"
+   ]
+  },
+  {
+   "id": "08121-N06",
+   "name": "Katholische Schwangerschaftsberatungsstelle Heilbronn (Caritas)",
+   "kurz": "Beratung zu Schwangerschaft, Geburt, Elternschaft.",
+   "stichworte": "Schwangerschaft",
+   "traeger": "Caritas Heilbronn-Hohenlohe",
+   "typ": "beides",
+   "gebiet": "Stadt und Landkreis Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Mo–Fr 8:15–12 Uhr, Mo–Do 13:30–16:30 Uhr; Chat Fr 13:30–15 Uhr",
+   "kontakt": "Bahnhofstr. 13 (Heinrich-Fries-Haus), 74072 Heilbronn\nTel.: 07131 741-9000",
+   "zielgruppe": "Schwangere, Eltern, auch Teenager",
+   "text": "Beratung zu Schwangerschaft, Geburt, Elternschaft.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
    ]
   },
   {
@@ -6914,6 +8645,30 @@
    ]
   },
   {
+   "id": "08221-N01",
+   "name": "Kinder- und Jugendamt Heidelberg, Sozialer Dienst",
+   "kurz": "Beratung und Hilfe bei familiären Problemen (Eltern-Kind-Beziehung, Schule, Verhaltensauffälligkeiten), Trennung/Scheidung, Sucht, Gewalt, Missbrauch; Hilfe zur Erziehung, Eingliederungshilfe für seelisch beeinträchtigte Kinder und Jugendliche, Kinderschutz.",
+   "stichworte": "Familie, Erziehung, Kinderschutz",
+   "traeger": "Stadt Heidelberg, Kinder- und Jugendamt",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Kinder- und Jugendamt, Eppelheimer Str. 13, 69115 Heidelberg\nTel.: 06221 58-31500\nMail: jugendamt@heidelberg.de",
+   "zielgruppe": "Kinder, Jugendliche, Eltern und andere Erziehungsberechtigte",
+   "text": "Beratung und Hilfe bei familiären Problemen (Eltern-Kind-Beziehung, Schule, Verhaltensauffälligkeiten), Trennung/Scheidung, Sucht, Gewalt, Missbrauch; Hilfe zur Erziehung, Eingliederungshilfe für seelisch beeinträchtigte Kinder und Jugendliche, Kinderschutz.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08211-015",
    "name": "Kinder- und Jugendbüro Baden-Baden",
    "kurz": "Anlaufstelle für Kinder und Jugendliche (Angebotsbeschreibung nicht abrufbar).",
@@ -6933,6 +8688,28 @@
    "regional": true,
    "kreise": [
     "08211"
+   ]
+  },
+  {
+   "id": "08317-N09",
+   "name": "Kinder- und Jugendbüro der Stadt Lahr",
+   "kurz": "Freizeitangebote und offene Beratungssprechzeiten für Kinder und Jugendliche.",
+   "stichworte": "Freizeit, Beratung, Jugendarbeit",
+   "traeger": "Stadt Lahr",
+   "typ": "beides",
+   "gebiet": "Stadt Lahr",
+   "zeiten": "Offene Sprechzeiten für Beratung (Zeiten in der Quelle nicht angegeben)",
+   "kontakt": "Jammstraße 9, 77933 Lahr\nTel.: 07821 920888-0\nMail: kinder-jugendbuero@lahr.de",
+   "zielgruppe": "Kinder und Jugendliche bis 20 Jahre",
+   "text": "Freizeitangebote und offene Beratungssprechzeiten für Kinder und Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
    ]
   },
   {
@@ -6956,6 +8733,51 @@
    "regional": true,
    "kreise": [
     "08119"
+   ]
+  },
+  {
+   "id": "08326-N05",
+   "name": "Kinder- und Jugendhilfe der Stadt Villingen-Schwenningen",
+   "kurz": "Erziehungsberatung, Kinderschutz und Hilfen zur Erziehung.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Stadt Villingen-Schwenningen",
+   "typ": "beides",
+   "gebiet": "Stadt Villingen-Schwenningen",
+   "zeiten": "Mo–Do 8:30–11:30 und 14–16 Uhr, Fr 8:30–12 Uhr, oder nach Vereinbarung",
+   "kontakt": "Justinus-Kerner-Straße 7, 78048 Villingen-Schwenningen\nTel.: 07721 82-1209\nMail: KJH@villingen-schwenningen.de",
+   "zielgruppe": "Eltern, Kinder, Jugendliche",
+   "text": "Erziehungsberatung, Kinderschutz und Hilfen zur Erziehung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
+   "id": "08317-N12",
+   "name": "Kinder- und Jugendpsychiatrie MediClin Klinik an der Lindenhöhe (Offenburg)",
+   "kurz": "Behandlung u. a. bei emotionalen Störungen und Verhaltensauffälligkeiten.",
+   "stichworte": "Psychische Erkrankung",
+   "traeger": "MediClin",
+   "typ": "pers",
+   "gebiet": "Ortenaukreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Bertha-von-Suttner-Straße 1, 77654 Offenburg\nTel.: 0781 91920",
+   "zielgruppe": "Patientinnen und Patienten bis 18 Jahre aus dem Ortenaukreis",
+   "text": "Behandlung u. a. bei emotionalen Störungen und Verhaltensauffälligkeiten.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
    ]
   },
   {
@@ -7025,6 +8847,29 @@
    ]
   },
   {
+   "id": "08417-N01",
+   "name": "Kinder-, Jugend- und Familienberatung des Kreisjugendamts Zollernalbkreis (Beratungsstellen Albstadt und Hechingen)",
+   "kurz": "Kinder-, Jugend- und Familienberatung des Jugendamts; Adressen der Beratungsstellen in den Quellen nicht angegeben.",
+   "stichworte": "Familie, Erziehung, Jugendhilfe",
+   "traeger": "Landratsamt Zollernalbkreis, Kreisjugendamt",
+   "typ": "beides",
+   "gebiet": "Zollernalbkreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Beratungsstelle Albstadt: Tel. 07431 8000-1255\nBeratungsstelle Hechingen: Tel. 07471 9309-1710\nJugendamt Albstadt (laut Stellenanzeige): Tel. 07431 8000-1254",
+   "zielgruppe": "Eltern, Kinder, Jugendliche, junge Erwachsene, Familien",
+   "text": "Kinder-, Jugend- und Familienberatung des Jugendamts; Adressen der Beratungsstellen in den Quellen nicht angegeben.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08417"
+   ]
+  },
+  {
    "id": "UL-002",
    "name": "Kinder-/Jugendnotruf des Kinderschutzbundes Ulm/Neu-Ulm",
    "kurz": "",
@@ -7071,6 +8916,29 @@
    ]
   },
   {
+   "id": "08221-N05",
+   "name": "Kinderschutz-Zentrum Heidelberg der AWO",
+   "kurz": "Beratung bei Misshandlung, sexualisierter Gewalt und Vernachlässigung.",
+   "stichworte": "Gewalt, Missbrauch, Vernachlässigung",
+   "traeger": "Arbeiterwohlfahrt Kreisverband Heidelberg",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Mo–Fr 10–12 und 14–16 Uhr",
+   "kontakt": "Adlerstraße 1/6, 69123 Heidelberg\nTel.: 06221 7392132",
+   "zielgruppe": "Kinder und Jugendliche sowie alle, die mit Gewalt gegen sie konfrontiert sind",
+   "text": "Beratung bei Misshandlung, sexualisierter Gewalt und Vernachlässigung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08435-018",
    "name": "Kinderschutzbund Friedrichshafen",
    "kurz": "Kinderschutz, Beratung und Unterstützung für Kinder und Familien.",
@@ -7094,6 +8962,75 @@
    ]
   },
   {
+   "id": "08317-N13",
+   "name": "Kinderschutzbund Ortenau (Offenburg)",
+   "kurz": "Beratung für Kinder, Jugendliche, Eltern und Bezugspersonen.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Deutscher Kinderschutzbund Ortenau",
+   "typ": "beides",
+   "gebiet": "Ortenaukreis",
+   "zeiten": "Mo–Fr 9–12 Uhr",
+   "kontakt": "Hindenburgstraße 28, 77654 Offenburg\nTel.: 0781 43338",
+   "zielgruppe": "Kinder, Jugendliche, Eltern, Bezugspersonen",
+   "text": "Beratung für Kinder, Jugendliche, Eltern und Bezugspersonen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08119-N03",
+   "name": "Kinderschutzbund Rems-Murr-Kreis (Schorndorf)",
+   "kurz": "Anlaufstelle zu Kinderschutz und Familienfragen; Angebote in der Quelle nicht beschrieben.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Deutscher Kinderschutzbund Rems-Murr-Kreis",
+   "typ": "beides",
+   "gebiet": "Rems-Murr-Kreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Karlstr. 19, 73614 Schorndorf\nTel.: 07181 88 77 17",
+   "zielgruppe": "Kinder, Jugendliche, Familien (Zielgruppe nicht ausführlich beschrieben)",
+   "text": "Anlaufstelle zu Kinderschutz und Familienfragen; Angebote in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08119"
+   ]
+  },
+  {
+   "id": "08126-N05",
+   "name": "Kinderschutzbund Öhringen/Hohenlohekreis",
+   "kurz": "Telefonische Beratung für Familien.",
+   "stichworte": "Familie, Kinderschutz",
+   "traeger": "Deutscher Kinderschutzbund Öhringen/Hohenlohekreis e.V.",
+   "typ": "online",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Adresse in der Quelle nicht angegeben\nTel.: 07941 34906",
+   "zielgruppe": "Familien (telefonische Beratung)",
+   "text": "Telefonische Beratung für Familien.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
+   ]
+  },
+  {
    "id": "UL-003",
    "name": "Kinderschutzstelle der Stadt Ulm",
    "kurz": "",
@@ -7113,6 +9050,29 @@
    "regional": true,
    "kreise": [
     "08421"
+   ]
+  },
+  {
+   "id": "08337-N07",
+   "name": "KISS Kontaktstelle Selbsthilfe im Gesundheitsamt Waldshut",
+   "kurz": "Vermittlung in Selbsthilfegruppen; kostenlos, anonym; Verzeichnis nennt keine Krisen- oder Notfallnummer.",
+   "stichworte": "Selbsthilfe, psychische Belastung",
+   "traeger": "Landratsamt Waldshut, Gesundheitsamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Gesundheitsamt, Im Wallgraben 34, 79761 Waldshut-Tiengen\nTel.: 07751 865133",
+   "zielgruppe": "Menschen mit gesundheitlichen und seelischen Belastungen; Selbsthilfegruppen (u. a. für junge Menschen mit psychischer Erkrankung 18–35, Kinder- und Jugendtrauergruppe, Queer Treff)",
+   "text": "Vermittlung in Selbsthilfegruppen; kostenlos, anonym; Verzeichnis nennt keine Krisen- oder Notfallnummer.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
    ]
   },
   {
@@ -7451,6 +9411,30 @@
    ]
   },
   {
+   "id": "08126-N08",
+   "name": "Kreisdiakonieverband Hohenlohekreis, Sozial- und Lebensberatung (Öhringen und Künzelsau)",
+   "kurz": "Sozial-, Lebens-, Ehe- und Familienberatung.",
+   "stichworte": "Soziale Hilfen, Lebenskrise",
+   "traeger": "Kreisdiakonieverband Hohenlohekreis",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Öhringen: Tel. 07941 913340\nKünzelsau: Tel. 07940 2192\n(Adressen in der Quelle nicht angegeben)",
+   "zielgruppe": "Ratsuchende mit vielfältigen Problemlagen",
+   "text": "Sozial-, Lebens-, Ehe- und Familienberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GELD",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
+   ]
+  },
+  {
    "id": "08435-001",
    "name": "Kreisjugendamt Bodenseekreis (Landratsamt), Allgemeiner Sozialer Dienst",
    "kurz": "Unterstützung für Kinder, Jugendliche und Eltern in schwierigen Zeiten (Familienunterstützung, Jugendbegleitung, Kinderschutz, Unterhaltsvorschuss).",
@@ -7716,6 +9700,29 @@
    ]
   },
   {
+   "id": "08235-N12",
+   "name": "Kreisjugendring Calw, Jugendschutz und Individuelle Lernbegleitung",
+   "kurz": "Fachberatung Jugendarbeit, Jugendschutz, ehrenamtliche Lernbegleitung beim Übergang Schule–Beruf, Qualipass.",
+   "stichworte": "Schule, Berufsübergang, Jugendschutz",
+   "traeger": "Kreisjugendring Calw e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Eduard-Conz-Str. 9, 75365 Calw\nTel.: 07051 160477 (Geschäftsstelle)\nwww.kjr-calw.de",
+   "zielgruppe": "Jugendliche, Jugendverbände, Schulen; Lernbegleitung für Schülerinnen und Schüler ab Klasse 7",
+   "text": "Fachberatung Jugendarbeit, Jugendschutz, ehrenamtliche Lernbegleitung beim Übergang Schule–Beruf, Qualipass.",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
    "id": "08111-002",
    "name": "Krisen- und Notfalldienst der eva (KND Stuttgart)",
    "kurz": "Krisen- und Notfalldienst; kein 24-Stunden-Dienst, Nacht nicht abgedeckt.",
@@ -7902,6 +9909,29 @@
    ]
   },
   {
+   "id": "08121-N12",
+   "name": "lichtblick-TAK Heilbronn, Begleitung trauernder Kinder und Jugendlicher",
+   "kurz": "Begleitung bei Trauer, keine Therapie.",
+   "stichworte": "Trauer, Verlust",
+   "traeger": "lichtblick-TAK e.V.",
+   "typ": "beides",
+   "gebiet": "Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Allee 29, 74072 Heilbronn\nTel.: 0700 11 22 44 77 (Anrufbeantworter)",
+   "zielgruppe": "Trauernde Kinder, Jugendliche, Familien",
+   "text": "Begleitung bei Trauer, keine Therapie.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08231-003",
    "name": "Lilith e.V., Beratungsstelle gegen sexuellen Missbrauch für Mädchen und Jungen",
    "kurz": "Prävention, Information und Beratungsstelle gegen sexuellen Missbrauch für Jungen und Mädchen.",
@@ -7970,6 +10000,51 @@
    "regional": true,
    "kreise": [
     "08311"
+   ]
+  },
+  {
+   "id": "08222-N13",
+   "name": "Mannheimer Frauenhaus e.V.",
+   "kurz": "Schutzunterkunft.",
+   "stichworte": "Häusliche Gewalt, Schutzunterkunft",
+   "traeger": "Mannheimer Frauenhaus e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Postfach 12 13 48, 68064 Mannheim\nTel.: 0621 744242",
+   "zielgruppe": "Frauen und Kinder bei Gewalt",
+   "text": "Schutzunterkunft.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
+   "id": "08425-N01",
+   "name": "Migrationsberatung für 12- bis 27-Jährige in Ehingen (Internationaler Bund)",
+   "kurz": "Migrationsberatung für junge Zugewanderte (Jugendmigrationsdienst-Zielgruppe).",
+   "stichworte": "Migration, Integration",
+   "traeger": "Internationaler Bund",
+   "typ": "pers",
+   "gebiet": "Raum Ehingen (Alb-Donau-Kreis)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Talstr. 21, 89584 Ehingen (Donau)\nTel.: 07391 54813",
+   "zielgruppe": "Anerkannte Geflüchtete und Kontingentflüchtlinge von 12 bis 27 J.",
+   "text": "Migrationsberatung für junge Zugewanderte (Jugendmigrationsdienst-Zielgruppe).",
+   "schlag": " ",
+   "kacheln": [
+    "SCHULE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
    ]
   },
   {
@@ -8105,28 +10180,6 @@
    "regional": true,
    "kreise": [
     "08327"
-   ]
-  },
-  {
-   "id": "08121-008",
-   "name": "Mitternachtsmission Heilbronn, Fachberatungsstelle für Betroffene von Menschenhandel",
-   "kurz": "Fachberatung bei Menschenhandel.",
-   "stichworte": "Menschenhandel, Ausbeutung",
-   "traeger": "Mitternachtsmission Heilbronn",
-   "typ": "online",
-   "gebiet": "Stadt Heilbronn",
-   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Postfach 26 3, 74016 Heilbronn\nTel.: 07131 3901491\nNotfalltelefon: 07131 84531",
-   "zielgruppe": "Betroffene von Menschenhandel",
-   "text": "Fachberatung bei Menschenhandel.",
-   "schlag": " ",
-   "kacheln": [
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08121"
    ]
   },
   {
@@ -8439,7 +10492,7 @@
    "typ": "beides",
    "gebiet": "Rems-Murr-Kreis (nach Standort)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Backnang: Caritas-Zentrum, Alberstraße 8, 71522 Backnang, Tel.: 07191 9115610\nFellbach (inkl. Kernen): Träger KDV, Heinrich-Küderli-Str. 61, 71332 Waiblingen, Tel.: 07151 95919-129 oder -125\nSchorndorf: DRK, Karlstraße 19, 73614 Schorndorf, Tel.: 07181 930 8655\nWaiblingen: pro familia, Alter Postplatz 17, Tel.: 07151 98114 8940; Caritas-Zentrum, Talstraße 12, Tel.: 07151 1724-28",
+   "kontakt": "Backnang: Caritas-Zentrum, Albertstraße 8, 71522 Backnang, Tel.: 07191 9115610\nFellbach (inkl. Kernen): Träger KDV, Heinrich-Küderli-Str. 61, 71332 Waiblingen, Tel.: 07151 95919-129 oder -125\nSchorndorf: DRK, Karlstraße 19, 73614 Schorndorf, Tel.: 07181 930 8655\nWaiblingen: pro familia, Alter Postplatz 17, Tel.: 07151 98114 8940; Caritas-Zentrum, Talstraße 12, Tel.: 07151 1724-28",
    "zielgruppe": "Betroffene häuslicher Gewalt (Alter nicht angegeben)",
    "text": "Beratungsangebote des Netzwerks für Opfer häuslicher Gewalt.",
    "schlag": " ",
@@ -8498,6 +10551,28 @@
    ]
   },
   {
+   "id": "08222-N09",
+   "name": "Notruf und Beratung für sexuell misshandelte Frauen und Mädchen Mannheim e.V.",
+   "kurz": "Fachberatung bei sexualisierter Gewalt.",
+   "stichworte": "Sexualisierte Gewalt",
+   "traeger": "Notruf und Beratung für sexuell misshandelte Frauen und Mädchen e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "O 6, 9, 68161 Mannheim\nTel.: 0621 10033",
+   "zielgruppe": "Frauen und Mädchen nach sexueller Gewalt",
+   "text": "Fachberatung bei sexualisierter Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "ombudschaft-jugendhilfe-baden-wuerttemberg-regiona",
    "name": "Ombudschaft Jugendhilfe Baden-Württemberg (Regionalzuständigkeit LK Tübingen)",
    "kurz": "",
@@ -8517,6 +10592,52 @@
    "regional": true,
    "kreise": [
     "08416"
+   ]
+  },
+  {
+   "id": "08121-N15",
+   "name": "Online-Beratung Diakonie Heilbronn für Jugendliche und Erwachsene",
+   "kurz": "Online-Beratung zu Sexualität, Partnerschaft, Schwangerschaft.",
+   "stichworte": "Sexualität, Partnerschaft, Schwangerschaft",
+   "traeger": "Diakonie Heilbronn",
+   "typ": "online",
+   "gebiet": "Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Antwort nach Angabe der Quelle meist innerhalb von 2 Arbeitstagen",
+   "kontakt": "Nur online (Adresse der Plattform in der Quelle nicht angegeben)",
+   "zielgruppe": "Jugendliche, Frauen, Männer",
+   "text": "Online-Beratung zu Sexualität, Partnerschaft, Schwangerschaft.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08235-N10",
+   "name": "ONYX Nagold, Beratung bei sexualisierter Gewalt an Kindern und Jugendlichen",
+   "kurz": "Fachberatung bei sexualisierter Gewalt.",
+   "stichworte": "Sexualisierte Gewalt, Missbrauch",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Raum Nagold (Landkreis Calw)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Freudenstädter Str. 30, Nagold\nTel.: 07452 842580",
+   "zielgruppe": "Kinder und Jugendliche",
+   "text": "Fachberatung bei sexualisierter Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -8608,6 +10729,101 @@
    ]
   },
   {
+   "id": "08231-N05",
+   "name": "Plan B gGmbH Pforzheim, Jugend- und Suchtberatung",
+   "kurz": "Jugend- und Suchtberatung, Aufsuchende Familientherapie für riskant konsumierende Jugendliche (meist 6 Monate, 12 Gespräche), Elternselbsthilfegruppe alle 14 Tage, Fachstelle Prävention, Kontaktladen Loft mit Anlaufstelle für Essstörungen, Streetwork, Übergangswohnen.",
+   "stichworte": "Drogen, Alkohol, Sucht in der Familie, Wohnungslosigkeit junger Menschen",
+   "traeger": "Plan B gGmbH (Tochter der Aktionsgemeinschaft Drogen Pforzheim e.V.)",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim (Streetwork laut Quelle auch in Mühlacker)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Schießhausstraße 6, 75173 Pforzheim\nTel.: 07231 92277-0\nMail: info@planb-pf.de\nwww.planb-pf.de",
+   "zielgruppe": "Suchtgefährdete und suchtkranke Menschen, vor allem Jugendliche und junge Erwachsene, und ihre Familien; obdachlose junge Menschen",
+   "text": "Jugend- und Suchtberatung, Aufsuchende Familientherapie für riskant konsumierende Jugendliche (meist 6 Monate, 12 Gespräche), Elternselbsthilfegruppe alle 14 Tage, Fachstelle Prävention, Kontaktladen Loft mit Anlaufstelle für Essstörungen, Streetwork, Übergangswohnen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "SUCHT",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08236-N08",
+   "name": "Plan B gGmbH Pforzheim, Streetwork und Jugend- und Suchtberatung (auch Mühlacker)",
+   "kurz": "Siehe Eintrag Pforzheim; für den Enzkreis relevant ist die mobile Jugendarbeit in Mühlacker.",
+   "stichworte": "Sucht, Streetwork",
+   "traeger": "Plan B gGmbH",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim; Streetwork und mobile Jugendarbeit laut Quelle auch in Mühlacker",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Schießhausstraße 6, 75173 Pforzheim\nTel.: 07231 92277-0\nMail: info@planb-pf.de",
+   "zielgruppe": "Suchtgefährdete Jugendliche und junge Erwachsene, Familien, obdachlose junge Menschen",
+   "text": "Siehe Eintrag Pforzheim; für den Enzkreis relevant ist die mobile Jugendarbeit in Mühlacker.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
+   "id": "08221-N14",
+   "name": "PLUS Rhein-Neckar, Beratung zu sexueller und geschlechtlicher Vielfalt (Heidelberg/Mannheim)",
+   "kurz": "Psychosoziale Beratung zu Coming-out, Krisen, Konflikten, auch bei queerfeindlicher Gewalt.",
+   "stichworte": "Queer, Coming-out, Krise",
+   "traeger": "PLUS Rhein-Neckar e.V.",
+   "typ": "beides",
+   "gebiet": "Region Rhein-Neckar (Heidelberg, Mannheim)",
+   "zeiten": "Telefon Di 16–18 Uhr, Do 9–11 Uhr",
+   "kontakt": "Tel.: 0621 3362110\nMail: beratung@plus-rheinneckar.de",
+   "zielgruppe": "LSBTTIQ-Personen, Paare, Familien; Zielgruppe Jugendliche in der Quelle nicht eigens genannt",
+   "text": "Psychosoziale Beratung zu Coming-out, Krisen, Konflikten, auch bei queerfeindlicher Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08222-N15",
+   "name": "PLUS Rhein-Neckar, Beratung zu sexueller und geschlechtlicher Vielfalt (Mannheim)",
+   "kurz": "Psychosoziale Beratung auch bei queerfeindlicher Gewalt.",
+   "stichworte": "Queer, Coming-out, Krise",
+   "traeger": "PLUS Rhein-Neckar e.V.",
+   "typ": "beides",
+   "gebiet": "Region Rhein-Neckar (Mannheim, Heidelberg)",
+   "zeiten": "Telefon Di 16–18 Uhr, Do 9–11 Uhr",
+   "kontakt": "Tel.: 0621 3362110\nMail: beratung@plus-rheinneckar.de",
+   "zielgruppe": "LSBTTIQ-Personen, Paare, Familien; Jugendliche nicht eigens genannt",
+   "text": "Psychosoziale Beratung auch bei queerfeindlicher Gewalt.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "08435-019",
    "name": "Polizeiliche Beratungsstelle Friedrichshafen und Medizinische Soforthilfe/Spurensicherung nach sexualisierter Gewalt (Klinikum Friedrichshafen)",
    "kurz": "Beratung zu häuslicher und sexualisierter Gewalt; Spurensicherung nach sexuellem Übergriff laut Quelle auch anonym ohne Anzeige möglich.",
@@ -8627,6 +10843,30 @@
    "regional": true,
    "kreise": [
     "08435"
+   ]
+  },
+  {
+   "id": "08235-N07",
+   "name": "pro familia Beratungsstelle Bad Wildbad-Calmbach",
+   "kurz": "Außenstelle der pro familia Pforzheim.",
+   "stichworte": "Schwangerschaft, Verhütung",
+   "traeger": "pro familia",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw (Raum Bad Wildbad)",
+   "zeiten": "Mo 8–12 Uhr (laut Verzeichnis); laut Frühe-Hilfen-Übersicht zusätzlich letzter Mo im Monat 12:30–19 Uhr",
+   "kontakt": "Bahnhofstr. 10, 75323 Bad Wildbad-Calmbach\nTel.: 07231 6075860 (pro familia Pforzheim)\nMail: pforzheim@profamilia.de",
+   "zielgruppe": "Schwangere, Menschen mit Fragen zu Sexualität und Verhütung",
+   "text": "Außenstelle der pro familia Pforzheim.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -8650,6 +10890,54 @@
    "regional": true,
    "kreise": [
     "08436"
+   ]
+  },
+  {
+   "id": "08222-N16",
+   "name": "pro familia Beratungsstelle Mannheim",
+   "kurz": "Schwangerschafts(konflikt)beratung mit Beratungsschein, Sexual- und Verhütungsberatung, Hilfe bei Verhütungskosten.",
+   "stichworte": "Schwangerschaft, Verhütung, Sexualität",
+   "traeger": "pro familia",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Mo 9–13 und 14–16, Di 9–13, Mi 10–12, Do 9–13, Fr 9–13 Uhr; Termine auch außerhalb",
+   "kontakt": "Mollstraße 49a, 68165 Mannheim\nTel.: 0621 27720\nMail: mannheim@profamilia.de",
+   "zielgruppe": "Schwangere und werdende Eltern, Menschen mit Fragen zu Sexualität, Partnerschaft, Verhütung",
+   "text": "Schwangerschafts(konflikt)beratung mit Beratungsschein, Sexual- und Verhütungsberatung, Hilfe bei Verhütungskosten.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
+   "id": "08231-N07",
+   "name": "pro familia Beratungsstelle Pforzheim (mit Außenstelle Bad Wildbad-Calmbach)",
+   "kurz": "Schwangerschafts(konflikt)beratung mit Beratungsschein, Sexual- und Verhütungsberatung; Beratung im Zusammenhang mit der Soforthilfe nach Vergewaltigung (laut Flyer).",
+   "stichworte": "Schwangerschaft, Verhütung, Sexualität",
+   "traeger": "pro familia",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim (Außenstelle im Landkreis Calw)",
+   "zeiten": "Mo, Di, Do 9–12 und 14–15 Uhr, Mi, Fr 9–12 Uhr; Calmbach Mo 8–12 Uhr",
+   "kontakt": "Parkstraße 19–21, 75175 Pforzheim\nTel.: 07231 6075860\nMail: pforzheim@profamilia.de\nAußenstelle: Bahnhofstr. 10, 75323 Bad Wildbad-Calmbach",
+   "zielgruppe": "Schwangere, werdende Eltern, Menschen mit Fragen zu Sexualität, Partnerschaft, Verhütung",
+   "text": "Schwangerschafts(konflikt)beratung mit Beratungsschein, Sexual- und Verhütungsberatung; Beratung im Zusammenhang mit der Soforthilfe nach Vergewaltigung (laut Flyer).",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
    ]
   },
   {
@@ -8697,6 +10985,29 @@
    "regional": true,
    "kreise": [
     "08117"
+   ]
+  },
+  {
+   "id": "08121-N07",
+   "name": "pro familia Heilbronn (Verhütung, Sexualberatung, Schwangerschaft)",
+   "kurz": "Beratung zu Verhütung, Sexualität und Schwangerschaft.",
+   "stichworte": "Sexualität, Verhütung, Schwangerschaft",
+   "traeger": "pro familia",
+   "typ": "beides",
+   "gebiet": "Heilbronn",
+   "zeiten": "Mo/Fr 10–11:30 Uhr, Mo–Do 14–16 Uhr, sonst nach Termin",
+   "kontakt": "Moltkestr. 56, 74076 Heilbronn\nTel.: 07131 89177",
+   "zielgruppe": "Zielgruppe nicht ausdrücklich angegeben",
+   "text": "Beratung zu Verhütung, Sexualität und Schwangerschaft.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
    ]
   },
   {
@@ -8791,6 +11102,29 @@
    "regional": true,
    "kreise": [
     "08118"
+   ]
+  },
+  {
+   "id": "08326-N09",
+   "name": "Pro Familia Schwarzwald-Baar-Kreis (Villingen)",
+   "kurz": "Beratungsstelle; Leistungen und Zielgruppe in der Quelle nicht beschrieben.",
+   "stichworte": "Partnerschaft, Sexualität, Schwangerschaft",
+   "traeger": "pro familia Kreisverband Schwarzwald-Baar-Kreis e.V.",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis",
+   "zeiten": "Termine nach telefonischer Vereinbarung",
+   "kontakt": "Klosterring 11, 78050 Villingen-Schwenningen\nTel.: 07721 59088",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Beratungsstelle; Leistungen und Zielgruppe in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
    ]
   },
   {
@@ -9000,6 +11334,52 @@
    ]
   },
   {
+   "id": "08317-N03",
+   "name": "Psychologische Beratungsstelle Caritas Kinzigtal (Haslach)",
+   "kurz": "Psychologische Beratung für Familien, Kinder und Jugendliche.",
+   "stichworte": "Familie, Erziehung, Lebenskrise",
+   "traeger": "Caritasverband Kinzigtal",
+   "typ": "beides",
+   "gebiet": "Kinzigtal (Ortenaukreis)",
+   "zeiten": "Mo–Do 9–12 und 14–17 Uhr; Fr 9–12 Uhr",
+   "kontakt": "Sandhaasstraße 4, 77716 Haslach i. K.\nTel.: 07832 99955300",
+   "zielgruppe": "Eltern, Kinder, Jugendliche",
+   "text": "Psychologische Beratung für Familien, Kinder und Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08317-N02",
+   "name": "Psychologische Beratungsstelle Caritas Offenburg-Kehl (Caritasverband Vordere Ortenau)",
+   "kurz": "Psychologische Beratung (Familien-, Erziehungs- und Lebensberatung).",
+   "stichworte": "Familie, Erziehung, Lebenskrise",
+   "traeger": "Caritasverband Vordere Ortenau",
+   "typ": "beides",
+   "gebiet": "Raum Offenburg/Kehl (Ortenaukreis)",
+   "zeiten": "Mo, Di, Do 9–12:30 und 14–16:30 Uhr; Mi 14–16:30 Uhr; Fr 9–13 Uhr",
+   "kontakt": "Okenstraße 26, 77652 Offenburg\nTel.: 0781 790120",
+   "zielgruppe": "Eltern, Kinder, Jugendliche (laut Zusammenstellung des Suchthilfenetzwerks)",
+   "text": "Psychologische Beratung (Familien-, Erziehungs- und Lebensberatung).",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
    "id": "08127-007",
    "name": "Psychologische Beratungsstelle Crailsheim (PBS Crailsheim) mit offener Jugendsprechstunde",
    "kurz": "Erziehungs-, Paar- und Lebensberatung, offene Jugendsprechstunde, Trennungs- und Scheidungsberatung, Gruppenangebote.",
@@ -9045,6 +11425,29 @@
    "regional": true,
    "kreise": [
     "08128"
+   ]
+  },
+  {
+   "id": "08326-N07",
+   "name": "Psychologische Beratungsstelle der Evangelischen und Katholischen Kirche Schwenningen",
+   "kurz": "Beratung bei Krisen, Konfliktmoderation, Trennungsberatung, Therapie für Kinder und Jugendliche; kostenlos, Spenden willkommen.",
+   "stichworte": "Familie, Lebenskrise",
+   "traeger": "Evangelische und Katholische Kirche (Schwenningen)",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis (Raum Schwenningen)",
+   "zeiten": "Nach Vereinbarung",
+   "kontakt": "Reutestraße 43, 78056 Villingen-Schwenningen\nTel.: 07720 7690",
+   "zielgruppe": "Einzelne, Paare, Familien",
+   "text": "Beratung bei Krisen, Konfliktmoderation, Trennungsberatung, Therapie für Kinder und Jugendliche; kostenlos, Spenden willkommen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
    ]
   },
   {
@@ -9187,6 +11590,29 @@
    ]
   },
   {
+   "id": "08222-N03",
+   "name": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche des Caritasverbands Mannheim",
+   "kurz": "Kostenfreie, vertrauliche Beratung zu Erziehung, familiären Belastungen, Krisen, Trennung.",
+   "stichworte": "Erziehung, Familienkrise",
+   "traeger": "Caritasverband Mannheim",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Termine nach Vereinbarung",
+   "kontakt": "D 7, 5, 68159 Mannheim\nTel.: 0621 12506-0\nwww.caritas-mannheim.de",
+   "zielgruppe": "Mannheimer Familien, Kinder, Jugendliche und junge Erwachsene bis 26 Jahre (allgemein für alle fünf Stellen angegeben)",
+   "text": "Kostenfreie, vertrauliche Beratung zu Erziehung, familiären Belastungen, Krisen, Trennung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
+   ]
+  },
+  {
    "id": "08226-007",
    "name": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche Eppelheim (mit Außenstellen Hockenheim und Walldorf)",
    "kurz": "Erziehungsberatungsstelle.",
@@ -9256,6 +11682,30 @@
    ]
   },
   {
+   "id": "08236-N01",
+   "name": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche östlicher Enzkreis (Mühlacker)",
+   "kurz": "Kostenlose, vertrauliche, auf Wunsch anonyme Beratung zu Erziehung, Schule, Ängsten, Depression, Gewalt in Familien, Trennung/Scheidung; Angebote für Fachkräfte. Sprachen: Deutsch, Türkisch, Englisch, Spanisch, Russisch, weitere mit Dolmetscher.",
+   "stichworte": "Erziehung, Schule, Angst, Depression, Familienkonflikt",
+   "traeger": "Landratsamt Enzkreis",
+   "typ": "beides",
+   "gebiet": "Östlicher Enzkreis (Illingen, Kieselbronn, Knittlingen, Maulbronn, Mühlacker, Niefern-Öschelbronn, Ölbronn-Dürrn, Ötisheim, Sternenfels, Wiernsheim, Wurmberg)",
+   "zeiten": "Mo–Do 9:00–12:30 und 13:30–17:00 Uhr, Fr 9:00–12:00 Uhr; Termine auch außerhalb möglich",
+   "kontakt": "Industriestr. 40/1 (Eingang Schillerstraße), 75417 Mühlacker, 3. Stock, Aufzug\nTel.: 07041 8974 5101\nMail: beratungsstelle.muehlacker@enzkreis.de\nwww.enzkreis.de/eb-muehlacker",
+   "zielgruppe": "Erwachsene, Familien, Jugendliche und Kinder; Kinder und Jugendliche können allein kommen",
+   "text": "Kostenlose, vertrauliche, auf Wunsch anonyme Beratung zu Erziehung, Schule, Ängsten, Depression, Gewalt in Familien, Trennung/Scheidung; Angebote für Fachkräfte. Sprachen: Deutsch, Türkisch, Englisch, Spanisch, Russisch, weitere mit Dolmetscher.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
    "id": "08435-006",
    "name": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche Überlingen (mit Außenstelle Markdorf)",
    "kurz": "Beratung persönlich, telefonisch oder online; Deutsch, Englisch, Spanisch, Dolmetschende; Themen u. a. Prävention, übergriffige Kinder und Jugendliche; barrierefreie Räume.",
@@ -9277,6 +11727,53 @@
    "regional": true,
    "kreise": [
     "08435"
+   ]
+  },
+  {
+   "id": "08121-N03",
+   "name": "Psychologische Beratungsstelle für Eltern-, Jugend-, Paar- und Lebensberatung Heilbronn (Diakonie)",
+   "kurz": "Beratung für Jugendliche (eigene Jugendsprechstunde), Eltern und Paare; laut Quelle Warteliste.",
+   "stichworte": "Jugend, Familie, Lebenskrise",
+   "traeger": "Diakonie Heilbronn",
+   "typ": "beides",
+   "gebiet": "Stadt Heilbronn (Zuständigkeit laut Quelle nicht eingegrenzt)",
+   "zeiten": "Mo/Di/Do 8:30–12 und 15–17 Uhr, Mi 15–17 Uhr, Fr 8:30–12 Uhr; Jugendsprechstunde Mi 15–16 Uhr",
+   "kontakt": "Schellengasse 7–9, 74072 Heilbronn\nTel.: 07131 9644-20",
+   "zielgruppe": "Jugendliche, Eltern, Paare",
+   "text": "Beratung für Jugendliche (eigene Jugendsprechstunde), Eltern und Paare; laut Quelle Warteliste.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08222-N04",
+   "name": "Psychologische Beratungsstelle für Erziehungs-, Paar- und Lebensfragen der Evangelischen Kirche Mannheim",
+   "kurz": "Kostenfreie, vertrauliche Beratung zu Erziehung, Paar- und Lebensfragen.",
+   "stichworte": "Erziehung, Paarprobleme, Lebenskrise",
+   "traeger": "Evangelische Kirche Mannheim",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Termine nach Vereinbarung",
+   "kontakt": "M 1, 9a, 68161 Mannheim\nTel.: 0621 28 00 02 80\nwww.pb.ekma.de",
+   "zielgruppe": "Mannheimer Familien, Kinder, Jugendliche und junge Erwachsene bis 26 Jahre (allgemein für alle fünf Stellen angegeben)",
+   "text": "Kostenfreie, vertrauliche Beratung zu Erziehung, Paar- und Lebensfragen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
    ]
   },
   {
@@ -9421,6 +11918,53 @@
    ]
   },
   {
+   "id": "08236-N02",
+   "name": "Psychologische Beratungsstelle für Kinder, Eltern und Jugendliche westlicher und südlicher Enzkreis",
+   "kurz": "Erziehungs- und Familienberatung für den westlichen und südlichen Enzkreis.",
+   "stichworte": "Erziehung, Familie",
+   "traeger": "Träger in der Quelle nicht angegeben (Webadresse deutet auf Enzkreis)",
+   "typ": "beides",
+   "gebiet": "Westlicher und südlicher Enzkreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 07231 30870\nwww.eb-enzkreis.de",
+   "zielgruppe": "Kinder, Eltern, Jugendliche",
+   "text": "Erziehungs- und Familienberatung für den westlichen und südlichen Enzkreis.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
+   "id": "08221-N03",
+   "name": "Psychologische Beratungsstelle für Kinder, Jugendliche und Eltern des Caritasverbands Heidelberg-Rhein-Neckar",
+   "kurz": "Eine der vier von der Stadt Heidelberg genannten Erziehungsberatungsstellen.",
+   "stichworte": "Erziehung, Familie, psychische Belastung",
+   "traeger": "Caritasverband Heidelberg-Rhein-Neckar e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Veit-Stoß-Straße 5, 69126 Heidelberg",
+   "zielgruppe": "Eltern, Kinder, Jugendliche und junge Erwachsene (allgemein für alle gelisteten Stellen angegeben)",
+   "text": "Eine der vier von der Stadt Heidelberg genannten Erziehungsberatungsstellen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08211-001",
    "name": "Psychologische Beratungsstelle für Kinder, Jugendliche, junge Erwachsene und Eltern (Stadt Baden-Baden)",
    "kurz": "Psychologische Beratung, kostenlos, vertraulich, anonym möglich; Kinder und Jugendliche dürfen eigenständig kommen; Themen u. a. Prävention, sexualisierte Gewalt über digitale Medien, Übergriffe unter Minderjährigen.",
@@ -9465,6 +12009,54 @@
    "regional": true,
    "kreise": [
     "08225"
+   ]
+  },
+  {
+   "id": "08231-N04",
+   "name": "Psychologische Beratungsstelle Pforzheim für Kinder, Jugendliche und Familien",
+   "kurz": "Psychologische Beratung für Kinder, Jugendliche und Familien.",
+   "stichworte": "Erziehung, Familie, psychische Belastung",
+   "traeger": "Träger in der Quelle nicht angegeben",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 07231 281700\nwww.beratung-pf.de",
+   "zielgruppe": "Kinder, Jugendliche, Familien",
+   "text": "Psychologische Beratung für Kinder, Jugendliche und Familien.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08222-N02",
+   "name": "Psychologische Beratungsstellen der Stadt Mannheim (Mitte, Nord, Süd)",
+   "kurz": "Kostenfreie, vertrauliche Beratung, auf Wunsch anonym und mehrsprachig, bei Erziehungs- und Entwicklungsfragen, familiären Belastungen, Streit, Krisen, Trennung/Scheidung; Unterstützung für Kinder und Jugendliche, die bedrückt sind; Fachberatung für Fachkräfte.",
+   "stichworte": "Erziehung, Familienkrise, psychische Belastung",
+   "traeger": "Stadt Mannheim",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Termine nach Vereinbarung; Zeiten in der Quelle nicht angegeben",
+   "kontakt": "Mitte: D 7, 2a-4, 68159 Mannheim, Tel. 0621 293 88 66\nNord: Sandhofer Straße 22, 68305 Mannheim, Tel. 0621 293 55 30\nSüd: Salzachstraße 10-12, 68199 Mannheim, Tel. 0621 293 60 40\nwww.pb-mannheim.de",
+   "zielgruppe": "Mannheimer Familien, Kinder, Jugendliche und junge Erwachsene bis 26 Jahre, Eltern mit Säuglingen und Kleinkindern, werdende Eltern",
+   "text": "Kostenfreie, vertrauliche Beratung, auf Wunsch anonym und mehrsprachig, bei Erziehungs- und Entwicklungsfragen, familiären Belastungen, Streit, Krisen, Trennung/Scheidung; Unterstützung für Kinder und Jugendliche, die bedrückt sind; Fachberatung für Fachkräfte.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
    ]
   },
   {
@@ -9516,6 +12108,30 @@
    ]
   },
   {
+   "id": "08317-N01",
+   "name": "Psychologische Beratungsstellen des Ortenaukreises (Standorte Offenburg, Achern, Kehl)",
+   "kurz": "Kostenlose familienorientierte Beratung (Erziehungsberatung) für Eltern, Kinder und Jugendliche.",
+   "stichworte": "Erziehung, Familie, Krisen",
+   "traeger": "Landratsamt Ortenaukreis (Amt für Soziale und Psychologische Dienste)",
+   "typ": "beides",
+   "gebiet": "Ortenaukreis",
+   "zeiten": "Laut Suchthilfenetzwerk: Mo–Fr vormittags, Mo–Do nachmittags (genaue Zeiten nicht angegeben)",
+   "kontakt": "Offenburg: Lange Straße 51, 77652 Offenburg, Tel. 0781 8059769\nAchern: Illenauer Allee 57, 77855 Achern, Tel. 07841 60484400\nKehl: Rheinstraße 33 (Elternkompass 2023/Suchthilfenetzwerk) bzw. Hafenstraße 1a (Infoblätter Landratsamt), 77694 Kehl, Tel. 07851 899740 bzw. 07851 9487-5300\n(Lahr: siehe Erstdatei)",
+   "zielgruppe": "Eltern, Kinder, Jugendliche",
+   "text": "Kostenlose familienorientierte Beratung (Erziehungsberatung) für Eltern, Kinder und Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
    "id": "08212-002",
    "name": "Psychologische Beratungsstellen Ost und West für Eltern, Kinder und Jugendliche (Stadt Karlsruhe)",
    "kurz": "Einzel- und Familienberatung, Trennung/Scheidung, Diagnostik, Gruppen für Kinder, Jugendliche und Eltern; kostenfrei, vertraulich.",
@@ -9537,6 +12153,29 @@
    "regional": true,
    "kreise": [
     "08212"
+   ]
+  },
+  {
+   "id": "08126-N06",
+   "name": "Psychologische Familien- und Beratungsstelle Caritas Heilbronn-Hohenlohe (Öhringen)",
+   "kurz": "Beratung zu Erziehung, Entwicklung, Trennung und Scheidung.",
+   "stichworte": "Familie, Trennung",
+   "traeger": "Caritas Heilbronn-Hohenlohe",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Adresse in der Quelle nicht angegeben\nTel.: 07941 2074159 oder 07131 89809302",
+   "zielgruppe": "Alle Ratsuchenden",
+   "text": "Beratung zu Erziehung, Entwicklung, Trennung und Scheidung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
    ]
   },
   {
@@ -9609,6 +12248,99 @@
    ]
   },
   {
+   "id": "08121-N02",
+   "name": "Psychologische Familien- und Lebensberatung Heilbronn (Caritas)",
+   "kurz": "Paar-, Sexual-, Erziehungs- und Lebensberatung.",
+   "stichworte": "Familie, Lebenskrise, Partnerschaft",
+   "traeger": "Caritas Heilbronn-Hohenlohe",
+   "typ": "beides",
+   "gebiet": "Stadt und Landkreis Heilbronn (Zuständigkeit laut Quelle nicht eingegrenzt)",
+   "zeiten": "Mo–Do 9–12 und 13:30–16 Uhr, Fr 9–12 Uhr",
+   "kontakt": "Bahnhofstr. 13, 74072 Heilbronn\nTel.: 07131 741-9034",
+   "zielgruppe": "Eltern, Kinder, Jugendliche bis 21 J.",
+   "text": "Paar-, Sexual-, Erziehungs- und Lebensberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08425-N05",
+   "name": "Psychologische Familien- und Lebensberatung Ulm (Caritas)",
+   "kurz": "Hilfe bei Lebenskrisen, Erziehungs- und Familienfragen, Partnerschaft; Hilfe für traumatisierte geflüchtete Kinder und Jugendliche.",
+   "stichworte": "Familie, Lebenskrise",
+   "traeger": "Caritas Ulm-Biberach",
+   "typ": "beides",
+   "gebiet": "Zuständigkeit für den Alb-Donau-Kreis in der Quelle nicht angegeben",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Spielmannsgasse 6, 89077 Ulm\nTel.: 0731 4034216-0\nMail: pfl.ulm@caritas-dicvrs.de",
+   "zielgruppe": "Zielgruppe nicht ausdrücklich angegeben",
+   "text": "Hilfe bei Lebenskrisen, Erziehungs- und Familienfragen, Partnerschaft; Hilfe für traumatisierte geflüchtete Kinder und Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
+   ]
+  },
+  {
+   "id": "08119-N01",
+   "name": "Psychologische Familien- und Lebensberatung Waiblingen (Caritas)",
+   "kurz": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche; Familien- und Lebensberatung.",
+   "stichworte": "Familie, Lebenskrise",
+   "traeger": "Caritas Ludwigsburg-Waiblingen-Enz, Zentrum Waiblingen",
+   "typ": "beides",
+   "gebiet": "Raum Waiblingen (Rems-Murr-Kreis)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Talstr. 12, 71332 Waiblingen\nTel.: 07151 1724-28 (zweite Nummer ohne Bezeichnung: 07151 1724-16)\nMail: pfl-wn@caritas-dicvrs.de",
+   "zielgruppe": "Eltern, Kinder, Jugendliche (laut Eintragsbezeichnung)",
+   "text": "Psychologische Beratungsstelle für Eltern, Kinder und Jugendliche; Familien- und Lebensberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08119"
+   ]
+  },
+  {
+   "id": "08325-N01",
+   "name": "Psychologische Familien- und Lebensberatungsstelle Rottweil (Caritas Schwarzwald-Alb-Donau)",
+   "kurz": "Psychologische Beratung für Eltern, Kinder und Jugendliche; weitere Leistungen in der Quelle nicht beschrieben.",
+   "stichworte": "Familie, Erziehung, Lebenskrise",
+   "traeger": "Caritasverband der Diözese Rottenburg-Stuttgart e. V. (Caritas Schwarzwald-Alb-Donau, Zentrum Rottweil)",
+   "typ": "beides",
+   "gebiet": "Raum Rottweil (Landkreis Rottweil)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Königstraße 47, 78628 Rottweil\nTel.: 0741 246-135\nMail: rottweil@caritas-dicvrs.de\nwww.caritas-schwarzwald-alb-donau.de",
+   "zielgruppe": "Eltern, Kinder und Jugendliche (laut Quelle: Beratungsstelle für Eltern, Kinder und Jugendliche)",
+   "text": "Psychologische Beratung für Eltern, Kinder und Jugendliche; weitere Leistungen in der Quelle nicht beschrieben.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "FAMILIE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08325"
+   ]
+  },
+  {
    "id": "08117-002",
    "name": "Psychologisches Beratungszentrum des Landkreises Göppingen (Eltern, Kinder, Jugendliche, Ehe-, Familien- und Lebensfragen)",
    "kurz": "Psychologische Beratung bei Erziehungs-, Familien- und Lebensfragen.",
@@ -9678,6 +12410,28 @@
    ]
   },
   {
+   "id": "08425-N03",
+   "name": "Psychosoziale Beratungs- und Behandlungsstelle für Suchtkranke Ulm/Alb-Donau (Caritas und Diakonie), mit HaLT",
+   "kurz": "Suchtberatung; HaLT-Standort (seit 2016); Gruppe Trampolin für Kinder 8–12 J. suchtbelasteter Eltern; MOVE-Kurzintervention.",
+   "stichworte": "Alkohol, Drogen, Sucht",
+   "traeger": "Caritas Ulm-Alb-Donau in Kooperation mit Diakonie Ulm/Alb-Donau",
+   "typ": "beides",
+   "gebiet": "Stadt Ulm und Alb-Donau-Kreis (laut Suchthilfekonzept)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Olgastr. 152, 89073 Ulm\nTel.: 0731 298792-0\nMail: psb@caritas-ulm-alb-donau.de",
+   "zielgruppe": "Suchtkranke, Suchtgefährdete, Angehörige; Jugendliche",
+   "text": "Suchtberatung; HaLT-Standort (seit 2016); Gruppe Trampolin für Kinder 8–12 J. suchtbelasteter Eltern; MOVE-Kurzintervention.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08425"
+   ]
+  },
+  {
    "id": "08426-005",
    "name": "Psychosoziale Beratungsstelle Blaues Kreuz Biberach (Sucht)",
    "kurz": "Psychosoziale Beratungsstelle (PSB) für Sucht.",
@@ -9719,6 +12473,50 @@
    "regional": true,
    "kreise": [
     "08421"
+   ]
+  },
+  {
+   "id": "08121-N08",
+   "name": "Psychosoziale Beratungsstelle Suchtberatung Heilbronn (Diakonie)",
+   "kurz": "Suchtberatung und Prävention für Jugendliche.",
+   "stichworte": "Alkohol, Drogen, Sucht",
+   "traeger": "Diakonie Heilbronn",
+   "typ": "beides",
+   "gebiet": "Stadt Heilbronn (nicht eingegrenzt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Schellengasse 7–9, 74072 Heilbronn\nTel.: 07131 9644-51",
+   "zielgruppe": "Suchtkranke, Angehörige; Suchtprävention für Jugendliche",
+   "text": "Suchtberatung und Prävention für Jugendliche.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
+   "id": "08126-N03",
+   "name": "Psychosoziale Beratungsstelle Suchtberatung Hohenlohekreis (Öhringen, Künzelsau)",
+   "kurz": "Psychosoziale Beratung und ambulante Behandlung; Jugend- oder HaLT-Angebot nicht belegt.",
+   "stichworte": "Alkohol, Drogen, Sucht",
+   "traeger": "Träger in der Broschüre nicht eindeutig genannt (Friedenshort laut Liste 2021)",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tiele-Winckler-Str. 56, 74613 Öhringen\nTel.: 07941 2022 oder 07941 6084-60\n(Künzelsau: Adresse auf Anfrage)",
+   "zielgruppe": "Suchtgefährdete, Suchtkranke, Angehörige aller Altersgruppen",
+   "text": "Psychosoziale Beratung und ambulante Behandlung; Jugend- oder HaLT-Angebot nicht belegt.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
    ]
   },
   {
@@ -9765,6 +12563,52 @@
    "regional": true,
    "kreise": [
     "08212"
+   ]
+  },
+  {
+   "id": "08337-N05",
+   "name": "Queer Treff Waldshut (Offene Jugendarbeit Waldshut-Tiengen)",
+   "kurz": "Offener Treff der Jugendarbeit für queere junge Menschen und Allies.",
+   "stichworte": "Queer, Coming-out, Austausch",
+   "traeger": "Stadt Waldshut-Tiengen, Offene Jugendarbeit",
+   "typ": "pers",
+   "gebiet": "Waldshut-Tiengen",
+   "zeiten": "Treffzeiten 'bitte erfragen'",
+   "kontakt": "Offene Jugendarbeit Waldshut-Tiengen\nTel.: 07741 833520\nMail: oja@waldshut-tiengen.de",
+   "zielgruppe": "Queere junge Menschen und Verbündete",
+   "text": "Offener Treff der Jugendarbeit für queere junge Menschen und Allies.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
+   ]
+  },
+  {
+   "id": "08222-N14",
+   "name": "Queerer Jugendtreff gut so Mannheim (PLUS Rhein-Neckar)",
+   "kurz": "Offener Jugendtreff im Queeren Zentrum Mannheim.",
+   "stichworte": "Queer, Coming-out, Jugendtreff",
+   "traeger": "PLUS Rhein-Neckar e.V.",
+   "typ": "pers",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Mo–Fr 16–20 Uhr (laut Zeitungsartikel 07/2024)",
+   "kontakt": "G7, 14, Mannheim, 1. Obergeschoss (Zugang Treppenhaus; zweiter Zugang über G6, 4)\nwww.jugend.plus-mannheim.de\nInstagram: @gutsojugendtreff",
+   "zielgruppe": "Junge Menschen von 14 bis 27 Jahren, die sich der queeren Community zugehörig fühlen oder Fragen dazu haben",
+   "text": "Offener Jugendtreff im Queeren Zentrum Mannheim.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
    ]
   },
   {
@@ -9994,6 +12838,52 @@
    "regional": true,
    "kreise": [
     "08315"
+   ]
+  },
+  {
+   "id": "08237-N03",
+   "name": "Schuldner- und Insolvenzberatung des Landkreises Freudenstadt (Sozialamt)",
+   "kurz": "Problemanalyse, Sicherung des Existenzminimums, Haushaltsberatung, Prüfung von Forderungen, Pfändungsschutz, Schuldenregulierung, Verbraucherinsolvenz, P-Konto-Bescheinigung.",
+   "stichworte": "Schulden, Pfändung, Insolvenz",
+   "traeger": "Landratsamt Freudenstadt, Sozialamt",
+   "typ": "beides",
+   "gebiet": "Landkreis Freudenstadt",
+   "zeiten": "Erstgespräch laut Quelle meist nach 6–8 Wochen Wartezeit; Haushalte mit SGB-II-/SGB-XII-Bezug werden bei Wartezeiten vorrangig terminiert",
+   "kontakt": "Kontaktdaten in der Quelle nicht angegeben (Verweis auf landkreis-freudenstadt.de, Stichwort Schuldner- und Insolvenzberatung)",
+   "zielgruppe": "Alle Haushalte im Landkreis Freudenstadt",
+   "text": "Problemanalyse, Sicherung des Existenzminimums, Haushaltsberatung, Prüfung von Forderungen, Pfändungsschutz, Schuldenregulierung, Verbraucherinsolvenz, P-Konto-Bescheinigung.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08237"
+   ]
+  },
+  {
+   "id": "08221-N17",
+   "name": "Schuldner- und Insolvenzberatung Heidelberg (Caritas, Diakonie, VBI)",
+   "kurz": "Beratung bei Schulden, Mahnungen, Insolvenz.",
+   "stichworte": "Schulden, Mahnung, Insolvenz",
+   "traeger": "Caritasverband Heidelberg-Rhein-Neckar; Diakonisches Werk Heidelberg; VBI e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Caritas: Rathausstraße 11, 69126 Heidelberg, Tel. 06221 3303-13, schuldnerberatung@Caritas-HDRN.de\nDiakonie: Karl-Ludwig-Straße 6, 69117 Heidelberg, Tel. 06221 53750, diakonie@dwhd.de\nVBI e.V.: Schwetzinger Str. 26, 69124 Heidelberg, Tel. 06221 9703-79",
+   "zielgruppe": "Menschen mit Geldsorgen und Schulden (keine Altersgrenze genannt)",
+   "text": "Beratung bei Schulden, Mahnungen, Insolvenz.",
+   "schlag": " ",
+   "kacheln": [
+    "GELD",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
    ]
   },
   {
@@ -10268,6 +13158,30 @@
    ]
   },
   {
+   "id": "08121-N04",
+   "name": "Schulpsychologische Beratungsstelle Heilbronn (ZSL, Regionalstelle Schwäbisch Gmünd)",
+   "kurz": "Beratung bei Lern- und Schulproblemen.",
+   "stichworte": "Schule, Lernprobleme",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung BW (ZSL)",
+   "typ": "beides",
+   "gebiet": "Stadt Heilbronn (Zuständigkeit Landkreis laut Quelle nicht angegeben)",
+   "zeiten": "Mo–Do 9–15:30 Uhr, Fr 9–12 Uhr",
+   "kontakt": "Cäcilienstr. 56, 74072 Heilbronn\nTel.: 07131 64-37762",
+   "zielgruppe": "Schüler/innen, Eltern, Lehrkräfte",
+   "text": "Beratung bei Lern- und Schulproblemen.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08212-004",
    "name": "Schulpsychologische Beratungsstelle Karlsruhe",
    "kurz": "Kostenlose, vertrauliche, unabhängige Beratung bei schulischen Problemen (u. a. Angst, Schulvermeidung, Mobbing), mit Blick auf LSBTTIQA*-Themen; Krisenvorsorge/-nachsorge für Schulen.",
@@ -10289,6 +13203,30 @@
    "regional": true,
    "kreise": [
     "08212"
+   ]
+  },
+  {
+   "id": "08126-N02",
+   "name": "Schulpsychologische Beratungsstelle Künzelsau",
+   "kurz": "Schulpsychologische Beratung.",
+   "stichworte": "Schule, Lernprobleme",
+   "traeger": "Land BW (Staatliches Schulamt)",
+   "typ": "beides",
+   "gebiet": "Hohenlohekreis",
+   "zeiten": "Mo–Do 9–15:30 Uhr, Fr 9–13 Uhr",
+   "kontakt": "Adresse in der Quelle nicht angegeben\nTel.: 07940 9307940",
+   "zielgruppe": "Ratsuchende bei schulischen Problemen",
+   "text": "Schulpsychologische Beratung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08126"
    ]
   },
   {
@@ -10336,6 +13274,102 @@
    "regional": true,
    "kreise": [
     "08225"
+   ]
+  },
+  {
+   "id": "08317-N10",
+   "name": "Schulpsychologische Beratungsstelle Offenburg (ZSL)",
+   "kurz": "Beratung u. a. bei Aufmerksamkeitsproblemen, Schulangst, Mobbing.",
+   "stichworte": "Schule, Schulangst, Mobbing",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung BW (ZSL)",
+   "typ": "beides",
+   "gebiet": "Ortenaukreis (Schulen im Zuständigkeitsbereich Offenburg)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Freiburger Straße 26, 77652 Offenburg\nTel.: 0781 12030161",
+   "zielgruppe": "Schülerinnen und Schüler, Eltern, Lehrkräfte",
+   "text": "Beratung u. a. bei Aufmerksamkeitsproblemen, Schulangst, Mobbing.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08231-N01",
+   "name": "Schulpsychologische Beratungsstelle Pforzheim (ZSL, Regionalstelle Karlsruhe)",
+   "kurz": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "stichworte": "Schule, Prüfungsangst, Mobbing, Lernprobleme",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung BW (ZSL), Regionalstelle Karlsruhe",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim, Enzkreis, Landkreis Calw",
+   "zeiten": "Termine nach Vereinbarung; bei Nichterreichen Nachricht hinterlassen, Rückruf",
+   "kontakt": "Maximilianstr. 46, 75172 Pforzheim\nTel.: 07231 6057-311\nMail: poststelle.spbs-pf@zsl-rs-ka.kv.bwl.de",
+   "zielgruppe": "Schülerinnen und Schüler, Eltern, Lehrkräfte, Schulleitungen, Kollegien",
+   "text": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08235-N02",
+   "name": "Schulpsychologische Beratungsstelle Pforzheim (ZSL, Regionalstelle Karlsruhe)",
+   "kurz": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "stichworte": "Schule, Prüfungsangst, Mobbing, Lernprobleme",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung BW (ZSL), Regionalstelle Karlsruhe",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Termine nach Vereinbarung; bei Nichterreichen Nachricht hinterlassen, Rückruf",
+   "kontakt": "Maximilianstr. 46, 75172 Pforzheim\nTel.: 07231 6057-311\nMail: poststelle.spbs-pf@zsl-rs-ka.kv.bwl.de",
+   "zielgruppe": "Schülerinnen und Schüler, Eltern, Lehrkräfte, Schulleitungen, Kollegien",
+   "text": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
+   ]
+  },
+  {
+   "id": "08236-N03",
+   "name": "Schulpsychologische Beratungsstelle Pforzheim (ZSL, Regionalstelle Karlsruhe)",
+   "kurz": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "stichworte": "Schule, Prüfungsangst, Mobbing, Lernprobleme",
+   "traeger": "Zentrum für Schulqualität und Lehrerbildung BW (ZSL), Regionalstelle Karlsruhe",
+   "typ": "beides",
+   "gebiet": "Enzkreis",
+   "zeiten": "Termine nach Vereinbarung; bei Nichterreichen Nachricht hinterlassen, Rückruf",
+   "kontakt": "Maximilianstr. 46, 75172 Pforzheim\nTel.: 07231 6057-311\nMail: poststelle.spbs-pf@zsl-rs-ka.kv.bwl.de",
+   "zielgruppe": "Schülerinnen und Schüler, Eltern, Lehrkräfte, Schulleitungen, Kollegien",
+   "text": "Kostenlose, vertrauliche Beratung ohne Überweisung; zuständig laut Flyer-Karte für Enzkreis, Landkreis Calw und Stadtkreis Pforzheim.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE",
+    "MOBBING",
+    "SCHULE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
    ]
   },
   {
@@ -10783,6 +13817,29 @@
    ]
   },
   {
+   "id": "08231-N06",
+   "name": "Schwangeren- und Schwangerschaftskonfliktberatung der Diakonie Pforzheim",
+   "kurz": "Kostenlose Beratung, auf Wunsch anonym, mit Beratungsbescheinigung nach SchKG und Nachsorge.",
+   "stichworte": "Schwangerschaft, Schwangerschaftskonflikt",
+   "traeger": "Diakonisches Werk Pforzheim-Stadt",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim (Außenstelle Mühlacker für Enzkreis)",
+   "zeiten": "Termine Mo–Fr nach Vereinbarung",
+   "kontakt": "Melanchthonstraße 1, 75173 Pforzheim\nTel.: 07231 428650\nMail: schwanger@diakonie-pf.de",
+   "zielgruppe": "Schwangere und Menschen im Schwangerschaftskonflikt",
+   "text": "Kostenlose Beratung, auf Wunsch anonym, mit Beratungsbescheinigung nach SchKG und Nachsorge.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
    "id": "08426-002",
    "name": "Schwangeren- und Schwangerschaftskonfliktberatung des Kreisgesundheitsamts Biberach (mit offener Sprechstunde für Jugendliche)",
    "kurz": "Schwangerschaftskonfliktberatung mit Beratungsschein, allgemeine Schwangerenberatung, Verhütungsberatung, Anträge Bundes-/Landesstiftung, Sexualpädagogik für Gruppen und Schulklassen, offene Sprechstunde für Jugendliche, vertrauliche Geburt.",
@@ -10852,6 +13909,29 @@
    ]
   },
   {
+   "id": "08237-N01",
+   "name": "Schwangeren- und Schwangerschaftskonfliktberatung Diakonische Bezirksstelle Freudenstadt/Horb",
+   "kurz": "Kostenlose Beratung zu Schwangerschaft, Geburt, Familie, Partnerschaft, Pränataldiagnostik, finanziellen und rechtlichen Fragen; Beratungsschein nach §§ 5, 6 SchKG; Hilfe bei Verhütungskosten für Frauen mit geringem Einkommen; Beratung in leichter Sprache.",
+   "stichworte": "Schwangerschaft, Partnerschaft, Familienplanung",
+   "traeger": "Evangelischer Kirchenbezirk Freudenstadt (Diakonische Bezirksstelle)",
+   "typ": "beides",
+   "gebiet": "Landkreis Freudenstadt (Termine auch in Horb)",
+   "zeiten": "Termine: Mo–Fr 8:30–12 Uhr, Mo–Do 13:30–17 Uhr; Termine in Horb einmal pro Woche; Di 9–10:30 Uhr offene Hebammensprechstunde",
+   "kontakt": "Justinus-Kerner-Straße 10, 72250 Freudenstadt\nTel.: 07441 9156940\nMail: beratungsstelle@diakonie-fds.de",
+   "zielgruppe": "Schwangere, Paare; offen für alle Konfessionen, auf Wunsch anonym",
+   "text": "Kostenlose Beratung zu Schwangerschaft, Geburt, Familie, Partnerschaft, Pränataldiagnostik, finanziellen und rechtlichen Fragen; Beratungsschein nach §§ 5, 6 SchKG; Hilfe bei Verhütungskosten für Frauen mit geringem Einkommen; Beratung in leichter Sprache.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08237"
+   ]
+  },
+  {
    "id": "08315-006",
    "name": "Schwangeren- und Schwangerschaftskonfliktberatung Diakonisches Werk Breisgau-Hochschwarzwald (Kirchzarten, Breisach, Bad Krozingen, Müllheim, Titisee-Neustadt)",
    "kurz": "Staatlich anerkannte Schwangerschaftskonfliktberatung (Beratungsschein), Verhütungsberatung, Bundesstiftung Mutter und Kind; kostenfrei, vertraulich, auf Wunsch anonym.",
@@ -10875,6 +13955,29 @@
    ]
   },
   {
+   "id": "08337-N02",
+   "name": "Schwangeren- und Schwangerschaftskonfliktberatung Diakonisches Werk Hochrhein (Waldshut-Tiengen)",
+   "kurz": "Beratung vor und nach der Geburt, Beratungsschein nach §§ 5, 6 SchKG, Pränataldiagnostik, Hilfe bei Verhütungskosten, Stiftungsmittel; kostenlos und vertraulich.",
+   "stichworte": "Schwangerschaft, Familienplanung",
+   "traeger": "Diakonisches Werk Hochrhein",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Termine nach telefonischer Vereinbarung",
+   "kontakt": "Waldtorstraße 1a, 79761 Waldshut-Tiengen\nTel.: 07751 83040 (Bad Säckingen: 07761 5535890)",
+   "zielgruppe": "Schwangere, Paare, Frauen mit Konflikt, junge Eltern",
+   "text": "Beratung vor und nach der Geburt, Beratungsschein nach §§ 5, 6 SchKG, Pränataldiagnostik, Hilfe bei Verhütungskosten, Stiftungsmittel; kostenlos und vertraulich.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
+   ]
+  },
+  {
    "id": "08437-002",
    "name": "Schwangeren- und Schwangerschaftskonfliktberatung Landratsamt Sigmaringen, Fachbereich Gesundheit",
    "kurz": "Beratung persönlich und telefonisch, Beratungsschein nach §§ 5, 6 SchKG, Stiftungsmittel Mutter und Kind.",
@@ -10895,6 +13998,29 @@
    "regional": true,
    "kreise": [
     "08437"
+   ]
+  },
+  {
+   "id": "08235-N05",
+   "name": "Schwangerenberatung der Diakonie im Landkreis Calw (Nagold, Calw)",
+   "kurz": "Schwangerenberatung mit Bescheinigung nach § 219 StGB.",
+   "stichworte": "Schwangerschaft, Schwangerschaftskonflikt",
+   "traeger": "Diakonie",
+   "typ": "beides",
+   "gebiet": "Landkreis Calw",
+   "zeiten": "Zeiten wie Sozialberatung (Nagold Mo 11–12, Mi 14–15 Uhr; Calw Di, Do 11–12 Uhr)",
+   "kontakt": "Nagold: Hohe Str. 8, Tel. 07452 841029\nCalw: Badstr. 27, Tel. 07051 92487-0",
+   "zielgruppe": "Schwangere",
+   "text": "Schwangerenberatung mit Bescheinigung nach § 219 StGB.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -10945,6 +14071,53 @@
    ]
   },
   {
+   "id": "08337-N03",
+   "name": "Schwangerenberatungsstelle Caritas Hochrhein (Waldshut-Tiengen)",
+   "kurz": "Beratung in und nach der Schwangerschaft, Anträge auf finanzielle Hilfen, Familienplanung, Partnerschaft; kein Beratungsschein nach §§ 5, 6 SchKG.",
+   "stichworte": "Schwangerschaft, Familienplanung",
+   "traeger": "Caritasverband Hochrhein e.V.",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Mo–Fr 8–12 Uhr, Mo–Do 13–17 Uhr, Termine nach Vereinbarung",
+   "kontakt": "Poststraße 1, 79761 Waldshut-Tiengen\nTel.: 07751 80110\nMail: info@caritas-hochrhein.de",
+   "zielgruppe": "Schwangere, werdende Väter, Paare, schwangere Mädchen und junge Frauen, Alleinerziehende",
+   "text": "Beratung in und nach der Schwangerschaft, Anträge auf finanzielle Hilfen, Familienplanung, Partnerschaft; kein Beratungsschein nach §§ 5, 6 SchKG.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
+   ]
+  },
+  {
+   "id": "08121-N05",
+   "name": "Schwangerschafts- und Familienberatung Heilbronn (Diakonie, Beratungsteam Schwangerschaft, Familie und besondere Lebenssituationen)",
+   "kurz": "Beratung zu Schwangerschaft, Überforderung und finanziellen Fragen.",
+   "stichworte": "Schwangerschaft, Familie, Geldsorgen",
+   "traeger": "Diakonie Heilbronn",
+   "typ": "beides",
+   "gebiet": "Stadt Heilbronn",
+   "zeiten": "Mo–Fr 8:30–11:30 Uhr, sonst nach Vereinbarung",
+   "kontakt": "Schellengasse 7–9, 74072 Heilbronn\nTel.: 07131 9644-41",
+   "zielgruppe": "Schwangere, Familien in Überforderung oder mit finanziellen Problemen",
+   "text": "Beratung zu Schwangerschaft, Überforderung und finanziellen Fragen.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "GELD",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08215-001",
    "name": "Schwangerschafts- und Schwangerschaftskonfliktberatung des Gesundheitsamtes im Landratsamt Karlsruhe",
    "kurz": "Beratung rund um Schwangerschaft, vertrauliche Geburt, nach Abbruch; Konfliktberatung mit Beratungsnachweis (§ 219 StGB), Infos zu finanziellen Hilfen und Verhütung; vertraulich, kostenfrei.",
@@ -10966,6 +14139,121 @@
    "regional": true,
    "kreise": [
     "08215"
+   ]
+  },
+  {
+   "id": "08417-N03",
+   "name": "Schwangerschafts- und Schwangerschaftskonfliktberatung Diakonische Bezirksstelle Balingen (Beratungsangebot Albstadt)",
+   "kurz": "Beratung zu Schwangerschaft, Geburt, Partnerschaft, Sexualität, Familienplanung; finanzielle Hilfen; Beratungsschein nach Schwangerschaftskonfliktgesetz; Pränataldiagnostik, Adoption; online unter evangelische-beratung.info.",
+   "stichworte": "Schwangerschaft, Partnerschaft, Familienplanung",
+   "traeger": "Diakonische Bezirksstelle Balingen",
+   "typ": "beides",
+   "gebiet": "Zollernalbkreis",
+   "zeiten": "Telefonische Terminvergabe Mo–Do 9–12 und 13–16 Uhr, Fr bis 15 Uhr",
+   "kontakt": "Albstadt: Bahnhofstraße 13, 72458 Albstadt, Tel. 07431 9353070\nBalingen: Ölbergstraße 27, 72336 Balingen\nwww.diakonie-balingen.de",
+   "zielgruppe": "Schwangere, Paare, Alleinerziehende, Familien",
+   "text": "Beratung zu Schwangerschaft, Geburt, Partnerschaft, Sexualität, Familienplanung; finanzielle Hilfen; Beratungsschein nach Schwangerschaftskonfliktgesetz; Pränataldiagnostik, Adoption; online unter evangelische-beratung.info.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08417"
+   ]
+  },
+  {
+   "id": "08317-N15",
+   "name": "Schwangerschafts- und Schwangerschaftskonfliktberatung Diakonisches Werk Ortenau, Kehl",
+   "kurz": "Schwangerschaftskonfliktberatung mit Beratungsschein, Pränataldiagnostik (auch Französisch/Englisch), Hilfe bei Verhütungskosten, Stiftungsmittel; kostenlos, auf Wunsch anonym.",
+   "stichworte": "Schwangerschaft, Familienplanung",
+   "traeger": "Diakonisches Werk im Evangelischen Kirchenbezirk Ortenau",
+   "typ": "beides",
+   "gebiet": "Raum Kehl (Ortenaukreis)",
+   "zeiten": "Mo–Fr 8–12 Uhr, Do 14–17 Uhr, sonst nach Vereinbarung",
+   "kontakt": "Marktstraße 3, 77694 Kehl\nTel.: 07851 7086620\nMail: schwangereninfo@diakonie-ortenau.de",
+   "zielgruppe": "Schwangere, junge Familien, Alleinerziehende",
+   "text": "Schwangerschaftskonfliktberatung mit Beratungsschein, Pränataldiagnostik (auch Französisch/Englisch), Hilfe bei Verhütungskosten, Stiftungsmittel; kostenlos, auf Wunsch anonym.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
+   ]
+  },
+  {
+   "id": "08417-N04",
+   "name": "Schwangerschaftsberatung Caritas-Zentrum Albstadt",
+   "kurz": "Beratung zu Schwangerschaft, Verhütung, Familienplanung, Sexualität, Pränataldiagnostik, vertraulicher Geburt, finanziellen Hilfen; Präventionsworkshops an Schulen und in Jugendgruppen; stellt keinen Beratungsschein aus.",
+   "stichworte": "Schwangerschaft, Verhütung, Sexualität",
+   "traeger": "Caritas Schwarzwald-Alb-Donau",
+   "typ": "beides",
+   "gebiet": "Zollernalbkreis",
+   "zeiten": "Anmeldung telefonisch erforderlich; Zeiten in der Quelle nicht angegeben",
+   "kontakt": "August-Sauter-Straße 21, 72458 Albstadt-Ebingen\nTel.: 07431 957320\n(Außensprechstunde Balingen nach Vereinbarung)",
+   "zielgruppe": "Frauen, Paare, Familien, junge Menschen",
+   "text": "Beratung zu Schwangerschaft, Verhütung, Familienplanung, Sexualität, Pränataldiagnostik, vertraulicher Geburt, finanziellen Hilfen; Präventionsworkshops an Schulen und in Jugendgruppen; stellt keinen Beratungsschein aus.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08417"
+   ]
+  },
+  {
+   "id": "08326-N03",
+   "name": "Schwangerschaftsberatung Caritasverband für den Schwarzwald-Baar-Kreis",
+   "kurz": "Persönliche, soziale und finanzielle Beratung, Konfliktberatung, Hilfe nach Abbruch, Pränataldiagnostik; stellt keinen Beratungsschein aus; Bundesstiftung Mutter und Kind.",
+   "stichworte": "Schwangerschaft, Familie",
+   "traeger": "Caritasverband für den Schwarzwald-Baar-Kreis e.V.",
+   "typ": "beides",
+   "gebiet": "Schwarzwald-Baar-Kreis",
+   "zeiten": "Mo, Di, Mi, Fr 8:30–12 Uhr; Di, Mi, Do 14–16:30 Uhr; nur nach Terminvereinbarung",
+   "kontakt": "Gerwigstraße 6, 78050 Villingen-Schwenningen\nTel.: 07721 9218334\nMail: info@caritas-sbk.de",
+   "zielgruppe": "Schwangere, Alleinerziehende, Familien",
+   "text": "Persönliche, soziale und finanzielle Beratung, Konfliktberatung, Hilfe nach Abbruch, Pränataldiagnostik; stellt keinen Beratungsschein aus; Bundesstiftung Mutter und Kind.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08326"
+   ]
+  },
+  {
+   "id": "08236-N07",
+   "name": "Schwangerschaftsberatung der Diakonie Pforzheim, Außenstelle Mühlacker",
+   "kurz": "Kostenlose Beratung mit Beratungsschein nach SchKG, auf Wunsch anonym.",
+   "stichworte": "Schwangerschaft, Schwangerschaftskonflikt",
+   "traeger": "Diakonisches Werk Pforzheim-Stadt",
+   "typ": "beides",
+   "gebiet": "Enzkreis (Raum Mühlacker)",
+   "zeiten": "Termine nach Vereinbarung über die Hauptstelle Pforzheim",
+   "kontakt": "Diakonische Bezirksstelle, Hindenburgstraße 48, 75417 Mühlacker\nTel.: 07231 428650 (Hauptstelle Pforzheim)\nMail: schwangerenberatung@diakonie-pf.de",
+   "zielgruppe": "Schwangere und Menschen im Schwangerschaftskonflikt",
+   "text": "Kostenlose Beratung mit Beratungsschein nach SchKG, auf Wunsch anonym.",
+   "schlag": " ",
+   "kacheln": [
+    "FAMILIE",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
    ]
   },
   {
@@ -11408,6 +14696,28 @@
    ]
   },
   {
+   "id": "08337-N04",
+   "name": "Sozialpsychiatrischer Dienst Caritas Hochrhein (Bad Säckingen, Waldshut, Tiengen)",
+   "kurz": "Beratung, Begleitung, Familiengespräche, Krisenbegleitung, Gruppen- und Freizeitangebote, Vermittlung zu Psychiatrie/Therapie, Soziotherapie.",
+   "stichworte": "Psychische Erkrankung, Krise",
+   "traeger": "Caritasverband Hochrhein e.V., Abteilung Gemeindepsychiatrie",
+   "typ": "beides",
+   "gebiet": "Landkreis Waldshut",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – Termine über die Zentrale",
+   "kontakt": "Hauptsitz: Poststraße 1, 79761 Waldshut-Tiengen, Tel. 07751 8011-0\nBad Säckingen: Tel. 07761 5698-0\nTiengen: Tel. 07741 6869-443\nMail: info@caritas-hochrhein.de",
+   "zielgruppe": "Menschen mit psychischer Erkrankung oder seelischer Belastung sowie Angehörige (Altersgrenze in der Quelle nicht genannt)",
+   "text": "Beratung, Begleitung, Familiengespräche, Krisenbegleitung, Gruppen- und Freizeitangebote, Vermittlung zu Psychiatrie/Therapie, Soziotherapie.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08337"
+   ]
+  },
+  {
    "id": "08115-010",
    "name": "Sozialpsychiatrischer Dienst des Evangelischen Diakonieverbands im Landkreis Böblingen",
    "kurz": "Beratung und Unterstützung bei psychischen Erkrankungen; kostenlos.",
@@ -11427,6 +14737,28 @@
    "regional": true,
    "kreise": [
     "08115"
+   ]
+  },
+  {
+   "id": "08317-N11",
+   "name": "Sozialpsychiatrischer Dienst des Ortenaukreises (Standorte Lahr und Kehl)",
+   "kurz": "Beratung, Unterstützung in Krisensituationen, Hausbesuche, Begleitung bei Klinikaufenthalten, Vermittlung.",
+   "stichworte": "Psychische Erkrankung, Krise",
+   "traeger": "Landratsamt Ortenaukreis",
+   "typ": "beides",
+   "gebiet": "Lahr/Ettenheim/Schwanau u. a.; Kehl/Rheinau/Willstätt",
+   "zeiten": "Mo–Fr 8:30–12 Uhr, Mo–Do 14–16 Uhr, sonst nach Vereinbarung",
+   "kontakt": "Lahr: Willy-Brandt-Straße 11, 77933 Lahr, Tel. 07821 9157-0, spdi.lahr@ortenaukreis.de\nKehl: Hafenstraße 1a, 77694 Kehl, Tel. 07851 9487-5300, spdi.kehl@ortenaukreis.de",
+   "zielgruppe": "Erwachsene ab 18 Jahren mit psychischer Erkrankung sowie Angehörige",
+   "text": "Beratung, Unterstützung in Krisensituationen, Hausbesuche, Begleitung bei Klinikaufenthalten, Vermittlung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08317"
    ]
   },
   {
@@ -11472,6 +14804,72 @@
    "regional": true,
    "kreise": [
     "08117"
+   ]
+  },
+  {
+   "id": "08221-N16",
+   "name": "Sozialpsychiatrischer Dienst Heidelberg (habito e.V. und Vincent e.V.)",
+   "kurz": "Psychosoziale Hilfe in Krisensituationen, Unterstützung nach Klinikaufenthalt; Termine ohne Antrag, auch aufsuchend.",
+   "stichworte": "Psychische Erkrankung, Krise",
+   "traeger": "Trägergemeinschaft habito e.V. und Vincent e.V.",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Offene Sprechzeiten Mo 14–16, Di 10–12, Do 16–18 Uhr; sonst nach Termin",
+   "kontakt": "Plöck 16–18 (Hinterhof), 69117 Heidelberg\nTel.: 06221 7177060\nMail: spdi@habito-heidelberg.de",
+   "zielgruppe": "Menschen mit vermuteter oder diagnostizierter psychischer Erkrankung und deren Umfeld",
+   "text": "Psychosoziale Hilfe in Krisensituationen, Unterstützung nach Klinikaufenthalt; Termine ohne Antrag, auch aufsuchend.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
+   "id": "08125-N06",
+   "name": "Sozialpsychiatrischer Dienst Heilbronn (Hilfsverein)",
+   "kurz": "Sozialpsychiatrische Beratung.",
+   "stichworte": "Psychische Erkrankung",
+   "traeger": "Hilfsverein (laut Web-Adresse hilfsverein.org)",
+   "typ": "beides",
+   "gebiet": "Heilbronn (Zuständigkeit laut Quelle nicht eingegrenzt)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Wilhelmstr. 51, 74074 Heilbronn\nTel.: 07131 12352-30",
+   "zielgruppe": "Zielgruppe in der Quelle nicht angegeben",
+   "text": "Sozialpsychiatrische Beratung.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08125"
+   ]
+  },
+  {
+   "id": "08235-N11",
+   "name": "Sozialpsychiatrischer Dienst Landkreis Calw (BruderhausDiakonie), Standort Calw",
+   "kurz": "Beratung und Begleitung, Hausbesuche.",
+   "stichworte": "Psychische Erkrankung, Krise",
+   "traeger": "BruderhausDiakonie",
+   "typ": "beides",
+   "gebiet": "Calw, Bad Liebenzell, Bad Teinach (weitere Standorte: Calmbach für Bad Herrenalb/Bad Wildbad/Schömberg; Nagold für Nagold/Altensteig/Wildberg)",
+   "zeiten": "Termine ohne Antrag, auch kurzfristig in Krisen; Zeiten nicht angegeben",
+   "kontakt": "Badstraße 41, 75365 Calw\nTel.: 07051 9290-20\nMail: spdi.landkreis.calw@bruderhausdiakonie.de",
+   "zielgruppe": "Menschen mit psychischer Erkrankung, Angehörige und Umfeld",
+   "text": "Beratung und Begleitung, Hausbesuche.",
+   "schlag": " ",
+   "kacheln": [
+    "PSYCHE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08235"
    ]
   },
   {
@@ -11658,6 +15056,29 @@
    ]
   },
   {
+   "id": "08121-N10",
+   "name": "Streetwork Heilbronn (Caritas und Kontaktladen des Vereins für Jugendhilfe)",
+   "kurz": "Aufsuchende Hilfe auf der Straße.",
+   "stichworte": "Sucht, Wohnungslosigkeit",
+   "traeger": "Caritas Heilbronn-Hohenlohe; Verein für Jugendhilfe",
+   "typ": "pers",
+   "gebiet": "Heilbronn",
+   "zeiten": "aufsuchend, feste Zeiten in der Quelle nicht angegeben",
+   "kontakt": "Caritas: Moltkestr. 23; Kontaktladen: Bahnhofstr. 43, Heilbronn\nMobil: 0176 18980960, 0157 85594720",
+   "zielgruppe": "Suchtmittelkonsumierende, Obdachlose; Jugendliche 11–26 J.",
+   "text": "Aufsuchende Hilfe auf der Straße.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT",
+    "LEBENSLAGE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08111-004",
    "name": "Städtische Beratungsstelle für Schwangerschaftsfragen und Schwangerschaftskonflikte Stuttgart",
    "kurz": "Allgemeine Schwangerschaftsberatung, Beratung im Schwangerschaftskonflikt nach § 219 StGB, Verhütungsberatung, auf Wunsch Dolmetscher kostenlos.",
@@ -11703,6 +15124,29 @@
    ]
   },
   {
+   "id": "08121-N16",
+   "name": "Städtisches Gesundheitsamt Heilbronn, anonyme HIV- und STI-Beratung",
+   "kurz": "Anonyme Beratung und Tests zu HIV und sexuell übertragbaren Infektionen.",
+   "stichworte": "HIV, STI, Gesundheit",
+   "traeger": "Stadt Heilbronn, Gesundheitsamt",
+   "typ": "pers",
+   "gebiet": "Stadt Heilbronn",
+   "zeiten": "Offene Sprechstunde Do 16–17:30 Uhr",
+   "kontakt": "Bahnhofstr. 2, 74072 Heilbronn\nTel.: 07131 563-540",
+   "zielgruppe": "Zielgruppe nicht eingegrenzt",
+   "text": "Anonyme Beratung und Tests zu HIV und sexuell übertragbaren Infektionen.",
+   "schlag": " ",
+   "kacheln": [
+    "LIEBE",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08121"
+   ]
+  },
+  {
    "id": "08128-004",
    "name": "Suchtberatung der AGJ im Main-Tauber-Kreis (Außenstelle Bad Mergentheim)",
    "kurz": "Suchtberatung (Außenstelle); Hauptstelle in der Quelle nicht genannt.",
@@ -11722,6 +15166,28 @@
    "regional": true,
    "kreise": [
     "08128"
+   ]
+  },
+  {
+   "id": "08222-N07",
+   "name": "Suchtberatung des Caritasverbands und Diakonischen Werks Mannheim",
+   "kurz": "Suchtberatung.",
+   "stichworte": "Sucht",
+   "traeger": "Caritasverband Mannheim und Diakonisches Werk Mannheim",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Mo–Do 8–12:30 und 13:30–18 Uhr, Fr 9–12 Uhr; offene Sprechstunde Do 11–13 Uhr",
+   "kontakt": "D 7, 5, 68159 Mannheim\nTel.: 0621 12506-130\nMail: suchtberatung@cv-dw-mannheim.de",
+   "zielgruppe": "Zielgruppe nicht eindeutig angegeben; Jugendangebote nicht angegeben",
+   "text": "Suchtberatung.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
    ]
   },
   {
@@ -11880,6 +15346,50 @@
    ]
   },
   {
+   "id": "08119-N02",
+   "name": "Suchthilfe Backnang (Caritas, Psychosoziale Beratungsstelle)",
+   "kurz": "Suchtkrankenhilfe.",
+   "stichworte": "Alkohol, Drogen, Sucht",
+   "traeger": "Caritas Ludwigsburg-Waiblingen-Enz, Zentrum Backnang",
+   "typ": "beides",
+   "gebiet": "Raum Backnang (Rems-Murr-Kreis)",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Albertstr. 8, 71522 Backnang\nTel.: 07191 91156-0\nMail: psb.backnang@caritas-dicvrs.de",
+   "zielgruppe": "Zielgruppe nicht ausdrücklich angegeben",
+   "text": "Suchtkrankenhilfe.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08119"
+   ]
+  },
+  {
+   "id": "08221-N18",
+   "name": "Suchthilfe Heidelberg, Psychosoziale Suchtberatungsstellen (AGJ, bwlv, Stadtmission) und kommunale Suchtbeauftragte",
+   "kurz": "Drei psychosoziale Suchtberatungsstellen; Universitätsklinikum mit Spezialsprechstunde Balance.",
+   "stichworte": "Alkohol, Drogen, Sucht in der Familie",
+   "traeger": "Stadt Heidelberg; AGJ; bwlv; Evangelische Stadtmission Heidelberg/Blaues Kreuz",
+   "typ": "beides",
+   "gebiet": "Stadt Heidelberg",
+   "zeiten": "Zeiten für die Beratungsstellen in der Quelle nicht angegeben",
+   "kontakt": "Kommunale Suchtbeauftragte (Funktion): Eppelheimer Str. 13, 69115 Heidelberg, Tel. 06221 58-37952\nSuchtberatungsstellen laut Stadtseite: suchtberatung-heidelberg.de (AGJ), bw-lv.de (bwlv Fachstelle Sucht), heidelberger-suchtberatung.de (Ev. Stadtmission/Blaues Kreuz)",
+   "zielgruppe": "Menschen mit Suchtproblemen; Stadtmission mit Angeboten für Kinder aus suchtbelasteten Familien",
+   "text": "Drei psychosoziale Suchtberatungsstellen; Universitätsklinikum mit Spezialsprechstunde Balance.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08221"
+   ]
+  },
+  {
    "id": "08118-004",
    "name": "Suchthilfe Ludwigsburg (Caritas-Zentrum Ludwigsburg, Suchtkrankenhilfe)",
    "kurz": "Suchtberatung (Leistungen in Quelle nicht beschrieben).",
@@ -11921,6 +15431,28 @@
    "regional": true,
    "kreise": [
     "08115"
+   ]
+  },
+  {
+   "id": "08222-N08",
+   "name": "Suchtprävention der Stadt Mannheim, Kommunale Suchtbeauftragte (Flyer HaLT)",
+   "kurz": "Kontakt aus einem Flyer, der Alkoholprävention bei Kindern und Jugendlichen betrifft und dessen Dateiname HaLT lautet.",
+   "stichworte": "Alkohol, Prävention",
+   "traeger": "Stadt Mannheim, Suchtkoordination",
+   "typ": "beides",
+   "gebiet": "Stadt Mannheim",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0621 293-2218\nMail: 53.suchtpraevention@mannheim.de\nwww.mannheim.de/buergersein/suchtkoordination",
+   "zielgruppe": "Kinder und Jugendliche, Eltern (Info zum Alkoholkonsum)",
+   "text": "Kontakt aus einem Flyer, der Alkoholprävention bei Kindern und Jugendlichen betrifft und dessen Dateiname HaLT lautet.",
+   "schlag": " ",
+   "kacheln": [
+    "SUCHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08222"
    ]
   },
   {
@@ -12038,6 +15570,52 @@
    ]
   },
   {
+   "id": "08231-N03",
+   "name": "Weisser Ring Außenstelle Pforzheim und Enzkreis",
+   "kurz": "Beratung, Lotsenfunktion, Hilfe bei materieller Not, Unterstützung im Umgang mit Behörden.",
+   "stichworte": "Opferhilfe, Straftat",
+   "traeger": "WEISSER RING e.V., Außenstelle Pforzheim/Enzkreis",
+   "typ": "beides",
+   "gebiet": "Stadt Pforzheim und Enzkreis",
+   "zeiten": "Ehrenamtliche Erreichbarkeit, Nachricht auf Anrufbeantworter",
+   "kontakt": "Mobil: 0151 55164659 (ehrenamtlich, Nachricht auf Anrufbeantworter)\nMail: pforzheim-enzkreis@mail.weisser-ring.de\nwww.weisser-ring.de",
+   "zielgruppe": "Opfer von Straftaten",
+   "text": "Beratung, Lotsenfunktion, Hilfe bei materieller Not, Unterstützung im Umgang mit Behörden.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08231"
+   ]
+  },
+  {
+   "id": "08236-N05",
+   "name": "Weisser Ring Außenstelle Pforzheim und Enzkreis",
+   "kurz": "Beratung, Lotsenfunktion, Hilfe bei materieller Not, Unterstützung im Umgang mit Behörden.",
+   "stichworte": "Opferhilfe, Straftat",
+   "traeger": "WEISSER RING e.V., Außenstelle Pforzheim/Enzkreis",
+   "typ": "beides",
+   "gebiet": "Enzkreis",
+   "zeiten": "Ehrenamtliche Erreichbarkeit, Nachricht auf Anrufbeantworter",
+   "kontakt": "Mobil: 0151 55164659 (ehrenamtlich, Nachricht auf Anrufbeantworter)\nMail: pforzheim-enzkreis@mail.weisser-ring.de\nwww.weisser-ring.de",
+   "zielgruppe": "Opfer von Straftaten",
+   "text": "Beratung, Lotsenfunktion, Hilfe bei materieller Not, Unterstützung im Umgang mit Behörden.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08236"
+   ]
+  },
+  {
    "id": "08436-011",
    "name": "Weisser Ring Außenstelle Ravensburg (Opfertelefon)",
    "kurz": "Opferhilfe, praktische Unterstützung.",
@@ -12150,6 +15728,29 @@
    "regional": true,
    "kreise": [
     "08215"
+   ]
+  },
+  {
+   "id": "08237-N04",
+   "name": "Weißer Ring Außenstelle Freudenstadt (Opferhilfe)",
+   "kurz": "Opferhilfe; laut Flyer (März 2019) übernimmt der Weiße Ring die Kosten für Untersuchung und Spurensicherung (anonymisierte Spurensicherung) im Kooperationsprojekt mit Ärztinnen und Ärzten.",
+   "stichworte": "Opfer von Straftaten, Spurensicherung",
+   "traeger": "Weißer Ring e.V., Außenstelle Freudenstadt",
+   "typ": "beides",
+   "gebiet": "Landkreis Freudenstadt",
+   "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
+   "kontakt": "Tel.: 0151 55164778 (laut Quelle, Außenstelle)\nbundesweit: Opfer-Telefon 116 006",
+   "zielgruppe": "Opfer von Straftaten",
+   "text": "Opferhilfe; laut Flyer (März 2019) übernimmt der Weiße Ring die Kosten für Untersuchung und Spurensicherung (anonymisierte Spurensicherung) im Kooperationsprojekt mit Ärztinnen und Ärzten.",
+   "schlag": " ",
+   "kacheln": [
+    "GEWALT",
+    "RECHT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08237"
    ]
   },
   {
