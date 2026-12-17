@@ -1,5 +1,5 @@
 {
- "erzeugt": "16.12.2026",
+ "erzeugt": "17.12.2026",
  "kacheln": [
   {
    "code": "SOFORT",
@@ -1508,126 +1508,6 @@
    "geprueft": ""
   },
   {
-   "id": "RT-027",
-   "name": "Beratung für Jugendliche aus Bad Urach, Dettingen, Georgenau, Georgiisiedlung …",
-   "kurz": "Beratung für Jugendliche aus Bad Urach, Dettingen, Georgenau, Georgiisiedlung Grabenstetten, Grafenberg, Hülben, Met-zingen, Riederich, Römerstein, Seeburg, Sirchingen, Wittlingen",
-   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
-   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Erms",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Erms",
-   "kontakt": "Adresse: Karlstr. 2-4, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 3259010\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
-   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
-   "schlag": "angst anlaufstelle ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vor zuhause zwangsheirat ärger übergriff",
-   "kacheln": [
-    "FAMILIE",
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
-   "id": "RT-025",
-   "name": "Beratung für Jugendliche aus Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein …",
-   "kurz": "Beratung für Jugendliche aus Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein, Mehrstetten, Münsingen, Pfronstetten, Sonnenbühl, St. Johann, Trochtelfingen, Zwiefalten",
-   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
-   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Alb",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Alb",
-   "kontakt": "Adresse: Schloßhof 1, 72525 Münsingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07381 / 93977433\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
-   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
-   "schlag": "angst anlaufstelle ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vor zuhause zwangsheirat ärger übergriff",
-   "kacheln": [
-    "FAMILIE",
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
-   "id": "RT-026",
-   "name": "Beratung für Jugendliche aus Eningen, Lichtenstein, Pfullingen",
-   "kurz": "",
-   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
-   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Echaz",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Echaz",
-   "kontakt": "Adresse: St. Wolfgang-Str. 15, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4206\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
-   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
-   "schlag": "angst anlaufstelle ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vor zuhause zwangsheirat ärger übergriff",
-   "kacheln": [
-    "FAMILIE",
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
-   "id": "RT-028",
-   "name": "Beratung für Jugendliche aus Reutlingen, Stadtteile Achalm, Betzingen, Bronnweiler, Gönningen, Honauer Bahn …",
-   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Achalm, Betzingen, Bronnweiler, Gönningen, Honauer Bahn, Ohmenhausen, Or-schel-Hagen, Ringelbach, Schieferstraße / Tübinger Vorstadt, Volkspark / Hohbuch / Schafstall, Reutlingen Zentrum zu Hilfen",
-   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
-   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 1",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-1",
-   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4208\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
-   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
-   "schlag": "angst anlaufstelle ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vor zuhause zwangsheirat ärger übergriff",
-   "kacheln": [
-    "FAMILIE",
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
-   "id": "RT-024",
-   "name": "Beratung für Jugendliche aus Reutlingen, Stadtteile Altenburg, Degerschlacht, Kleiner Bol, Laisen …",
-   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Altenburg, Degerschlacht, Kleiner Bol, Laisen, Mittelstadt, Oferdingen, Reicheneck, Römerschanze, Rommelsbach, Sickenhausen, Sondelfingen, Storlach / Voller Brunnen, Gemeinden Pliezhausen und Walddorfhäslach",
-   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
-   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 2",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-2",
-   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4289\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
-   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
-   "schlag": "angst anlaufstelle ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vor zuhause zwangsheirat ärger übergriff",
-   "kacheln": [
-    "FAMILIE",
-    "GEWALT"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
    "id": "RT-010",
    "name": "Beratung für Jugendliche zu allen Fragen des Jugendarbeitsschutzes und Jugendschutzes",
    "kurz": "",
@@ -1740,31 +1620,6 @@
     "GELD",
     "SCHULE",
     "LEBENSLAGE"
-   ],
-   "h24": false,
-   "regional": true,
-   "kreise": [
-    "08415"
-   ],
-   "geprueft": ""
-  },
-  {
-   "id": "RT-012",
-   "name": "Beratung und Unterstützung von Jugendlichen bei der Klärung und Bewältigung individueller …",
-   "kurz": "Beratung und Unterstützung von Jugendlichen bei der Klärung und Bewältigung individueller und familienbezogener Probleme, für die Städte und Gemeinden Bad Urach, Dettingen,Grabenstetten, Grafenberg, Hülben, Metzingen, Riederich, Römerstein,",
-   "stichworte": "familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, Mobbing, Trennung/Scheidung der Eltern, Kindeswohlgefährdung, psychisch kranke Eltern",
-   "traeger": "Familien- und Jugendberatung Ermstal des Landkreis Reutlingen in Dettingen/Erms",
-   "typ": "beides",
-   "gebiet": "Landkreis Reutlingen",
-   "zeiten": "Die Öffnungszeiten finden Sie hier: \nhttps://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
-   "kontakt": "Standort: Familien- und Jugendberatung Ermstal, Rathausplatz 5, 72581 Dettingen/Erms\nE-Mail: familienberatung.dettingen@kreis-reutlingen.de\nTelefon: 07123 / 726860\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
-   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
-   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
-   "schlag": "ableismus abtreibung aids albträume angst angststörung anlaufstelle antisemitismus antriebslos aufklärung ausgangszeiten ausgebrannt ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg belastet beleidigt beleidigung benachteiligung beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress borderline burnout chat chlamydien clique crush cybermobbing cyberstalking danach dating depression depressiv diskriminierung eifersucht eifersüchtig einsam einsamkeit eltern elternstreit erstes erziehung extremismus fake familie fertig flashbacks flirten frauenarzt fremdenfeindlich fremdgehen freund freundin freundschaft gedisst gefühle gehänselt gemacht gemobbt geplatzt gerüchte geschlechtskrankheit geschwister geschwisterstreit gespräch ghosting grübeln gynäkologe handyverbot hass hasskommentare hassnachrichten hater hausarrest hausregeln health herzschmerz hetze hilfe hiv homofeindlich hpv hänseln innere islamfeindlich islamismus jungfrau keiner klassismus kondom konflikt kontrollierend krankheiten körper körperveränderungen leer leere leistungsdruck liebe liebeskummer linksextrem lustlos lästern mail mal mama masturbation mental mir mobbing muslimfeindlich nazi neonazi niedergeschlagen online ort panik panikattacken papa patchwork periode persönlich phobie pille porno pornografie posttraumatisch profil psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queerfeindlich radikalisierung rassismus rassistisch rausgeschmissen rechte rechtsextrem redet regelschmerzen reichsbürger salafismus scham scheidung scheidungskind schikane schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige schüchtern seelisch sex sexismus sexualität sexuell shitstorm soziale spirale stiefeltern stiefmutter stiefvater stimmen streit stress szene telefon termin test therapie toxische transfeindlich trauma traurig traurigkeit trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt verschwörungstheorien volksverhetzung vor zuhause zwänge ängste ärger überfordert überlastet übertragbare",
-   "kacheln": [
-    "FAMILIE",
-    "MOBBING",
-    "LIEBE"
    ],
    "h24": false,
    "regional": true,
@@ -5150,6 +5005,31 @@
    "gebiet": "Landkreis Reutlingen",
    "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Alb",
    "kontakt": "Standort: Familien- und Jugendberatung Alb, Karlstr. 36, 72525 Münsingen\nE-Mail: familienberatung.muensingen@kreis-reutlingen.de\nTelefon: 07381 / 929560\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Alb",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
+   "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
+   "schlag": "ableismus abtreibung aids albträume angst angststörung anlaufstelle antisemitismus antriebslos aufklärung ausgangszeiten ausgebrannt ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg belastet beleidigt beleidigung benachteiligung beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress borderline burnout chat chlamydien clique crush cybermobbing cyberstalking danach dating depression depressiv diskriminierung eifersucht eifersüchtig einsam einsamkeit eltern elternstreit erstes erziehung extremismus fake familie fertig flashbacks flirten frauenarzt fremdenfeindlich fremdgehen freund freundin freundschaft gedisst gefühle gehänselt gemacht gemobbt geplatzt gerüchte geschlechtskrankheit geschwister geschwisterstreit gespräch ghosting grübeln gynäkologe handyverbot hass hasskommentare hassnachrichten hater hausarrest hausregeln health herzschmerz hetze hilfe hiv homofeindlich hpv hänseln innere islamfeindlich islamismus jungfrau keiner klassismus kondom konflikt kontrollierend krankheiten körper körperveränderungen leer leere leistungsdruck liebe liebeskummer linksextrem lustlos lästern mail mal mama masturbation mental mir mobbing muslimfeindlich nazi neonazi niedergeschlagen online ort panik panikattacken papa patchwork periode persönlich phobie pille porno pornografie posttraumatisch profil psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queerfeindlich radikalisierung rassismus rassistisch rausgeschmissen rechte rechtsextrem redet regelschmerzen reichsbürger salafismus scham scheidung scheidungskind schikane schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige schüchtern seelisch sex sexismus sexualität sexuell shitstorm soziale spirale stiefeltern stiefmutter stiefvater stimmen streit stress szene telefon termin test therapie toxische transfeindlich trauma traurig traurigkeit trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt verschwörungstheorien volksverhetzung vor zuhause zwänge ängste ärger überfordert überlastet übertragbare",
+   "kacheln": [
+    "FAMILIE",
+    "MOBBING",
+    "LIEBE"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-012",
+   "name": "Familien- und Jugendberatung Ermstal (Dettingen/Erms)",
+   "kurz": "Beratung und Unterstützung von Jugendlichen bei der Klärung und Bewältigung individueller und familienbezogener Probleme, für die Städte und Gemeinden Bad Urach, Dettingen, Grabenstetten, Grafenberg, Hülben, Metzingen, Riederich, Römerstein",
+   "stichworte": "familiäre Konflikte, Freundschaft, Liebe, Beziehungskonflikte, Mobbing, Trennung/Scheidung der Eltern, Kindeswohlgefährdung, psychisch kranke Eltern",
+   "traeger": "Familien- und Jugendberatung Ermstal des Landkreis Reutlingen in Dettingen/Erms",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: \nhttps://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
+   "kontakt": "Standort: Familien- und Jugendberatung Ermstal, Rathausplatz 5, 72581 Dettingen/Erms\nE-Mail: familienberatung.dettingen@kreis-reutlingen.de\nTelefon: 07123 / 726860\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Familien-und-Jugendberatung-Ermstal",
    "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, auch Eltern und Fachkräfte",
    "text": "Vertrauliche Beratung von Jugendlichen, wenn zuhause dicke Luft ist, es in Freundschaften / Partnerschaft kriselt, es Stress in Schule / Ausbildung gibt, Ängste zum Problem werden, sie von Gewalt und Mobbing betroffen sind, die Pubertät einiges durcheinander bringt, Fragen rund um die Themen Selbstverletzung, Essstörung, Alkohol- und Drogenkonsum auftauchen, und Smartphone und PC ihr Leben bestimmen, wenn wegen verschiedener kultureller Wurzeln Konflikte entstehen, wenn es Unterstützung braucht bei Fragen der sexuellen Orientierung oder Fragen bzgl. der Geschlechtsidentität braucht (LGBTQ). Wir können auch bei psychischen und familiären Fragen und Krisen angefragt werden. Die Beratung unterliegt der Schweigepflicht. Beratung ohne Wissen der Eltern, sowie anonyme Beratung ist möglich. Beratung kann persönlich, per Telefon oder Online erfolgen.",
    "schlag": "ableismus abtreibung aids albträume angst angststörung anlaufstelle antisemitismus antriebslos aufklärung ausgangszeiten ausgebrannt ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg belastet beleidigt beleidigung benachteiligung beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress borderline burnout chat chlamydien clique crush cybermobbing cyberstalking danach dating depression depressiv diskriminierung eifersucht eifersüchtig einsam einsamkeit eltern elternstreit erstes erziehung extremismus fake familie fertig flashbacks flirten frauenarzt fremdenfeindlich fremdgehen freund freundin freundschaft gedisst gefühle gehänselt gemacht gemobbt geplatzt gerüchte geschlechtskrankheit geschwister geschwisterstreit gespräch ghosting grübeln gynäkologe handyverbot hass hasskommentare hassnachrichten hater hausarrest hausregeln health herzschmerz hetze hilfe hiv homofeindlich hpv hänseln innere islamfeindlich islamismus jungfrau keiner klassismus kondom konflikt kontrollierend krankheiten körper körperveränderungen leer leere leistungsdruck liebe liebeskummer linksextrem lustlos lästern mail mal mama masturbation mental mir mobbing muslimfeindlich nazi neonazi niedergeschlagen online ort panik panikattacken papa patchwork periode persönlich phobie pille porno pornografie posttraumatisch profil psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queerfeindlich radikalisierung rassismus rassistisch rausgeschmissen rechte rechtsextrem redet regelschmerzen reichsbürger salafismus scham scheidung scheidungskind schikane schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige schüchtern seelisch sex sexismus sexualität sexuell shitstorm soziale spirale stiefeltern stiefmutter stiefvater stimmen streit stress szene telefon termin test therapie toxische transfeindlich trauma traurig traurigkeit trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt verschwörungstheorien volksverhetzung vor zuhause zwänge ängste ärger überfordert überlastet übertragbare",
@@ -10091,6 +9971,126 @@
    "regional": true,
    "kreise": [
     "08326"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-025",
+   "name": "Kreisjugendamt Sozialer Dienst Region Alb",
+   "kurz": "Beratung für Jugendliche aus Engstingen, Gomadingen/Dapfen, Hayingen, Hohenstein, Mehrstetten, Münsingen, Pfronstetten, Sonnenbühl, St. Johann, Trochtelfingen, Zwiefalten",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Alb",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Alb",
+   "kontakt": "Adresse: Schloßhof 1, 72525 Münsingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07381 / 93977433\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": "angst anlaufstelle anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-026",
+   "name": "Kreisjugendamt Sozialer Dienst Region Echaz",
+   "kurz": "Beratung für Jugendliche aus Eningen, Lichtenstein, Pfullingen",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Echaz",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Echaz",
+   "kontakt": "Adresse: St. Wolfgang-Str. 15, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4206\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": "angst anlaufstelle anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-027",
+   "name": "Kreisjugendamt Sozialer Dienst Region Erms",
+   "kurz": "Beratung für Jugendliche aus Bad Urach, Dettingen, Georgenau, Georgiisiedlung, Grabenstetten, Grafenberg, Hülben, Metzingen, Riederich, Römerstein, Seeburg, Sirchingen, Wittlingen",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Erms",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Erms",
+   "kontakt": "Adresse: Karlstr. 2-4, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 3259010\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": "angst anlaufstelle anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-028",
+   "name": "Kreisjugendamt Sozialer Dienst Region Reutlingen 1",
+   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Achalm, Betzingen, Bronnweiler, Gönningen, Honauer Bahn, Ohmenhausen, Orschel-Hagen, Ringelbach, Schieferstraße / Tübinger Vorstadt, Volkspark / Hohbuch / Schafstall, Reutlingen Zentrum zu Hilfen",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 1",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-1",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4208\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": "angst anlaufstelle anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "RT-024",
+   "name": "Kreisjugendamt Sozialer Dienst Region Reutlingen 2",
+   "kurz": "Beratung für Jugendliche aus Reutlingen - Stadtteile Altenburg, Degerschlacht, Kleiner Bol, Laisen, Mittelstadt, Oferdingen, Reicheneck, Römerschanze, Rommelsbach, Sickenhausen, Sondelfingen, Storlach / Voller Brunnen, Gemeinden Pliezhausen und Walddorfhäslach",
+   "stichworte": "familiäre Konflikte, Kindeswohlgefährdung",
+   "traeger": "Kreisjugendamt Reutlingen Sozialer Dienst Region Reutlingen 2",
+   "typ": "beides",
+   "gebiet": "Landkreis Reutlingen",
+   "zeiten": "Die Öffnungszeiten finden Sie hier: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/ASD-Region-Reutlingen-2",
+   "kontakt": "Adresse: Bismarckstr. 16, 72764 Reutlingen\nE-Mail: asd@kreis-reutlingen.de\nTelefon: 07121 / 480 4289\nWeb: https://www.kreis-reutlingen.de/Landratsamt/Organisationseinheiten/Weitere-Organisationseinheiten/Allgemeine-Soziale-Dienste/Dienstleistungen",
+   "zielgruppe": "Kinder, Jugendliche und junge Erwachsene zwischen 0-21 Jahren, zusätzlich Diagnostik und Begleitung für Kinder und Jugendliche",
+   "text": "Beratung von Kindern, Jugendlichen und Familien bei der Ausübung der Personensorge, bei Unterstützungsbedarfen und Problemen unterschiedlicher Art, Beratung über und Gewährung von Hilfen zur Erziehung, Beratung in Fragen von Partnerschaft, Trennung, Scheidung und Umgang. Beratung von Kindern und Jugendlichen. Vermittlung von Hilfen für junge Erwachsene. Schutz und vorübergehende Unterbringung von Kindern und Jugendlichen.",
+   "schlag": "angst anlaufstelle anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konflikt kontaktverbot körperverletzung leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schutz schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
+   "kacheln": [
+    "FAMILIE",
+    "GEWALT"
+   ],
+   "h24": false,
+   "regional": true,
+   "kreise": [
+    "08415"
    ],
    "geprueft": ""
   },
