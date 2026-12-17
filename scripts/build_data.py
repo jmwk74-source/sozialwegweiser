@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Liest data/angebote.xlsx (Blatt 'Übersicht') + data/zuordnung.xlsx und schreibt web/data/angebote.json."""
+"""Liest data/angebote.xlsx (Blatt 'Übersicht') + data/zuordnung.xlsx und schreibt web/data/angebote.json.
+Tuebingen: Uebersicht Spalte K = ID, Zuordnung Spalte A = dieselbe ID (nicht mehr die Zeilennummer)."""
 import json, re, sys, datetime, os
 from pathlib import Path
 from openpyxl import load_workbook
@@ -35,13 +36,18 @@ def h24(g_text):
     return bool(re.search(r"24/7|rund um die Uhr", g_text, re.I)) and not re.search(r"Antwort|Std\.|Notfallnummer|Mail|Mo|Di", g_text)
 
 def lade_zuordnung(zws):
+    """Schluessel der Zuordnung: Spalte A. Kopf 'ID' = stabile ID (Tuebingen, passt zu Spalte K der Uebersicht);
+    sonst Zeilennummer der Uebersicht (Regionsdateien)."""
     head = [c.value for c in zws[1]]
+    nach_id = str(head[0] or "").strip() == "ID"
     gi = head.index("Gebiet (Kreisschlüssel)") if "Gebiet (Kreisschlüssel)" in head else None   # optional, von Hand gepflegt, hat Vorrang
     ks = [head.index(h) for h in ("Schlagworte (für die Suche)","Zusatz-Schlagworte (manuell)") if h in head]
     zmap = {}
     for r in zws.iter_rows(min_row=2, values_only=True):
-        if r[0] is None: continue
-        zmap[int(r[0])] = {"name":r[1], "typ":r[3], "g":[x for x in re.split(r"[,; ]+", str(r[gi] or "").strip()) if x] if gi is not None else [], "s":" ".join(str(r[j] or "") for j in ks), "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
+        if r[0] is None or not str(r[0]).strip(): continue
+        key = str(r[0]).strip() if nach_id else int(r[0])
+        if key in zmap: errors.append(f"Zuordnung: Schlüssel '{key}' doppelt")
+        zmap[key] = {"name":r[1], "typ":r[3], "g":[x for x in re.split(r"[,; ]+", str(r[gi] or "").strip()) if x] if gi is not None else [], "s":" ".join(str(r[j] or "") for j in ks), "k":[c for c in codes if str(r[head.index(c)] or "").strip().lower()=="x"]}
     return zmap
 
 out, errors, ids = [], [], set()
@@ -55,8 +61,11 @@ def einlesen(ws, zmap, quelle, region=False):
             # Entwuerfe nur lokal zum Testen: ENTWUERFE=1 python scripts/build_data.py (nie fuer die veroeffentlichte Version)
             if not (st.startswith("freigegeben") or (os.environ.get("ENTWUERFE") == "1" and st.startswith("entwurf"))): continue
         c, name = str(r[2]).strip(), short(str(r[2]))
-        z = zmap.get(i)
-        if not z: errors.append(f"{quelle} Zeile {i}: keine Zuordnung"); continue
+        # Tuebingen: Zuordnung ueber die stabile ID in Spalte K; Regionsdateien: ueber die Zeilennummer
+        i_k = str(r[10] or "").strip() if len(r) > 10 else ""
+        if not region and not i_k: errors.append(f"{quelle} Zeile {i}: keine ID (Spalte K)"); continue
+        z = zmap.get(i if region else i_k)
+        if not z: errors.append(f"{quelle} Zeile {i}: keine Zuordnung" + ("" if region else f" für ID '{i_k}'")); continue
         if z["name"] != name: errors.append(f"{quelle} Zeile {i}: Name passt nicht ('{name}' vs. '{z['name']}')")
         if z["typ"] not in TYP: errors.append(f"{quelle} Zeile {i}: Kontakt-Typ '{z['typ']}' unbekannt")
         if not z["k"]: errors.append(f"{quelle} Zeile {i}: keine Kachel")
@@ -65,8 +74,8 @@ def einlesen(ws, zmap, quelle, region=False):
             if not i_d: errors.append(f"{quelle} Zeile {i}: keine ID (Spalte K)"); continue
             if i_d in ids: errors.append(f"{quelle} Zeile {i}: ID '{i_d}' doppelt"); continue
         else:
-            i_d = slug(name); n = 2
-            while i_d in ids: i_d = f"{slug(name)}-{n}"; n += 1
+            i_d = i_k
+            if i_d in ids: errors.append(f"{quelle} Zeile {i}: ID '{i_d}' doppelt"); continue
         ids.add(i_d)
         g = lambda x: str(x).strip() if x else ""
         regional = bool(re.search(r"Tübingen|Rottenburg|Mössingen|Landkreis", g(r[5])))
