@@ -435,29 +435,6 @@
    "geprueft": ""
   },
   {
-   "id": "www-loveline-de",
-   "name": "www.loveline.de",
-   "kurz": "Jugendportal zu Liebe, Partnerschaft, Sexualität und Verhütung",
-   "stichworte": "Liebe, Freundschaft, Sex, Verhütung, Körper und Aussehen, Geschlechter",
-   "traeger": "BIÖG (Bundesinstitut für Öffentliche Gesundheit)",
-   "typ": "online",
-   "gebiet": "Überregional / Online",
-   "zeiten": "Jederzeit (24/7) erreichbar; kostenlos, anonym",
-   "kontakt": "www.loveline.de\nMail: loveline@mct-dortmund.de",
-   "zielgruppe": "Jugendliche",
-   "text": "Informations- und Mitmachportal zu Liebe, Freundschaft, Sex, Verhütung, Pubertät, Geschlecht, STI und sexueller Orientierung inkl. anonymer Fragemöglichkeit an das Redaktionsteam.",
-   "schlag": "abtreibung aids anlaufstelle anonym aufklärung beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig erstes flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit gespräch gynäkologe herzschmerz hilfe hiv hpv jungfrau kondom kontrollierend krankheiten körper körperveränderungen liebe liebeskummer mail mal masturbation online periode pille porno pornografie pubertät regelschmerzen scham schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest sex sexualität sexuell spirale telefon test toxische trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt übertragbare ",
-   "kacheln": [
-    "LIEBE"
-   ],
-   "h24": true,
-   "regional": false,
-   "kreise": [
-    "DE"
-   ],
-   "geprueft": ""
-  },
-  {
    "id": "RT-004",
    "name": "\"Fitkids\"",
    "kurz": "Stärkung von Kindern süchtiger Eltern",
@@ -17224,6 +17201,29 @@
    "kacheln": [
     "GEWALT",
     "RECHT"
+   ],
+   "h24": false,
+   "regional": false,
+   "kreise": [
+    "DE"
+   ],
+   "geprueft": ""
+  },
+  {
+   "id": "www-loveline-de",
+   "name": "www.loveline.de",
+   "kurz": "Jugendportal zu Liebe, Partnerschaft, Sexualität und Verhütung",
+   "stichworte": "Liebe, Freundschaft, Sex, Verhütung, Körper und Aussehen, Geschlechter",
+   "traeger": "BIÖG (Bundesinstitut für Öffentliche Gesundheit)",
+   "typ": "online",
+   "gebiet": "Überregional / Online",
+   "zeiten": "Infoportal jederzeit online; Fragen anonym über Formular, Antwort kann einige Tage dauern; kostenlos",
+   "kontakt": "www.loveline.de\nMail: loveline@mct-dortmund.de",
+   "zielgruppe": "Jugendliche",
+   "text": "Informations- und Mitmachportal zu Liebe, Freundschaft, Sex, Verhütung, Pubertät, Geschlecht, STI und sexueller Orientierung inkl. anonymer Fragemöglichkeit an das Redaktionsteam.",
+   "schlag": "abtreibung aids anlaufstelle anonym aufklärung beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig erstes flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit gespräch gynäkologe herzschmerz hilfe hiv hpv jungfrau kondom kontrollierend krankheiten körper körperveränderungen liebe liebeskummer mail mal masturbation online periode pille porno pornografie pubertät regelschmerzen scham schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest sex sexualität sexuell spirale telefon test toxische trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt übertragbare ",
+   "kacheln": [
+    "LIEBE"
    ],
    "h24": false,
    "regional": false,
