@@ -143,6 +143,6 @@ Promise.all([fetch("data/angebote.json").then(r => r.json()),
   fetch("data/plz.json").then(r => r.ok ? r.json() : null).catch(() => null)]).then(([d, plz]) => {
   D = d; D.plz = plz; SEL = plz ? lade() : null;
   D.angebote.forEach(a => a.idx = " " + norm([a.name, a.stichworte, a.kurz, a.schlag, a.zielgruppe, a.traeger, a.gebiet, a.text, ...a.kacheln.map(c => D.kacheln.find(k => k.code === c).name)].join(" ")) + " ");
-  $("#foot").textContent = `Datenstand: ${d.erzeugt}. Alle Angaben ohne Gewähr, bitte direkt beim Angebot prüfen.` + (plz ? " Postleitzahlen: GeoNames, CC BY 4.0." : "");
+  $("#stand").textContent = `Datenstand: ${d.erzeugt}. Alle Angaben ohne Gewähr, bitte direkt beim Angebot prüfen.` + (plz ? " Postleitzahlen: GeoNames, CC BY 4.0." : "");
   addEventListener("hashchange", route); route();
 }).catch(() => { app.innerHTML = "<p>Die Daten konnten nicht geladen werden. Bitte lade die Seite neu.</p>"; });
