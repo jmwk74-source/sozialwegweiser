@@ -6,10 +6,15 @@
 <meta name="robots" content="noindex">
 <title>Wegweiser Hilfe</title>
 <link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f6b6b">
+<link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 </head>
 <body>
 <main id="app" tabindex="-1"><p>Lädt …</p></main>
 <footer id="foot"><p id="stand"></p><p><a href="impressum.html">Impressum</a> · <a href="datenschutz.html">Datenschutz</a></p></footer>
 <script src="app.js"></script>
+<script>if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("sw.js").catch(() => {}));</script>
 </body>
 </html>
