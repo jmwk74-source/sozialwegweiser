@@ -1,32 +1,75 @@
-name: Monatliche Quellenprüfung
+name: Monatliche Quellenprüfung und Pflege
+
+# Ablauf: Quellen prüfen -> sichere Änderungen an recherchierten Einträgen übernehmen -> App-Daten neu bauen
+#         -> direkt auf main speichern (Render veröffentlicht automatisch) -> Issue mit allen Änderungen (GitHub schickt dazu eine Mail).
+# Einträge mit Herkunft "manuell" (Spalte P) und alle Tübinger Einträge werden nur geprüft, nie geändert.
 
 on:
   schedule:
     - cron: "23 4 1 * *"   # am 1. jedes Monats, 04:23 UTC
-  workflow_dispatch: {}      # zusätzlich per Hand startbar (Reiter "Actions")
+  workflow_dispatch: {}      # zusätzlich per Hand startbar (Reiter "Actions" -> "Run workflow")
 
 permissions:
   contents: write
+  issues: write
   pull-requests: write
+
+concurrency:
+  group: quellenpruefung
+  cancel-in-progress: false
 
 jobs:
   pruefen:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Quellen prüfen (ändert keine Angebotsdaten)
+      - name: Abhängigkeiten
+        run: pip install openpyxl
+      - name: Quellen prüfen
         run: python scripts/pruefung.py
-      - name: Pull Request mit Prüfbericht öffnen
-        uses: peter-evans/create-pull-request@v7
-        with:
-          branch: pruefung/${{ github.run_id }}
-          commit-message: "Monatliche Quellenprüfung: Bericht und Prüfstand"
-          title: "Monatliche Quellenprüfung"
-          body: "Automatischer Prüfbericht. Bitte die Datei im Ordner `pruefbericht/` lesen, Auffälligkeiten in den Excel-Dateien unter `data/regionen/` korrigieren und dann diesen Pull Request zusammenführen. Er enthält nur den Bericht und `data/pruefstand.json`, keine Änderung an den Angeboten."
-          add-paths: |
-            pruefbericht/
-            data/pruefstand.json
+      - name: Sichere Änderungen übernehmen (nur recherchierte Einträge)
+        run: python scripts/auto_pflege.py --issue "$RUNNER_TEMP/issue.md"
+      - name: App-Daten neu bauen
+        run: python scripts/build_data.py
+      - name: Speichern und veröffentlichen
+        id: speichern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/regionen data/pruefstand.json pruefbericht web/data/angebote.json
+          if git diff --cached --quiet; then echo "Keine Änderungen."; echo "weg=keine" >> "$GITHUB_OUTPUT"; exit 0; fi
+          git commit -m "Monatliche Quellenprüfung: Bericht, Prüfstand und automatische Pflege"
+          if git pull --rebase origin main && git push origin HEAD:main; then
+            echo "weg=main" >> "$GITHUB_OUTPUT"
+          else
+            # main hat sich währenddessen geändert und lässt sich nicht automatisch zusammenführen -> Pull Request
+            git rebase --abort 2>/dev/null || true
+            zweig="pruefung/${{ github.run_id }}"
+            git push origin HEAD:"$zweig"
+            gh pr create --base main --head "$zweig" --title "Monatliche Quellenprüfung (bitte zusammenführen)" \
+              --body "Die automatische Pflege konnte nicht direkt auf main gespeichert werden, weil sich main in der Zwischenzeit geändert hat. Bitte prüfen und zusammenführen."
+            echo "weg=pr" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Issue mit allen Änderungen anlegen (GitHub schickt dazu eine Mail)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          monat=$(date +%m/%Y)
+          {
+            echo "@${{ github.repository_owner }}"
+            echo
+            case "${{ steps.speichern.outputs.weg }}" in
+              main) echo "Die Änderungen sind auf main gespeichert und werden von Render automatisch veröffentlicht.";;
+              pr)   echo "**Die Änderungen liegen als Pull Request bereit und sind noch nicht veröffentlicht.**";;
+              *)    echo "Es gab nichts zu speichern.";;
+            esac
+            echo
+            cat "$RUNNER_TEMP/issue.md"
+          } > "$RUNNER_TEMP/body.md"
+          gh issue create --title "Quellenprüfung $monat" --body-file "$RUNNER_TEMP/body.md" --assignee "${{ github.repository_owner }}"

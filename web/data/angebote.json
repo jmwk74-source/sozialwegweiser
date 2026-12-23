@@ -1,5 +1,5 @@
 {
- "erzeugt": "17.12.2026",
+ "erzeugt": "23.12.2026",
  "kacheln": [
   {
    "code": "SOFORT",
@@ -110,6 +110,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -134,6 +135,7 @@
     "RECHT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -158,6 +160,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -182,6 +185,7 @@
     "PSYCHE"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -206,6 +210,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -231,6 +236,7 @@
     "LEBENSLAGE"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -256,6 +262,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -281,6 +288,7 @@
     "GELD"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -305,6 +313,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -328,6 +337,7 @@
     "PSYCHE"
    ],
    "h24": true,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -352,6 +362,7 @@
     "GEWALT"
    ],
    "h24": true,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -377,6 +388,7 @@
     "LIEBE"
    ],
    "h24": true,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -404,6 +416,7 @@
     "MOBBING"
    ],
    "h24": true,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -428,6 +441,7 @@
     "PSYCHE"
    ],
    "h24": true,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -452,6 +466,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -475,6 +490,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -499,6 +515,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -522,6 +539,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -546,6 +564,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -569,6 +588,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -593,6 +613,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -617,6 +638,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -641,6 +663,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -665,6 +688,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -689,6 +713,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -714,6 +739,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -738,6 +764,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -762,6 +789,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -787,6 +815,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -812,6 +841,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -837,6 +867,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -861,6 +892,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -885,6 +917,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -909,6 +942,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -932,6 +966,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -955,6 +990,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -978,6 +1014,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -1004,6 +1041,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -1029,6 +1067,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -1053,6 +1092,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -1077,6 +1117,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -1101,6 +1142,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -1124,6 +1166,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -1147,6 +1190,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -1171,6 +1215,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -1194,6 +1239,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -1218,6 +1264,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -1242,6 +1289,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -1265,6 +1313,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -1288,6 +1337,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -1312,6 +1362,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -1335,6 +1386,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -1359,6 +1411,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -1383,6 +1436,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -1407,6 +1461,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -1431,6 +1486,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -1455,6 +1511,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1478,6 +1535,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -1502,6 +1560,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1526,6 +1585,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1549,6 +1609,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -1574,6 +1635,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1599,6 +1661,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1622,6 +1685,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1645,6 +1709,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1668,6 +1733,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1691,6 +1757,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1715,6 +1782,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1738,6 +1806,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -1761,6 +1830,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -1784,6 +1854,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -1807,6 +1878,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -1832,6 +1904,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -1855,6 +1928,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -1878,6 +1952,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -1901,6 +1976,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -1927,6 +2003,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -1951,6 +2028,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -1976,6 +2054,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -2001,6 +2080,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -2026,6 +2106,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -2050,6 +2131,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -2074,6 +2156,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -2099,6 +2182,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -2123,6 +2207,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -2146,6 +2231,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -2169,6 +2255,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -2192,6 +2279,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -2215,6 +2303,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -2238,6 +2327,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -2261,6 +2351,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -2284,6 +2375,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -2307,6 +2399,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -2330,6 +2423,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -2353,6 +2447,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -2377,6 +2472,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -2401,6 +2497,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -2426,6 +2523,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -2450,6 +2548,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -2474,6 +2573,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -2497,6 +2597,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -2520,6 +2621,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -2544,6 +2646,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -2569,6 +2672,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -2593,6 +2697,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -2616,6 +2721,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -2639,6 +2745,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -2662,6 +2769,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -2685,6 +2793,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -2709,6 +2818,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -2733,6 +2843,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -2757,6 +2868,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -2781,6 +2893,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -2805,6 +2918,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -2829,6 +2943,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -2853,6 +2968,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -2877,6 +2993,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -2900,6 +3017,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -2924,6 +3042,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -2947,6 +3066,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -2970,6 +3090,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -2994,6 +3115,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -3017,6 +3139,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -3042,6 +3165,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -3065,6 +3189,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -3089,6 +3214,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -3113,6 +3239,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -3138,6 +3265,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -3162,6 +3290,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -3185,6 +3314,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -3210,6 +3340,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -3233,6 +3364,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -3256,6 +3388,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -3279,6 +3412,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -3303,6 +3437,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -3327,6 +3462,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -3351,6 +3487,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -3376,6 +3513,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -3400,6 +3538,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -3425,6 +3564,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -3449,6 +3589,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -3473,6 +3614,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -3497,6 +3639,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -3521,6 +3664,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -3545,6 +3689,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -3569,6 +3714,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -3593,6 +3739,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -3618,6 +3765,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -3641,6 +3789,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -3665,6 +3814,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -3690,6 +3840,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -3715,6 +3866,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -3739,6 +3891,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -3764,6 +3917,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -3788,6 +3942,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -3812,6 +3967,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -3836,6 +3992,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -3860,6 +4017,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -3884,6 +4042,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -3907,6 +4066,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -3931,6 +4091,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08325"
@@ -3955,6 +4116,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -3979,6 +4141,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -4003,6 +4166,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -4027,6 +4191,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -4051,6 +4216,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -4074,6 +4240,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -4097,6 +4264,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -4121,6 +4289,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -4145,6 +4314,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -4169,6 +4339,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -4193,6 +4364,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -4217,6 +4389,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -4242,6 +4415,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -4267,6 +4441,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -4291,6 +4466,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -4316,6 +4492,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -4340,6 +4517,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -4363,6 +4541,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -4388,6 +4567,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -4411,6 +4591,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -4435,6 +4616,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -4458,6 +4640,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -4481,6 +4664,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -4504,6 +4688,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111",
@@ -4571,6 +4756,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -4595,6 +4781,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -4618,6 +4805,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -4642,6 +4830,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -4665,6 +4854,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -4689,6 +4879,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -4713,6 +4904,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -4736,6 +4928,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -4759,6 +4952,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -4782,6 +4976,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -4805,6 +5000,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -4828,6 +5024,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -4851,6 +5048,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -4874,6 +5072,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -4897,6 +5096,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -4920,6 +5120,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -4943,6 +5144,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -4966,6 +5168,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -4991,6 +5194,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -5016,6 +5220,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -5041,6 +5246,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -5065,6 +5271,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -5090,6 +5297,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -5113,6 +5321,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -5137,6 +5346,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -5161,6 +5371,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -5185,6 +5396,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -5208,6 +5420,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -5231,6 +5444,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -5254,6 +5468,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -5277,6 +5492,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -5300,6 +5516,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -5323,6 +5540,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -5346,6 +5564,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -5369,6 +5588,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -5393,6 +5613,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -5417,6 +5638,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -5441,6 +5663,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08325"
@@ -5465,6 +5688,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -5488,6 +5712,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -5511,6 +5736,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -5536,6 +5762,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -5559,6 +5786,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -5583,6 +5811,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -5606,6 +5835,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -5629,6 +5859,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -5653,6 +5884,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -5677,6 +5909,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -5701,6 +5934,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -5725,6 +5959,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -5748,6 +5983,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -5772,6 +6008,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -5795,6 +6032,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -5818,6 +6056,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -5841,6 +6080,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -5864,6 +6104,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -5888,6 +6129,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -5911,6 +6153,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -5934,6 +6177,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -5958,6 +6202,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -5981,6 +6226,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -6004,6 +6250,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -6027,6 +6274,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -6051,6 +6299,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -6075,6 +6324,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -6098,6 +6348,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -6121,6 +6372,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6144,6 +6396,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -6167,6 +6420,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -6190,6 +6444,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -6213,6 +6468,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -6237,6 +6493,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -6261,6 +6518,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -6284,6 +6542,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -6307,6 +6566,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -6330,6 +6590,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -6353,6 +6614,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6376,6 +6638,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -6400,6 +6663,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -6423,6 +6687,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -6447,6 +6712,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -6471,6 +6737,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -6495,6 +6762,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -6518,6 +6786,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -6541,6 +6810,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -6565,6 +6835,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -6588,6 +6859,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -6611,6 +6883,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -6635,6 +6908,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -6658,6 +6932,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -6681,6 +6956,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6705,6 +6981,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -6729,6 +7006,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -6752,6 +7030,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -6775,6 +7054,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -6799,6 +7079,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6823,6 +7104,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6846,6 +7128,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -6870,6 +7153,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -6893,6 +7177,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -6917,6 +7202,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -6942,6 +7228,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -6965,6 +7252,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -6988,6 +7276,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -7013,6 +7302,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7038,6 +7328,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7063,6 +7354,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7088,6 +7380,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -7111,6 +7404,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -7134,6 +7428,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7158,6 +7453,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -7183,6 +7479,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -7208,6 +7505,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -7234,6 +7532,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -7259,6 +7558,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -7284,6 +7584,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -7308,6 +7609,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -7333,6 +7635,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -7358,6 +7661,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -7383,6 +7687,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -7408,6 +7713,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -7434,6 +7740,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -7459,6 +7766,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -7484,6 +7792,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -7509,6 +7818,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -7534,6 +7844,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -7559,6 +7870,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -7584,6 +7896,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -7610,6 +7923,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -7635,6 +7949,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -7660,6 +7975,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -7685,6 +8001,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -7710,6 +8027,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -7735,6 +8053,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -7760,6 +8079,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08325"
@@ -7785,6 +8105,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -7808,6 +8129,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7833,6 +8155,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -7857,6 +8180,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -7880,6 +8204,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -7903,6 +8228,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -7928,6 +8254,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -7951,6 +8278,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -7975,6 +8303,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -7999,6 +8328,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -8023,6 +8353,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -8048,6 +8379,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -8072,6 +8404,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -8096,6 +8429,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -8120,6 +8454,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -8145,6 +8480,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -8169,6 +8505,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -8193,6 +8530,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -8217,6 +8555,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -8241,6 +8580,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -8265,6 +8605,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -8289,6 +8630,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -8313,6 +8655,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -8337,6 +8680,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -8361,6 +8705,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -8385,6 +8730,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -8409,6 +8755,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -8433,6 +8780,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -8457,6 +8805,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -8482,6 +8831,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -8507,6 +8857,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -8532,6 +8883,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -8555,6 +8907,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -8579,6 +8932,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -8602,6 +8956,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -8627,6 +8982,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -8651,6 +9007,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -8675,6 +9032,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -8699,6 +9057,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -8723,6 +9082,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -8748,6 +9108,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -8772,6 +9133,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -8796,6 +9158,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -8821,6 +9184,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -8845,6 +9209,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -8869,6 +9234,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -8892,6 +9258,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -8917,6 +9284,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -8940,6 +9308,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -8963,6 +9332,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -8987,6 +9357,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -9011,6 +9382,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -9034,6 +9406,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -9057,6 +9430,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -9080,6 +9454,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -9103,6 +9478,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -9127,6 +9503,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -9151,6 +9528,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -9175,6 +9553,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -9199,6 +9578,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -9223,6 +9603,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -9247,6 +9628,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -9271,6 +9653,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -9295,6 +9678,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -9318,6 +9702,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -9342,6 +9727,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -9365,6 +9751,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -9388,6 +9775,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -9412,6 +9800,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -9435,6 +9824,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -9459,6 +9849,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -9482,6 +9873,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -9505,6 +9897,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -9529,6 +9922,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -9552,6 +9946,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -9575,6 +9970,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -9598,6 +9994,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -9622,6 +10019,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -9646,6 +10044,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -9669,6 +10068,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -9692,6 +10092,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -9717,6 +10118,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -9742,6 +10144,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -9768,6 +10171,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -9793,6 +10197,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -9818,6 +10223,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -9843,6 +10249,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -9868,6 +10275,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -9893,6 +10301,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -9919,6 +10328,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08325"
@@ -9945,6 +10355,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -9969,6 +10380,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -9993,6 +10405,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10017,6 +10430,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10041,6 +10455,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10065,6 +10480,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10090,6 +10506,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -10113,6 +10530,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -10137,6 +10555,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -10161,6 +10580,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -10186,6 +10606,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -10209,6 +10630,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111",
@@ -10277,6 +10699,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -10300,6 +10723,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -10325,6 +10749,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08135"
@@ -10350,6 +10775,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -10373,6 +10799,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -10397,6 +10824,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111",
@@ -10464,6 +10892,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -10488,6 +10917,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -10513,6 +10943,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -10538,6 +10969,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -10561,6 +10993,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -10585,6 +11018,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -10608,6 +11042,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -10631,6 +11066,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -10655,6 +11091,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -10678,6 +11115,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -10702,6 +11140,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -10726,6 +11165,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -10751,6 +11191,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10776,6 +11217,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10801,6 +11243,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10826,6 +11269,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -10849,6 +11293,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -10872,6 +11317,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -10896,6 +11342,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -10920,6 +11367,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -10945,6 +11393,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -10970,6 +11419,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -10994,6 +11444,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -11017,6 +11468,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -11040,6 +11492,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -11065,6 +11518,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111",
@@ -11131,6 +11585,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -11155,6 +11610,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -11178,6 +11634,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -11203,6 +11660,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111",
@@ -11269,6 +11727,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -11294,6 +11753,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -11317,6 +11777,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -11340,6 +11801,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -11363,6 +11825,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -11386,6 +11849,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -11409,6 +11873,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -11434,6 +11899,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -11458,6 +11924,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -11483,6 +11950,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -11508,6 +11976,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -11531,6 +12000,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -11556,6 +12026,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -11580,6 +12051,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -11605,6 +12077,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -11630,6 +12103,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -11655,6 +12129,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -11679,6 +12154,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -11703,6 +12179,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -11728,6 +12205,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -11752,6 +12230,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -11776,6 +12255,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -11801,6 +12281,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -11825,6 +12306,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -11849,6 +12331,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -11872,6 +12355,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -11895,6 +12379,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -11919,6 +12404,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -11942,6 +12428,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -11966,6 +12453,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -11991,6 +12479,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -12016,6 +12505,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -12040,6 +12530,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -12064,6 +12555,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -12088,6 +12580,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -12113,6 +12606,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -12138,6 +12632,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -12162,6 +12657,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -12186,6 +12682,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -12210,6 +12707,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -12235,6 +12733,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -12259,6 +12758,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -12283,6 +12783,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -12307,6 +12808,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -12331,6 +12833,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -12355,6 +12858,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12379,6 +12883,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12403,6 +12908,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12428,6 +12934,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -12453,6 +12960,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -12478,6 +12986,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -12502,6 +13011,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -12526,6 +13036,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12550,6 +13061,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12575,6 +13087,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -12599,6 +13112,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -12624,6 +13138,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -12649,6 +13164,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -12674,6 +13190,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -12698,6 +13215,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -12723,6 +13241,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -12747,6 +13266,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -12772,6 +13292,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -12797,6 +13318,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -12822,6 +13344,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -12847,6 +13370,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -12872,6 +13396,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -12897,6 +13422,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -12921,6 +13447,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -12945,6 +13472,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -12969,6 +13497,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -12993,6 +13522,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -13018,6 +13548,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -13042,6 +13573,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -13066,6 +13598,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -13090,6 +13623,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08325"
@@ -13115,6 +13649,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -13139,6 +13674,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -13162,6 +13698,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -13185,6 +13722,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08425"
@@ -13208,6 +13746,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -13231,6 +13770,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -13254,6 +13794,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -13277,6 +13818,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -13301,6 +13843,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -13325,6 +13868,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -13349,6 +13893,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -13373,6 +13918,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -13397,6 +13943,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -13421,6 +13968,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -13444,6 +13992,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -13468,6 +14017,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -13491,6 +14041,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -13515,6 +14066,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -13540,6 +14092,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -13564,6 +14117,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -13588,6 +14142,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -13612,6 +14167,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -13636,6 +14192,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -13660,6 +14217,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -13683,6 +14241,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -13707,6 +14266,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -13730,6 +14290,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -13753,6 +14314,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -13776,6 +14338,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -13799,6 +14362,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -13822,6 +14386,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -13845,6 +14410,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -13870,6 +14436,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -13895,6 +14462,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -13919,6 +14487,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -13943,6 +14512,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -13968,6 +14538,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -13993,6 +14564,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -14018,6 +14590,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08126"
@@ -14042,6 +14615,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -14067,6 +14641,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -14092,6 +14667,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -14117,6 +14693,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -14142,6 +14719,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -14167,6 +14745,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -14192,6 +14771,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -14216,6 +14796,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -14240,6 +14821,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -14264,6 +14846,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -14288,6 +14871,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08421"
@@ -14313,6 +14897,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -14338,6 +14923,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -14363,6 +14949,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -14388,6 +14975,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -14412,6 +15000,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -14437,6 +15026,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -14461,6 +15051,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -14486,6 +15077,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -14511,6 +15103,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -14535,6 +15128,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -14559,6 +15153,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -14583,6 +15178,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -14607,6 +15203,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -14631,6 +15228,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -14655,6 +15253,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -14679,6 +15278,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -14703,6 +15303,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -14727,6 +15328,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -14751,6 +15353,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08315"
@@ -14775,6 +15378,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -14799,6 +15403,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -14823,6 +15428,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -14848,6 +15454,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -14872,6 +15479,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -14896,6 +15504,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -14921,6 +15530,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -14946,6 +15556,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -14970,6 +15581,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -14994,6 +15606,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -15018,6 +15631,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08417"
@@ -15042,6 +15656,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08326"
@@ -15066,6 +15681,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -15090,6 +15706,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -15113,6 +15730,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -15137,6 +15755,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -15161,6 +15780,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -15184,6 +15804,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08211"
@@ -15208,6 +15829,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -15232,6 +15854,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -15255,6 +15878,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08415"
@@ -15278,6 +15902,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -15302,6 +15927,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -15328,6 +15954,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -15353,6 +15980,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -15378,6 +16006,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08327"
@@ -15402,6 +16031,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -15426,6 +16056,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -15451,6 +16082,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -15476,6 +16108,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -15501,6 +16134,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -15524,6 +16158,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -15547,6 +16182,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08337"
@@ -15570,6 +16206,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -15593,6 +16230,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -15617,6 +16255,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -15640,6 +16279,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08117"
@@ -15663,6 +16303,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -15686,6 +16327,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08125"
@@ -15709,6 +16351,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08235"
@@ -15732,6 +16375,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08216"
@@ -15755,6 +16399,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -15779,6 +16424,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08335"
@@ -15803,6 +16449,7 @@
     "GELD"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -15828,6 +16475,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -15852,6 +16500,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08336"
@@ -15876,6 +16525,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -15900,6 +16550,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -15924,6 +16575,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -15948,6 +16600,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -15971,6 +16624,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -15995,6 +16649,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08121"
@@ -16018,6 +16673,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08128"
@@ -16041,6 +16697,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -16065,6 +16722,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -16088,6 +16746,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -16111,6 +16770,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -16134,6 +16794,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -16157,6 +16818,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08225"
@@ -16180,6 +16842,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -16203,6 +16866,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -16226,6 +16890,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08119"
@@ -16249,6 +16914,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08221"
@@ -16272,6 +16938,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -16295,6 +16962,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -16318,6 +16986,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08222"
@@ -16341,6 +17010,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08115"
@@ -16365,6 +17035,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08317"
@@ -16389,6 +17060,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08136"
@@ -16413,6 +17085,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08111"
@@ -16437,6 +17110,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08118"
@@ -16461,6 +17135,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -16485,6 +17160,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08236"
@@ -16509,6 +17185,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -16533,6 +17210,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08437"
@@ -16557,6 +17235,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08435"
@@ -16581,6 +17260,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08212"
@@ -16605,6 +17285,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08215"
@@ -16629,6 +17310,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08237"
@@ -16652,6 +17334,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -16675,6 +17358,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08116"
@@ -16698,6 +17382,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08311"
@@ -16721,6 +17406,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416"
@@ -16745,6 +17431,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08416",
@@ -16769,6 +17456,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08316"
@@ -16793,6 +17481,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08226"
@@ -16816,6 +17505,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08127"
@@ -16840,6 +17530,7 @@
     "SUCHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08436"
@@ -16863,6 +17554,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -16887,6 +17579,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08426"
@@ -16911,6 +17604,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": true,
    "kreise": [
     "08231"
@@ -16935,6 +17629,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -16959,6 +17654,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -16985,6 +17681,7 @@
     "SCHULE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17008,6 +17705,7 @@
     "PSYCHE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17032,6 +17730,7 @@
     "FAMILIE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17057,6 +17756,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17080,6 +17780,7 @@
     "GEWALT"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17105,6 +17806,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17129,6 +17831,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17153,6 +17856,7 @@
     "LEBENSLAGE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17179,6 +17883,7 @@
     "MOBBING"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17203,6 +17908,7 @@
     "RECHT"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"
@@ -17226,6 +17932,7 @@
     "LIEBE"
    ],
    "h24": false,
+   "auto": "",
    "regional": false,
    "kreise": [
     "DE"

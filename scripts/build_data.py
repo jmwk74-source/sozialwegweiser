@@ -94,6 +94,7 @@ def einlesen(ws, zmap, quelle, region=False):
           "typ":TYP.get(z["typ"],"beides"), "gebiet":g(r[5]), "zeiten":g(r[6]), "kontakt":anonym(g(r[7])),
           "zielgruppe":g(r[8]), "text":anonym(g(r[9])), "schlag": z["s"] if (z["s"].strip() or not region) else erzeuge(r[0], r[1], short(c), TYP_KEY.get(z["typ"]) or z["typ"], z["k"]), "kacheln":z["k"],
           "h24": h24(g(r[6])),
+          "auto": g(r[16]) if region and len(r) > 16 else "",   # Spalte Q: Hinweis der automatischen Pruefung (scripts/auto_pflege.py)
           "regional": regional, "kreise": kreise})
 
 wbt = load_workbook(ROOT/"data/angebote.xlsx")

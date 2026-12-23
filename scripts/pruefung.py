@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Monatliche Quellenpruefung (nur Lesen, aendert keine Angebotsdaten).
+"""Monatliche Quellenpruefung (nur Lesen, aendert keine Angebotsdaten; die Uebernahme macht scripts/auto_pflege.py).
 
 Liest web/data/angebote.json, ruft alle Webadressen aus den Kontaktdaten ab und vergleicht mit dem letzten Lauf
 (data/pruefstand.json). Ergebnis: pruefbericht/JJJJ-MM.md (Liste mit Auffaelligkeiten) und aktualisierter Pruefstand.
@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 UA = "Mozilla/5.0 (compatible; WegweiserHilfe-Pruefung/1.0; +https://github.com/jmwk74-source)"
-URL_RE = re.compile(r"(?<![@\w.])((?:https?://|www\.)[^\s<>\"',;()]+|[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.(?:de|org|net|com|eu|info|online|app|ch|at)(?:/[^\s<>\"',;()]*)?)(?![\w@])", re.I)
+URL_RE = re.compile(r"(?<![@\w.-])((?:https?://|www\.)[^\s<>\"',;()]+|[a-z0-9][a-z0-9-]*(?:\.[a-z0-9-]+)*\.(?:de|org|net|com|eu|info|online|app|ch|at)(?:/[^\s<>\"',;()]*)?)(?![\w@])", re.I)
 TEL_RE = re.compile(r"(?<![\d])(?:\+?49|0)[\d\s/().-]{6,}\d")
 
 def urls_aus(kontakt):
@@ -38,12 +38,21 @@ def text_normal(raw):
     t = html.unescape(re.sub(r"(?s)<[^>]+>", " ", t))
     return re.sub(r"\s+", " ", t).strip()
 
+class _Merker(urllib.request.HTTPRedirectHandler):
+    """merkt sich die Statuscodes aller Weiterleitungen (301/308 = dauerhaft)"""
+    def __init__(self): self.codes = []
+    def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+        self.codes.append(code)
+        return super().redirect_request(req, fp, code, msg, hdrs, newurl)
+
 def abrufen(url, timeout=25):
-    """-> dict(status, final, hash, ziffern, fehler)"""
+    """-> dict(status, final, hash, ziffern, fehler, dauerhaft)  dauerhaft = alle Weiterleitungen waren 301/308"""
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "text/html,application/xhtml+xml,*/*;q=0.5", "Accept-Language": "de"})
     for versuch in (1, 2):
+        merker = _Merker()
+        opener = urllib.request.build_opener(merker)
         try:
-            with urllib.request.urlopen(req, timeout=timeout) as r:
+            with opener.open(req, timeout=timeout) as r:
                 ctype = r.headers.get("Content-Type", "")
                 body = r.read(1_500_000)
                 final = r.geturl(); status = r.status
@@ -52,7 +61,8 @@ def abrufen(url, timeout=25):
             else:
                 t = ""   # PDF u. a.: nur Erreichbarkeit pruefen
             ziffern = re.sub(r"\D", "", t)
-            return {"status": status, "final": final, "hash": hashlib.sha256(t.encode()).hexdigest()[:16] if t else "", "ziffern": ziffern, "fehler": ""}
+            return {"status": status, "final": final, "hash": hashlib.sha256(t.encode()).hexdigest()[:16] if t else "", "ziffern": ziffern, "fehler": "",
+                    "dauerhaft": bool(merker.codes) and all(c in (301, 308) for c in merker.codes)}
         except urllib.error.HTTPError as e:
             return {"status": e.code, "final": url, "hash": "", "ziffern": "", "fehler": f"HTTP {e.code}"}
         except Exception as e:   # Zeitueberschreitung, DNS, TLS ...
@@ -93,19 +103,27 @@ def main():
     neu = {}
     with cf.ThreadPoolExecutor(a.threads) as ex:
         for res in ex.map(lauf, list(nach_host)): neu.update(res)
+    # Schutz vor Fehlalarm: scheitern ungewoehnlich viele Abrufe (Netzproblem beim Pruefserver), zaehlt dieser Lauf nicht
+    GESPERRT = (401, 403, 429, 999)
+    fehl = [u for u in urls if not (200 <= neu[u]["status"] < 400) and neu[u]["status"] not in GESPERRT]
+    unzuverlaessig = len(urls) >= 20 and len(fehl) > 0.3 * len(urls)
+    if unzuverlaessig: print(f"WARNUNG: {len(fehl)} von {len(urls)} Abrufen gescheitert – Lauf gilt als unzuverlässig, Fehlerzähler bleiben unverändert")
     urls_stand = {}
     probleme = {"tot": [], "weiter": [], "geaendert": [], "gesperrt": []}
     for u in urls:
         n, o = neu[u], alt["urls"].get(u, {})
         ok = 200 <= n["status"] < 400
-        fehlt = 0 if ok else o.get("fehlschlaege", 0) + 1
+        if ok: fehlt = 0
+        elif unzuverlaessig or n["status"] in GESPERRT: fehlt = o.get("fehlschlaege", 0)   # gesperrt = nicht pruefbar, zaehlt nicht als Ausfall
+        else: fehlt = o.get("fehlschlaege", 0) + 1
         s = {"geprueft": heute if ok else o.get("geprueft", ""), "versucht": heute, "status": n["status"], "hash": n["hash"] or o.get("hash", ""),
-             "hash_alt": o.get("hash_alt", ""), "geaendert": o.get("geaendert", ""), "fehlschlaege": fehlt, "final": n["final"]}
+             "hash_alt": o.get("hash_alt", ""), "geaendert": o.get("geaendert", ""), "fehlschlaege": fehlt, "final": n["final"],
+             "umzug": n["final"] if ok and n.get("dauerhaft") and n["final"] != u else ""}
         if ok and n["hash"] and o.get("hash") and n["hash"] != o["hash"]:
             s["hash_alt"] = o["hash"]; s["geaendert"] = heute; probleme["geaendert"].append(u)
         if ok and host(n["final"]) != host(u): probleme["weiter"].append(u)
         if not ok:
-            if n["status"] in (401, 403, 429, 999): probleme["gesperrt"].append(u)
+            if n["status"] in GESPERRT: probleme["gesperrt"].append(u)
             elif fehlt >= 2: probleme["tot"].append(u)
         urls_stand[u] = s
     # Nummernpruefung
@@ -122,13 +140,14 @@ def main():
         daten = [urls_stand[u]["geprueft"] for u in us if u in urls_stand and urls_stand[u]["geprueft"]]
         angebote_stand[i] = {"geprueft": max(daten) if daten else ""}
     stand_pfad.parent.mkdir(parents=True, exist_ok=True)
-    json.dump({"stand": heute, "urls": urls_stand, "angebote": angebote_stand}, open(stand_pfad, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
+    json.dump({"stand": heute, "unzuverlaessig": unzuverlaessig, "urls": urls_stand, "angebote": angebote_stand, "nummern_fehlt": {i: g for i, g in nummern_fehlt}}, open(stand_pfad, "w", encoding="utf-8"), ensure_ascii=False, indent=1, sort_keys=True)
     # Bericht
     def zeile(u):
         s = urls_stand[u]
         return "- " + "; ".join(f"`{i}` {an[i][0]['name'][:70]}" for i in alle[u][:3]) + f"\n  {u} (HTTP {s['status'] or 'Fehler'}" + (f", weiter auf {s['final']}" if s["final"] != u else "") + ")"
     teile = [f"# Prüfbericht {heute[:7]}", "",
-             f"{len(an)} Angebote, {len(urls)} Webadressen geprüft. Es wurde **nichts** an den Angebotsdaten geändert. Bitte die Punkte unten prüfen und bei Bedarf die Excel-Dateien in `data/regionen/` korrigieren.", ""]
+             f"{len(an)} Angebote, {len(urls)} Webadressen geprüft. Was davon automatisch übernommen wurde und was du prüfen solltest, steht ganz unten unter „Automatische Pflege“.", ""]
+    if unzuverlaessig: teile += ["**Achtung: Ungewöhnlich viele Abrufe sind gescheitert. Dieser Lauf gilt als unzuverlässig; es wurde nichts automatisch geändert.**", ""]
     for key, titel, hilfe in [("tot", "Seite nicht erreichbar (mindestens zwei Läufe in Folge)", "Adresse prüfen, Angebot gibt es evtl. nicht mehr oder die Seite ist umgezogen."),
                               ("weiter", "Weiterleitung auf eine andere Domain", "Neue Adresse eintragen oder bestätigen."),
                               ("geaendert", "Seiteninhalt hat sich seit dem letzten Lauf geändert", "Kann harmlos sein (Aktualisierung, Banner). Kontaktdaten und Zeiten stichprobenartig vergleichen."),
