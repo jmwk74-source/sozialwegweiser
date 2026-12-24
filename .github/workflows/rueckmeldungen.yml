@@ -1,0 +1,57 @@
+name: Rückmeldungen übernehmen
+
+# Ablauf: Prüfblatt auf GitHub in arbeitsdateien/rueckmeldungen/eingang/ hochladen ("Add file" -> "Upload files")
+#         -> Eingangsprüfung -> automatische Übernahme -> App-Daten neu bauen -> auf main speichern (Render veröffentlicht)
+#         -> Datei nach erledigt/ bzw. fehler/ verschieben -> Issue mit der Auswertung (GitHub schickt dazu eine Mail).
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "arbeitsdateien/rueckmeldungen/eingang/**.xlsx"
+      - "arbeitsdateien/rueckmeldungen/eingang/**.XLSX"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: datenpflege          # nie gleichzeitig mit der monatlichen Quellenprüfung
+  cancel-in-progress: false
+
+jobs:
+  uebernehmen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Abhängigkeiten
+        run: pip install openpyxl
+      - name: Prüfen und übernehmen
+        id: lauf
+        run: |
+          shopt -s nullglob nocaseglob
+          dateien=(arbeitsdateien/rueckmeldungen/eingang/*.xlsx)
+          if [ ${#dateien[@]} -eq 0 ]; then echo "Keine Dateien im Eingang."; echo "leer=1" >> "$GITHUB_OUTPUT"; exit 0; fi
+          python scripts/rueckmeldung.py "${dateien[@]}" --uebernehmen --verschieben --issue "$RUNNER_TEMP/issue.md"
+      - name: Speichern und veröffentlichen
+        if: steps.lauf.outputs.leer != '1'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A data/regionen web/data/angebote.json arbeitsdateien/rueckmeldungen
+          if git diff --cached --quiet; then echo "Keine Änderungen."; exit 0; fi
+          git commit -m "Rückmeldungen übernommen"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - name: Issue mit der Auswertung anlegen (GitHub schickt dazu eine Mail)
+        if: steps.lauf.outputs.leer != '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          { echo "@${{ github.repository_owner }}"; echo; cat "$RUNNER_TEMP/issue.md"; } > "$RUNNER_TEMP/body.md"
+          gh issue create --title "Rückmeldungen übernommen ($(date +%d.%m.%Y))" --body-file "$RUNNER_TEMP/body.md" --assignee "${{ github.repository_owner }}"

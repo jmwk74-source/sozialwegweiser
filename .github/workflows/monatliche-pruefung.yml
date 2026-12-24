@@ -15,7 +15,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: quellenpruefung
+  group: datenpflege          # nie gleichzeitig mit der Übernahme von Rückmeldungen
   cancel-in-progress: false
 
 jobs:
