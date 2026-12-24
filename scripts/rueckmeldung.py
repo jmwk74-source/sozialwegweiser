@@ -125,6 +125,7 @@ def main():
     ap.add_argument("--uebernehmen", action="store_true")
     ap.add_argument("--verschieben", action="store_true")
     ap.add_argument("--issue", default="")
+    ap.add_argument("--nur-pruefen", action="store_true", help="nur Eingangsprüfung, kurze Ausgabe, schreibt nichts")
     a = ap.parse_args()
     index_aufbauen()
     offen_wb, soll = {}, {}
@@ -137,6 +138,9 @@ def main():
     for p in a.pruefblatt:
         pfad = Path(p)
         info, zeilen, luecken, neue, fehler, warn = lies(pfad)
+        if a.nur_pruefen:
+            print(f"{'FEHLER' if fehler else 'OK    '} {pfad.name}" + (f" – {fehler[0]}" if fehler else f" ({info['kreisname']}, {len(zeilen)} Angebote, {len(neue)} neue{', ' + str(len(warn)) + ' Hinweise' if warn else ''})"))
+            ergebnisse.append((pfad, not fehler, [])); continue
         if fehler:
             md = [f"# Rückmeldung {pfad.name} – ZURÜCKGEWIESEN", "", "Aus dieser Datei wurde **nichts** übernommen:", ""] + [f"- {x}" for x in fehler]
             ergebnisse.append((pfad, False, md)); print("\n".join(md) + "\n"); continue
@@ -198,6 +202,7 @@ def main():
         md += ["", f"Bestätigt („Stimmt so“): {stimmt} von {len(zeilen)} Angeboten"]
         ergebnisse.append((pfad, True, md)); print("\n".join(md) + "\n")
     ok = [r for r in ergebnisse if r[1]]; schlecht = [r for r in ergebnisse if not r[1]]
+    if a.nur_pruefen: sys.exit(2 if schlecht else 0)
     if not a.uebernehmen:
         print(f"VORSCHAU: {len(ok)} Datei(en) lesbar, {len(schlecht)} zurückgewiesen. Es wurde nichts gespeichert. Zum Übernehmen: --uebernehmen")
         for pfad, _, md in ergebnisse: pfad.with_name(pfad.stem + "_Auswertung.md").write_text("\n".join(md) + "\n", encoding="utf-8")
