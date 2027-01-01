@@ -1,5 +1,5 @@
 {
- "erzeugt": "24.12.2026",
+ "erzeugt": "01.01.2027",
  "kacheln": [
   {
    "code": "SOFORT",
@@ -102,7 +102,7 @@
    "typ": "beides",
    "gebiet": "Ulm",
    "zeiten": "Telefonische Beratung und Anmeldung. Der Flyer nennt außerdem eine Erreichbarkeit nachts, an Feiertagen und am Wochenende (rund um die Uhr, kostenlos, vertraulich); die dazugehörige Nummer war im Auszug nicht lesbar – bitte prüfen",
-   "kontakt": "Frauenberatungsstelle, Olgastraße 143, 89073 Ulm\nTel.: 0731 61 99 06\nMail: info@fhf-ulm.de\nwww.fhf-ulm.de",
+   "kontakt": "Frauenberatungsstelle, Olgastraße 143, 89073 Ulm\nTel.: 0731 61 99 06\nMail: info@fhf-ulm.de\nfhf-ulm.de",
    "zielgruppe": "Erwachsene Frauen mit häuslicher oder sexualisierter Gewalt (Frauenhaus: Frauen mit Kindern); laut Frauenhaus-Verband bei sexualisierter Gewalt junge Frauen ab 16",
    "text": "Beratung, Begleitung und Information für Frauen mit häuslicher oder sexualisierter Gewalt; im Notfall Schutz im Frauenhaus (Adresse des Frauenhauses nicht öffentlich).",
    "schlag": "angefasst angst anlaufstelle bedroht bedrohung belästigt belästigung beratung beziehung chat cybergrooming dickpic drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz grenzverletzung grenzüberschreitung grooming hilfe häusliche kindesmissbrauch kontaktverbot körperverletzung mail missbrauch misshandlung nacktbild nacktbilder nötigung online ort partnergewalt persönlich pornos prügel prügelei schlagen schlägt schutz schutzraum sexting sextortion sexualisierte sexueller stalker stalking telefon termin unterstützung verfolgt vergewaltigt vergewaltigung vor zwangsheirat übergriff",
@@ -115,7 +115,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08226-016",
@@ -215,7 +215,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-008",
@@ -318,7 +318,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-004",
@@ -342,7 +342,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-006",
@@ -421,7 +421,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-005",
@@ -446,7 +446,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-004",
@@ -471,7 +471,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-044",
@@ -495,7 +495,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-013",
@@ -520,7 +520,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-016",
@@ -544,7 +544,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-049",
@@ -569,7 +569,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-043",
@@ -593,7 +593,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-018",
@@ -618,7 +618,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08127-014",
@@ -693,7 +693,7 @@
    "kreise": [
     "08336"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-022",
@@ -769,7 +769,7 @@
    "kreise": [
     "08337"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "allgemeiner-sozialer-dienst-asd",
@@ -794,7 +794,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08212-001",
@@ -1147,7 +1147,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "anlaufstelle-sexualisierte-gewalt-maennerberatung",
@@ -1171,7 +1171,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08119-003",
@@ -1244,7 +1244,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08212-019",
@@ -1269,7 +1269,7 @@
    "kreise": [
     "08212"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08115-011",
@@ -1378,7 +1378,7 @@
    "typ": "beides",
    "gebiet": "Ortenaukreis",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Hindenburgstr. 28, 77654 Offenburg\nTel.: 0781 31000\nwww.aufschrei-ortenau.de",
+   "kontakt": "Hindenburgstr. 28, 77654 Offenburg\nTel.: 0781 31000\naufschrei-ortenau.de",
    "zielgruppe": "Kinder und Erwachsene bei sexueller Gewalt",
    "text": "Fachberatung bei sexueller Gewalt.",
    "schlag": "angefasst angst anlaufstelle bedroht bedrohung belästigt belästigung beratung beziehung chat cybergrooming dickpic drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz grenzverletzung grenzüberschreitung grooming hilfe häusliche kindesmissbrauch kontaktverbot körperverletzung mail missbrauch misshandlung nacktbild nacktbilder nötigung online ort partnergewalt persönlich pornos prügel prügelei schlagen schlägt schutz schutzraum sexting sextortion sexualisierte sexueller stalker stalking telefon termin unterstützung verfolgt vergewaltigt vergewaltigung vor zwangsheirat übergriff",
@@ -1391,7 +1391,7 @@
    "kreise": [
     "08317"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08311-007",
@@ -1402,7 +1402,7 @@
    "typ": "beides",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Lehener Straße 54A, 79106 Freiburg\nTel.: 0761 2858300\nwww.ausweg-freiburg.de",
+   "kontakt": "Lehener Straße 54A, 79106 Freiburg\nTel.: 0761 2858300\nausweg-freiburg.de",
    "zielgruppe": "Schüler ab Klasse 7 (Cannabis-Prävention PROTECT), Net-Piloten 12–18 Jahre",
    "text": "Suchtberatung und Prävention.",
    "schlag": "abhängigkeit abitur abschluss abschlussprüfung abzocke account alkohol anlaufstelle arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz azubi beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung bier bild bildschirmzeit cannabis chat clean crystal datenschutz deepfake discord drogen drogenberatung durchgefallen e-zigarette ecstasy entzug fake fortnite gamen gaming gehackt gespräch glücksspiel gras hacker handy handysucht hauptschulabschluss hausaufgaben hilfe instagram internet internetsucht job jobcenter joint kaufsucht ketamin kiffen koks komasaufen konzentration lehre lehrer lehrstelle lernschwierigkeiten lsd mail mdma media mediensucht medikamente minecraft mittlere nachhilfe nachprüfung nacktfotos netz nikotin noten online onlinebetrug onlinesucht ort persönlich pilze pornosucht praktikum prüfung prüfungsangst rauchen rausch realschulabschluss reife roblox saufen schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen shisha sitzenbleiben snapchat social speed spielsucht studium sucht süchtig tabak tabletten telefon termin tiktok trinken uni unterstützung vapen vor wetten whatsapp wodka youtube zigaretten zocken",
@@ -1416,7 +1416,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08135-N02",
@@ -1491,7 +1491,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-001",
@@ -1590,7 +1590,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08127-003",
@@ -1640,7 +1640,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-048",
@@ -1666,7 +1666,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-023",
@@ -1690,7 +1690,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-003",
@@ -1714,7 +1714,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-052",
@@ -1738,7 +1738,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-040",
@@ -1762,7 +1762,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-039",
@@ -1787,7 +1787,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-005",
@@ -1811,7 +1811,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08211-003",
@@ -1957,7 +1957,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-008",
@@ -2008,7 +2008,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08135-N01",
@@ -2033,7 +2033,7 @@
    "kreise": [
     "08135"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-002",
@@ -2059,7 +2059,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08326-N01",
@@ -2212,7 +2212,7 @@
    "kreise": [
     "08327"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "beratungsstelle-fuer-sexuelle-gesundheit-gesundhei",
@@ -2260,7 +2260,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08128-003",
@@ -2332,7 +2332,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08215-N04",
@@ -2404,7 +2404,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08116-005",
@@ -2428,7 +2428,7 @@
    "kreise": [
     "08116"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "beratungsstelle-und-interventionsstelle-haeusliche",
@@ -2452,7 +2452,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08212-008",
@@ -2528,7 +2528,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08225-010",
@@ -2564,7 +2564,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Ludwigsburg",
    "zeiten": "Telefon Mo–Do 8–18, Fr 8–14 Uhr",
-   "kontakt": "Telefon 0800 4 5555 00 (kostenfrei)\narbeitsagentur.de/vor-ort/ludwigsburg",
+   "kontakt": "Telefon 0800 4 5555 00 (kostenfrei)\nwww.arbeitsagentur.de/vor-ort/ludwigsburg",
    "zielgruppe": "Jugendliche und junge Erwachsene (Annahme); Seite nennt JUP für junge Erwachsene",
    "text": "Berufsberatung; Programm JUP für junge Erwachsene bei Bewerbungshilfe.",
    "schlag": "abitur abschluss abschlussprüfung anlaufstelle arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz azubi beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung chat durchgefallen gespräch hauptschulabschluss hausaufgaben hilfe job jobcenter konzentration lehre lehrer lehrstelle lernschwierigkeiten mail mittlere nachhilfe nachprüfung noten online ort persönlich praktikum prüfung prüfungsangst realschulabschluss reife schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen sitzenbleiben studium telefon termin uni unterstützung vor",
@@ -2578,7 +2578,7 @@
    "kreise": [
     "08118"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "UL-014",
@@ -2602,7 +2602,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-008",
@@ -2677,7 +2677,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-N09",
@@ -2702,7 +2702,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08436-003",
@@ -2737,7 +2737,7 @@
    "typ": "beides",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Basler Straße 61, 79100 Freiburg\nTel.: 0761 1563090\nwww.bw-lv.de/beratungsstellen/fachstelle-sucht-freiburg/",
+   "kontakt": "Basler Straße 61, 79100 Freiburg\nTel.: 0761 1563090\nwww.bw-lv.de/beratung/beratungsstellen/fachstelle-freiburg/",
    "zielgruppe": "Schüler ab Klasse 10, Eltern, Azubis",
    "text": "Suchtberatung und Prävention; HaLT-Angebote (Tom & Lisa) richten sich laut Quelle an Schulen und Betriebe.",
    "schlag": "abhängigkeit alkohol anlaufstelle beratung bier cannabis chat clean crystal drogen drogenberatung e-zigarette ecstasy entzug gamen gespräch glücksspiel gras handysucht hilfe internetsucht joint kaufsucht ketamin kiffen koks komasaufen lsd mail mdma mediensucht medikamente nikotin online onlinesucht ort persönlich pilze pornosucht rauchen rausch saufen shisha speed spielsucht sucht süchtig tabak tabletten telefon termin trinken unterstützung vapen vor wetten wodka zigaretten zocken",
@@ -2750,7 +2750,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "care-leaver-anlaufstelle-landkreis-tuebingen",
@@ -2774,7 +2774,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-007",
@@ -2948,7 +2948,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08437-005",
@@ -2984,7 +2984,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Sigmaringen",
    "zeiten": "Mo–Fr 8:30–12 Uhr, Mo–Do 14–16:30 Uhr",
-   "kontakt": "Fidelisstraße 1, 72488 Sigmaringen\nTel.: 07571 73010\nMail: schwangerschaftsberatung@caritas-sigmaringen.de\nwww.caritas-sigmaringen.de",
+   "kontakt": "Fidelisstraße 1, 72488 Sigmaringen\nTel.: 07571 73010\nMail: schwangerschaftsberatung@caritas-sigmaringen.de\ncaritas-sigmaringen.de",
    "zielgruppe": "Schwangere, Eltern",
    "text": "Beratung zu Schwangerschaft, Geburt, Elternschaft, Pränataldiagnostik, nach Fehlgeburt; Konfliktberatung ohne Beratungsschein; vertrauliche Geburt; Stiftungsmittel.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -2998,7 +2998,7 @@
    "kreise": [
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08436-013",
@@ -3071,7 +3071,7 @@
    "kreise": [
     "08426"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08436-004",
@@ -3244,7 +3244,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-007",
@@ -3270,7 +3270,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08336-010",
@@ -3319,7 +3319,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08336-004",
@@ -3369,7 +3369,7 @@
    "kreise": [
     "08216"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08225-009",
@@ -3393,7 +3393,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08317-N14",
@@ -3882,7 +3882,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Schwäbisch Hall",
    "zeiten": "SHA: Mo–Do 8–12 und 14–16 Uhr, Fr 8–12 Uhr; Crailsheim: Mo–Fr 9–12 Uhr, Di–Do 14–17 Uhr; Gaildorf: Di und Do 9–16 Uhr; jeweils nach Terminvereinbarung",
-   "kontakt": "Schwäbisch Hall: Mauerstr. 5, 74523 Schwäbisch Hall, Tel. 0791 946740, sekretariat@diakonie-schwaebisch-hall.de\nCrailsheim: Kurt-Schumacher-Str. 5, 74564 Crailsheim, Tel. 07951 9619910\nGaildorf: Uhlandstr. 25, 74405 Gaildorf, Tel. 07971 6891\nwww.diakonie-schwaebisch-hall.de",
+   "kontakt": "Schwäbisch Hall: Mauerstr. 5, 74523 Schwäbisch Hall, Tel. 0791 946740, sekretariat@diakonie-schwaebisch-hall.de\nCrailsheim: Kurt-Schumacher-Str. 5, 74564 Crailsheim, Tel. 07951 9619910\nGaildorf: Uhlandstr. 25, 74405 Gaildorf, Tel. 07971 6891\ndiakonie-schwaebisch-hall.de",
    "zielgruppe": "Schwangere, Paare, junge Eltern (Zielgruppe nach Angebotsart; Altersgrenze nicht angegeben)",
    "text": "Staatlich anerkannte Schwangeren- und Schwangerschaftskonfliktberatung; Diakonie nennt auch Online-Beratung.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -3896,7 +3896,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08417-005",
@@ -4033,7 +4033,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Lörrach",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Haagener Str. 27, 79539 Lörrach\nTel.: 07621 92630\nMail: info@diakonie-loerrach.com\nwww.diakonie-loerrach.de",
+   "kontakt": "Haagener Str. 27, 79539 Lörrach\nTel.: 07621 92630\nMail: info@diakonie-loerrach.com\ndiakonie-loerrach.de",
    "zielgruppe": "Schwangere, Paare",
    "text": "Ergebnisoffene, auf Wunsch anonyme Beratung; Beratungsschein nach §§ 5, 6 SchKG; Mittel der Bundesstiftung Mutter und Kind; pränataldiagnostische Beratung.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -4047,7 +4047,7 @@
    "kreise": [
     "08336"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "direx-fex",
@@ -4071,7 +4071,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08325-N02",
@@ -4132,7 +4132,7 @@
    "typ": "beides",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Mo–Fr 9–12 Uhr, Mi 14–16 Uhr; Termine nach telefonischer Vereinbarung (familienplanung.de)",
-   "kontakt": "Leopoldring 7, 79098 Freiburg\nTel.: 0761 2023096\nMail: donum-vitae-freiburg@t-online.de\nwww.donum-vitae-freiburg.de",
+   "kontakt": "Leopoldring 7, 79098 Freiburg\nTel.: 0761 2023096\nMail: donum-vitae-freiburg@t-online.de\ndonum-vitae-freiburg.de",
    "zielgruppe": "Schwangere, junge Eltern; Sexualpädagogische Prävention",
    "text": "Schwangerschaftsberatung und -konfliktberatung (Beratungsschein), Verhütungsmittelkosten, Bundesstiftung, sexualpädagogische Prävention.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -4146,7 +4146,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08226-012",
@@ -4157,7 +4157,7 @@
    "typ": "beides",
    "gebiet": "Raum Heidelberg/Mannheim/Rhein-Neckar",
    "zeiten": "Mo–Fr 9–12 Uhr; Di 15–17 Uhr; Do 13:30–15:30 Uhr",
-   "kontakt": "Friedrichstraße 3, 69117 Heidelberg\nTel.: 06221 4340281\nMail: info@donumvitae-hd.de\nhttps://donumvitae-hd.de\nOnline: www.donumvitae-onlineberatung.de",
+   "kontakt": "Friedrichstraße 3, 69117 Heidelberg\nTel.: 06221 4340281\nMail: info@donumvitae-hd.de\nhttps://donumvitae-hd.de\nOnline: donumvitae-onlineberatung.de",
    "zielgruppe": "Schwangere, Paare, Menschen mit Kinderwunsch oder Verlust",
    "text": "Schwangerschafts- und Konfliktberatung mit Beratungsschein, Beratung zu pränataler Diagnostik, Kinderwunsch, sexuelle Gesundheit; Dolmetschen; Verhütungskostenhilfe.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -4171,7 +4171,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08437-003",
@@ -4182,7 +4182,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Sigmaringen und Hohenzollern",
    "zeiten": "Mo 9–12, Di 9–13, Mi 9–12 und 15–18, Do 9–13, Fr 9–12 Uhr; weitere Zeiten nach Bedarf",
-   "kontakt": "Bahnhofstraße 3, 72488 Sigmaringen\nTel.: 07571 749717\nMail: info@donum-vitae-hohenzollern.de\nwww.donum-vitae-hohenzollern.de",
+   "kontakt": "Bahnhofstraße 3, 72488 Sigmaringen\nTel.: 07571 749717\nMail: info@donum-vitae-hohenzollern.de\ndonum-vitae-hohenzollern.de",
    "zielgruppe": "Schwangere, Eltern",
    "text": "Schwangerenberatung, Konfliktberatung mit Beratungsschein (§§ 5, 6 SchKG), Pränataldiagnostik, Prävention, Stiftungsmittel.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -4196,7 +4196,7 @@
    "kreise": [
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08311-004",
@@ -4221,7 +4221,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08425-N04",
@@ -4380,7 +4380,7 @@
    "typ": "beides",
    "gebiet": "Rhein-Neckar-Kreis (Einwohner des Kreises)",
    "zeiten": "Nur Eberbach: Mo, Di, Do 8:30–13:45 Uhr; Mi 14:00–18:00 Uhr; Fr 8:30–16:45 Uhr. Heidelberg/Ladenburg: nicht angegeben",
-   "kontakt": "Heidelberg: Lessingstr. 24, 69115 Heidelberg\nLadenburg: Brauergasse 3, 68526 Ladenburg\nEberbach: Luisenstr. 4, 69412 Eberbach, Mail: eberbach@akjp-hd.de\nTel. (Terminvereinbarung): 06271 6887\nwww.akjp-hd.de",
+   "kontakt": "Heidelberg: Lessingstr. 24, 69115 Heidelberg\nLadenburg: Brauergasse 3, 68526 Ladenburg\nEberbach: Luisenstr. 4, 69412 Eberbach, Mail: eberbach@akjp-hd.de\nTel. (Terminvereinbarung): 06271 6887\nakjp-hd.de",
    "zielgruppe": "Einwohner des Rhein-Neckar-Kreises: Eltern, Kinder, Jugendliche (Jugendliche ab 14 Jahren können allein kommen), Bezugspersonen",
    "text": "Erziehungsberatung, Jugendberatung (vertraulich, kostenfrei), Eltern-Kind-Beratung, Beratung bei Trennung und Scheidung, Gruppenangebot für Kinder (nur Heidelberg).",
    "schlag": "albträume angst angststörung anlaufstelle antriebslos ausgangszeiten ausgebrannt belastet beratung bevormundung borderline burnout chat depression depressiv einsam einsamkeit eltern elternstreit erziehung familie flashbacks geschwister geschwisterstreit gespräch grübeln handyverbot hausarrest hausregeln health hilfe innere konflikt leer leere leistungsdruck lustlos mail mama mental niedergeschlagen online ort panik panikattacken papa patchwork persönlich phobie posttraumatisch psychiater psychisch psychologe psychose psychotherapie ptbs pubertät rausgeschmissen scheidung scheidungskind schlafprobleme schlafstörung schwierige schüchtern seelisch soziale stiefeltern stiefmutter stiefvater stimmen streit stress telefon termin therapie trauma traurig traurigkeit trennung umgangsrecht unterstützung vor zuhause zwänge ängste ärger überfordert überlastet",
@@ -4394,7 +4394,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08126-N01",
@@ -4497,7 +4497,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08111-015",
@@ -4522,7 +4522,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "fach-und-koordinierungsstelle-autismus-tuebingen",
@@ -4546,7 +4546,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08211-002",
@@ -4621,7 +4621,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08437-007",
@@ -4736,7 +4736,7 @@
     "08436",
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08125-N03",
@@ -4797,7 +4797,7 @@
    "typ": "beides",
    "gebiet": "Enzkreis (und Stadt Pforzheim)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Tel.: 07231 457 63 33\nMail: fachstelle.haeuslichegewalt@frauenhaus-pforzheim.de\nwww.frauenhaus-pforzheim.de",
+   "kontakt": "Tel.: 07231 457 63 33\nMail: fachstelle.haeuslichegewalt@frauenhaus-pforzheim.de\nfrauenhaus-pforzheim.de",
    "zielgruppe": "Frauen, die von häuslicher oder sexualisierter Gewalt betroffen sind",
    "text": "Konfliktberatung, Anti-Gewalt-Trainings; nach Absprache Vermittlung eines Wohnplatzes für Wohnungsverwiesene.",
    "schlag": "angst anlaufstelle bedroht bedrohung beratung beziehung chat drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz hilfe häusliche kontaktverbot körperverletzung mail misshandlung online ort partnergewalt persönlich prügel prügelei schlagen schlägt schutz schutzraum stalker stalking telefon termin unterstützung verfolgt vor zwangsheirat übergriff",
@@ -4810,7 +4810,7 @@
    "kreise": [
     "08236"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-N09",
@@ -5101,7 +5101,7 @@
    "kreise": [
     "08327"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08326-N02",
@@ -5173,7 +5173,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-011",
@@ -5199,7 +5199,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-012",
@@ -5225,7 +5225,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-014",
@@ -5251,7 +5251,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08316-N01",
@@ -5302,7 +5302,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08417-002",
@@ -5337,7 +5337,7 @@
    "typ": "beides",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "FLUSS e.V.: www.fluss-freiburg.de/beratung, mail@fluss-freiburg.de, Tel. 0761 42966005 (auch WhatsApp)\nTransAll e.V.: sprechstunde@trans-all.org, Tel. 0761 25161",
+   "kontakt": "FLUSS e.V.: fluss-freiburg.de/beratung/, mail@fluss-freiburg.de, Tel. 0761 42966005 (auch WhatsApp)\nTransAll e.V.: sprechstunde@trans-all.org, Tel. 0761 25161",
    "zielgruppe": "Trans*/nicht-binäre Menschen, Bezugspersonen",
    "text": "Beratung und Gruppen laut Elterndokument Psychotherapiezentrum Uni Freiburg.",
    "schlag": "abtreibung aids albträume angst angststörung anlaufstelle antriebslos aufklärung ausgebrannt belastet beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress borderline burnout chat chlamydien clique crush danach dating depression depressiv eifersucht eifersüchtig einsam einsamkeit erstes flashbacks flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit gespräch grübeln gynäkologe health herzschmerz hilfe hiv hpv innere jungfrau kondom kontrollierend krankheiten körper körperveränderungen leer leere liebe liebeskummer lustlos mail mal masturbation mental niedergeschlagen online ort panik panikattacken periode persönlich phobie pille porno pornografie posttraumatisch psychiater psychisch psychologe psychose psychotherapie ptbs pubertät regelschmerzen scham schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schüchtern seelisch sex sexualität sexuell soziale spirale stimmen stress telefon termin test therapie toxische trauma traurig traurigkeit trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zwänge ängste überfordert überlastet übertragbare",
@@ -5351,7 +5351,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08119-004",
@@ -5473,7 +5473,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08425-003",
@@ -5497,7 +5497,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08116-008",
@@ -5521,7 +5521,7 @@
    "kreise": [
     "08116"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08116-009",
@@ -5545,7 +5545,7 @@
    "kreise": [
     "08116"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08435-016",
@@ -6218,7 +6218,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Lörrach",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Lörrach (Adresse laut BW-Ministerium: Mauerstraße 2, 79539 Lörrach; laut mites.gob.es: Humboldtstraße 14, 79539 Lörrach)\nTel.: 07621 87105\nMail: frauenberatung.loerrach@gmail.com\nwww.frauenberatung-loerrach.de",
+   "kontakt": "Lörrach (Adresse laut BW-Ministerium: Mauerstraße 2, 79539 Lörrach; laut mites.gob.es: Humboldtstraße 14, 79539 Lörrach)\nTel.: 07621 87105\nMail: frauenberatung.loerrach@gmail.com\nfrauenberatung-loerrach.de",
    "zielgruppe": "Frauen (nach Name)",
    "text": "Beratung für gewaltbetroffene Frauen.",
    "schlag": "angefasst angst anlaufstelle bedroht bedrohung belästigt belästigung beratung beziehung chat cybergrooming dickpic drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz grenzverletzung grenzüberschreitung grooming hilfe häusliche kindesmissbrauch kontaktverbot körperverletzung mail missbrauch misshandlung nacktbild nacktbilder nötigung online ort partnergewalt persönlich pornos prügel prügelei schlagen schlägt schutz schutzraum sexting sextortion sexualisierte sexueller stalker stalking telefon termin unterstützung verfolgt vergewaltigt vergewaltigung vor zwangsheirat übergriff",
@@ -6231,7 +6231,7 @@
    "kreise": [
     "08336"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08111-005",
@@ -6242,7 +6242,7 @@
    "typ": "beides",
    "gebiet": "Stuttgart",
    "zeiten": "Zeiten in der Quelle teilweise lesbar (z. B. Mi 9–12:30, Do 13–15:30, Fr 9–12:30) – prüfen",
-   "kontakt": "Senefelderstraße 73, 70176 Stuttgart\nTel.: 0711 4800212\nMail: frauenberatung@stuttgart.de\nwww.stuttgart.de/frauenberatung-frauenfanal\nAnonyme Online-Beratung: www.stuttgart.de/frauenberatung",
+   "kontakt": "Senefelderstraße 73, 70176 Stuttgart\nTel.: 0711 4800212\nMail: frauenberatung@stuttgart.de\nwww.stuttgart.de/frauenberatung-frauenfanal\nAnonyme Online-Beratung: www.stuttgart.de/organigramm/leistungen/onlineberatung-der-frauenberatung-haeusliche-gewalt-und-stalking",
    "zielgruppe": "Frauen (auch Angehörige, Unterstützer*innen, Fachkräfte); Altersgrenze nicht angegeben",
    "text": "Beratung bei häuslicher Gewalt und Stalking, auch bei Trennung, Frauenhaus-Fragen und Lebenskrisen.",
    "schlag": "angst anlaufstelle bedroht bedrohung beratung beziehung chat drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz hilfe häusliche kontaktverbot körperverletzung mail misshandlung online ort partnergewalt persönlich prügel prügelei schlagen schlägt schutz schutzraum stalker stalking telefon termin unterstützung verfolgt vor zwangsheirat übergriff",
@@ -6255,7 +6255,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08226-014",
@@ -6717,7 +6717,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08117-012",
@@ -6840,7 +6840,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-042",
@@ -6888,7 +6888,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08116-006",
@@ -6937,7 +6937,7 @@
    "kreise": [
     "08435"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08221-N20",
@@ -7011,7 +7011,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-032",
@@ -7182,7 +7182,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08127-011",
@@ -7307,7 +7307,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "jugend-und-familienberatungszentrum-jfbz-rottenbur",
@@ -7333,7 +7333,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "jugend-und-familienberatungszentrum-jfbz-tuebingen",
@@ -7359,7 +7359,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-001",
@@ -7433,7 +7433,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-011",
@@ -7458,7 +7458,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-001",
@@ -8084,7 +8084,7 @@
    "kreise": [
     "08325"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08326-N10",
@@ -8110,7 +8110,7 @@
    "kreise": [
     "08326"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "jugendberufsagentur-tuebingen-jubatue-berufsberatu",
@@ -8134,7 +8134,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08119-N04",
@@ -8384,7 +8384,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08222-001",
@@ -8409,7 +8409,7 @@
    "kreise": [
     "08222"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "UL-011",
@@ -8635,7 +8635,7 @@
    "kreise": [
     "08317"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-N02",
@@ -8646,7 +8646,7 @@
    "typ": "beides",
    "gebiet": "Stadt Pforzheim und Enzkreis",
    "zeiten": "Termine nach telefonischer Vereinbarung",
-   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\njugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
+   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\nwww.jugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
    "zielgruppe": "Junge Menschen mit Migrationshintergrund (Altersgrenze in der Quelle nicht genannt)",
    "text": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
    "schlag": "abitur abschiebung abschluss abschlussprüfung anlaufstelle arabisch arbeit arbeitslos asyl aufenthalt aufenthaltsstatus aufenthaltstitel ausbildung ausbildungsabbruch ausbildungsplatz ausländer ausländerbehörde azubi beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung bleiberecht chat dari deutsch deutschkurs dolmetscher duldung durchgefallen einbürgerung familiennachzug farsi flucht flüchtling geflüchtet geflüchtete gespräch hauptschulabschluss hausaufgaben heimweh herkunft hilfe integration job jobcenter jugendmigrationsdienst konzentration krieg lehre lehrer lehrstelle lernen lernschwierigkeiten mail migration mittlere nachhilfe nachprüfung noten online ort persisch persönlich praktikum prüfung prüfungsangst realschulabschluss reife russisch schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen sitzenbleiben sprachbarriere sprache sprachkurs studium syrien telefon termin türkisch ukraine ukrainisch unbegleitet uni unterstützung vor übersetzung",
@@ -8660,7 +8660,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08236-N04",
@@ -8671,7 +8671,7 @@
    "typ": "beides",
    "gebiet": "Enzkreis",
    "zeiten": "Termine nach telefonischer Vereinbarung",
-   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\njugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
+   "kontakt": "Bleichstraße 64, 75173 Pforzheim\nTel.: 07231 3861907 (zweite Nummer: 07231 3861901)\nwww.jugendmigrationsdienste.de/jmd/pforzheimundenzkreis",
    "zielgruppe": "Junge Menschen mit Migrationshintergrund (Altersgrenze in der Quelle nicht genannt)",
    "text": "Jugendmigrationsdienst für Pforzheim und den Enzkreis.",
    "schlag": "abitur abschiebung abschluss abschlussprüfung anlaufstelle arabisch arbeit arbeitslos asyl aufenthalt aufenthaltsstatus aufenthaltstitel ausbildung ausbildungsabbruch ausbildungsplatz ausländer ausländerbehörde azubi beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung bleiberecht chat dari deutsch deutschkurs dolmetscher duldung durchgefallen einbürgerung familiennachzug farsi flucht flüchtling geflüchtet geflüchtete gespräch hauptschulabschluss hausaufgaben heimweh herkunft hilfe integration job jobcenter jugendmigrationsdienst konzentration krieg lehre lehrer lehrstelle lernen lernschwierigkeiten mail migration mittlere nachhilfe nachprüfung noten online ort persisch persönlich praktikum prüfung prüfungsangst realschulabschluss reife russisch schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen sitzenbleiben sprachbarriere sprache sprachkurs studium syrien telefon termin türkisch ukraine ukrainisch unbegleitet uni unterstützung vor übersetzung",
@@ -8685,7 +8685,7 @@
    "kreise": [
     "08236"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08326-N04",
@@ -8760,7 +8760,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-036",
@@ -8785,7 +8785,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-017",
@@ -8912,7 +8912,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08125-N02",
@@ -8987,7 +8987,7 @@
    "kreise": [
     "08335"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-003",
@@ -9189,7 +9189,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-N06",
@@ -9239,7 +9239,7 @@
    "kreise": [
     "08327"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "kike",
@@ -9519,7 +9519,7 @@
    "typ": "beides",
    "gebiet": "Ulm / Neu-Ulm (laut Vereinsname)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Tel.: 0731 280 42\nMail: info@kinderschutzbund-ulm.de\nwww.kinderschutzbund-ulm.de",
+   "kontakt": "Tel.: 0731 280 42\nMail: info@kinderschutzbund-ulm.de\nkinderschutzbund-ulm.de",
    "zielgruppe": "Kinder und Jugendliche, Familien, Fachkräfte",
    "text": "Notruftelefon und Anlaufstelle für Kinder und Jugendliche, die Gewalt erfahren haben. Beratung von Kindern, Familien und Fachkräften. Der Kinderschutzbund Ulm betreibt laut Uni-Ulm-Liste auch eine psychologische Beratungsstelle.",
    "schlag": "angst anlaufstelle ansprechperson ausgangszeiten bedroht bedrohung beratung bevormundung beziehung chat drohung ehre eltern elternstreit erziehung familie frauenhaus geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe häusliche kinderschutz konflikt kontaktverbot körperverletzung lehrkräfte leistungsdruck mail mama misshandlung online ort papa partnergewalt patchwork persönlich prävention prügel prügelei pubertät rausgeschmissen scheidung scheidungskind schlagen schlägt schule schulen schulsozialarbeit schutz schutzkonzept schutzkonzepte schutzraum schwierige stalker stalking stiefeltern stiefmutter stiefvater streit telefon termin trennung umgangsrecht unterstützung verfolgt vertrauensperson vor zuhause zwangsheirat ärger übergriff",
@@ -9533,7 +9533,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08117-007",
@@ -9829,7 +9829,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-015",
@@ -9865,7 +9865,7 @@
    "typ": "pers",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Mo–Do 8–16:30, Fr 8–15 Uhr; außerhalb: 0761 270 65 010 (Wegweiser 2024/25)",
-   "kontakt": "Hauptstr. 5, 79104 Freiburg (Wegweiser nennt auf S. 76 Hauptstr. 8)\nTel.: 0761 270 68 730\nAußerhalb der Zeiten: 0761 270 65 010\nwww.uniklinik-freiburg.de/kijupsych",
+   "kontakt": "Hauptstr. 5, 79104 Freiburg (Wegweiser nennt auf S. 76 Hauptstr. 8)\nTel.: 0761 270 68 730\nAußerhalb der Zeiten: 0761 270 65 010\nwww.uniklinik-freiburg.de/kijupsych.html",
    "zielgruppe": "Kinder und Jugendliche",
    "text": "Kinder- und Jugendpsychiatrie, Ansprechstelle auch bei akuten Krisen über Notfall-Nummer.",
    "schlag": "albträume angst angststörung anlaufstelle anrufen antriebslos aufgeben ausgebrannt ausweg beenden belastet beratung borderline burnout chat depression depressiv dringend einsam einsamkeit ende flashbacks gespräch grübeln health hilfe hoffnungslos innere krise krisendienst krisentelefon kummer kummertelefon leben lebensmüde leer leere lustlos mental nachts niedergeschlagen notfall notruf ort panik panikattacken persönlich phobie posttraumatisch psychiater psychisch psychologe psychose psychotherapie ptbs reden rund schlafprobleme schlafstörung schüchtern seelisch selbstmord selbsttötung sms sofort sorgen sorgentelefon soziale sterben stimmen stress suizid suizidgedanken termin therapie todeswunsch trauma traurig traurigkeit uhr um umbringen unterstützung verzweifelt vor weiter wollen zuhören zwänge ängste überfordert überlastet",
@@ -9878,7 +9878,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-009",
@@ -9951,7 +9951,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-006",
@@ -10097,7 +10097,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08126-N08",
@@ -10149,7 +10149,7 @@
    "kreise": [
     "08435"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08316-001",
@@ -10202,7 +10202,7 @@
    "kreise": [
     "08117"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-001",
@@ -10213,7 +10213,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Biberach",
    "zeiten": "Mo 8–12 und 14–15:30 Uhr, Di und Fr 8–12 Uhr, Mi 8–17 Uhr, Do 8–14 Uhr (Verzeichnis ortsdienst.de, undatiert, laut Quelle ggf. veraltet)",
-   "kontakt": "Landratsamt Biberach, Kreisjugendamt, Rollinstraße 18 (Verzeichnis ortsdienst.de) bzw. Rollinstraße 9 (Liste Jugendämter BW), 88400 Biberach an der Riß\nTel.: 07351 52-6233 (ortsdienst.de) bzw. Zentrale 07351 52-0 (Liste Jugendämter BW)\nMail: poststelle@biberach.de",
+   "kontakt": "Landratsamt Biberach, Kreisjugendamt, Rollinstraße 18 (Verzeichnis www.ortsdienst.de) bzw. Rollinstraße 9 (Liste Jugendämter BW), 88400 Biberach an der Riß\nTel.: 07351 52-6233 (ortsdienst.de) bzw. Zentrale 07351 52-0 (Liste Jugendämter BW)\nMail: poststelle@biberach.de",
    "zielgruppe": "Kinder, Jugendliche, junge Erwachsene und Familien",
    "text": "Hilfe und Beratung nach SGB VIII, Kinderschutz; laut Stellenausschreibung (2026) mit Sachgebieten Allgemeiner Sozialer Dienst, Kreisjugendreferat, Sozialpädagogische Jugendhilfe, Wirtschaftliche Jugendhilfe, Unterhalt und Vormundschaften.",
    "schlag": "angst anlaufstelle ansprechperson anwalt anzeige ausgangszeiten bedroht bedrohung beratung beschwerde bevormundung bewährung beziehung chat drohung ehre eltern elternstreit erstatten erziehung familie frauenhaus gericht geschlagen geschwister geschwisterstreit gespräch gewalt gewaltschutz handyverbot hausarrest hausregeln hilfe hilfeplan hilfeplangespräch häusliche inobhutnahme jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte kinderschutz konflikt kontaktverbot körperverletzung lehrkräfte leistungsdruck mail mama misshandlung ombudsstelle online opferhilfe opferschutz ort papa partnergewalt patchwork persönlich polizei prävention prügel prügelei pubertät rausgeschmissen recht rechte rechtsanwalt rechtsberatung scheidung scheidungskind schlagen schlägt schule schulen schulsozialarbeit schutz schutzkonzept schutzkonzepte schutzraum schwierige sorgerecht sozialstunden stalker stalking stiefeltern stiefmutter stiefvater strafe straftat streit telefon termin trennung täter-opfer-ausgleich umgangsrecht unterstützung verfolgt vernehmung vertrauensperson vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zuhause zwangsheirat ärger übergriff",
@@ -10228,7 +10228,7 @@
    "kreise": [
     "08426"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08436-001",
@@ -10385,7 +10385,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-026",
@@ -10410,7 +10410,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-027",
@@ -10435,7 +10435,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-028",
@@ -10460,7 +10460,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-024",
@@ -10485,7 +10485,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08417-001",
@@ -10546,7 +10546,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Calw",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Eduard-Conz-Str. 9, 75365 Calw\nTel.: 07051 160477 (Geschäftsstelle)\nwww.kjr-calw.de",
+   "kontakt": "Eduard-Conz-Str. 9, 75365 Calw\nTel.: 07051 160477 (Geschäftsstelle)\nkjr-calw.de",
    "zielgruppe": "Jugendliche, Jugendverbände, Schulen; Lernbegleitung für Schülerinnen und Schüler ab Klasse 7",
    "text": "Fachberatung Jugendarbeit, Jugendschutz, ehrenamtliche Lernbegleitung beim Übergang Schule–Beruf, Qualipass.",
    "schlag": "abitur abschluss abschlussprüfung anlaufstelle anwalt anzeige arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz azubi beratung berufsberatung berufsorientierung berufsschule berufswahl beschwerde bewerbung bewährung chat durchgefallen erstatten gericht gespräch hauptschulabschluss hausaufgaben hilfe hilfeplan hilfeplangespräch inobhutnahme job jobcenter jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe kinderrechte konzentration lehre lehrer lehrstelle lernschwierigkeiten mail mittlere nachhilfe nachprüfung noten ombudsstelle online opferhilfe opferschutz ort persönlich polizei praktikum prüfung prüfungsangst realschulabschluss recht rechte rechtsanwalt rechtsberatung reife schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen sitzenbleiben sorgerecht sozialstunden strafe straftat studium telefon termin täter-opfer-ausgleich uni unterstützung vernehmung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage",
@@ -10560,7 +10560,7 @@
    "kreise": [
     "08235"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08111-002",
@@ -10596,7 +10596,7 @@
    "typ": "pers",
    "gebiet": "Stadt Karlsruhe",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Ettlinger Straße 9, 76137 Karlsruhe\nTel.: 0721 357 469\nMail: lavie@stja.de\nstja.de/lavie",
+   "kontakt": "Ettlinger Straße 9, 76137 Karlsruhe\nTel.: 0721 357 469\nMail: lavie@stja.de\nstja.de/lavie/",
    "zielgruppe": "Junge Menschen bis 27 Jahre aus der LSBTTIQ-Community",
    "text": "Treffpunkt, Freizeit, Austausch, Beratung.",
    "schlag": "abtreibung aids albträume angst angststörung anlaufstelle antriebslos asexuell aufklärung ausgebrannt belastet beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress bi bisexuell borderline burnout chlamydien clique coming-out crush csd danach dating depression depressiv divers eifersucht eifersüchtig einsam einsamkeit erstes flashbacks flirten frauenarzt fremdgehen freund freundin freundschaft gay gefühle gemacht geoutet geplatzt geschlechtsangleichung geschlechtsidentität geschlechtskrankheit gespräch gleichgeschlechtlich grübeln gynäkologe health herzschmerz hilfe hiv homo homophobie homosexuell hpv innere inter intergeschlechtlich jungfrau kondom kontrollierend krankheiten körper körperveränderungen leer leere lesbisch lgbtq liebe liebeskummer lsbti lsbtiq lustlos mal masturbation mental nichtbinär niedergeschlagen nonbinär orientierung ort outen outing panik panikattacken pansexuell periode persönlich phobie pille porno pornografie posttraumatisch pronomen psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queer regelschmerzen regenbogen regenbogenfamilie scham schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwul schüchtern seelisch sex sexualität sexuell sexuelle soziale spirale stimmen stress termin test therapie toxische trans transfrau transgender transident transmann transphobie transsexuell trauma traurig traurigkeit trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zwänge ängste überfordert überlastet übertragbare",
@@ -10611,7 +10611,7 @@
    "kreise": [
     "08212"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "BW-004",
@@ -10872,7 +10872,7 @@
     "08436",
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-N12",
@@ -10922,7 +10922,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-010",
@@ -10974,7 +10974,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08222-N13",
@@ -11196,7 +11196,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-033",
@@ -11248,7 +11248,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-020",
@@ -11274,7 +11274,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "mobile-jugendarbeit-mja-moessingen",
@@ -11473,7 +11473,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08119-002",
@@ -11508,7 +11508,7 @@
    "typ": "online",
    "gebiet": "Baden-Württemberg (Wohn- oder Arbeitsort in BW)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Netzwerk LSBTTIQ Baden-Württemberg, Adlerstraße 12, 79098 Freiburg\nTel.: 01522 8776451\nMail: kontakt@netzwerk-lsbttiq.net\nOnline-Beratung: netzwerk-lsbttiq.assisto.online\nwww.netzwerk-lsbttiq.net/beratung",
+   "kontakt": "Netzwerk LSBTTIQ Baden-Württemberg, Adlerstraße 12, 79098 Freiburg\nTel.: 01522 8776451\nMail: kontakt@netzwerk-lsbttiq.net\nOnline-Beratung: qnbw.assisto.online\nwww.netzwerk-lsbttiq.net/beratung",
    "zielgruppe": "Lesbische, schwule, bisexuelle, trans*, inter* und queere Menschen",
    "text": "Landesweite Peer- und Online-Beratung; vermittelt auch an Beratungsstellen vor Ort.",
    "schlag": "abtreibung aids albträume angst angststörung anlaufstelle anonym antriebslos asexuell aufklärung ausgebrannt belastet beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress bi bisexuell borderline burnout chat chlamydien clique coming-out crush csd danach dating depression depressiv divers eifersucht eifersüchtig einsam einsamkeit erstes flashbacks flirten frauenarzt fremdgehen freund freundin freundschaft gay gefühle gemacht geoutet geplatzt geschlechtsangleichung geschlechtsidentität geschlechtskrankheit gespräch gleichgeschlechtlich grübeln gynäkologe health herzschmerz hilfe hiv homo homophobie homosexuell hpv innere inter intergeschlechtlich jungfrau kondom kontrollierend krankheiten körper körperveränderungen leer leere lesbisch lgbtq liebe liebeskummer lsbti lsbtiq lustlos mail mal masturbation mental nichtbinär niedergeschlagen nonbinär online orientierung outen outing panik panikattacken pansexuell periode phobie pille porno pornografie posttraumatisch pronomen psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queer regelschmerzen regenbogen regenbogenfamilie scham schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwul schüchtern seelisch sex sexualität sexuell sexuelle soziale spirale stimmen stress telefon test therapie toxische trans transfrau transgender transident transmann transphobie transsexuell trauma traurig traurigkeit trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt zwänge ängste überfordert überlastet übertragbare",
@@ -11566,7 +11566,7 @@
     "08436",
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08311-014",
@@ -11650,7 +11650,7 @@
    "typ": "beides",
    "gebiet": "Baden-Württemberg",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "ofek-beratung.de/bawue",
+   "kontakt": "ofek-beratung.de/vor-ort/#bawue",
    "zielgruppe": "Betroffene antisemitischer Gewalt und Diskriminierung",
    "text": "Landesweite Beratung für Betroffene antisemitischer Vorfälle.",
    "schlag": "ableismus angst anlaufstelle antisemitismus anwalt anzeige ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg bedroht bedrohung beleidigt beleidigung benachteiligung beratung beschwerde bewährung beziehung chat cybermobbing cyberstalking diskriminierung drohung ehre erstatten extremismus fake fertig frauenhaus fremdenfeindlich gedisst gehänselt gemacht gemobbt gericht gerüchte geschlagen gespräch gewalt gewaltschutz ghosting hass hasskommentare hassnachrichten hater hetze hilfe hilfeplan hilfeplangespräch homofeindlich hänseln häusliche inobhutnahme islamfeindlich islamismus jugendamt jugendgericht jugendrechte jugendschutz jugendstrafe keiner kinderrechte klassismus kontaktverbot körperverletzung linksextrem lästern mail mir misshandlung mobbing muslimfeindlich nazi neonazi ombudsstelle online opferhilfe opferschutz ort partnergewalt persönlich polizei profil prügel prügelei queerfeindlich radikalisierung rassismus rassistisch recht rechte rechtsanwalt rechtsberatung rechtsextrem redet reichsbürger salafismus schikane schlagen schlägt schutz schutzraum sexismus shitstorm sorgerecht sozialstunden stalker stalking strafe straftat szene telefon termin transfeindlich täter-opfer-ausgleich unterstützung verfolgt vernehmung verschwörungstheorien volksverhetzung vor vorladung vormund vormundschaft widerspruch zeuge zeugenaussage zwangsheirat übergriff",
@@ -11708,7 +11708,7 @@
     "08436",
     "08437"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "ombudschaft-jugendhilfe-baden-wuerttemberg-regiona",
@@ -11732,7 +11732,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-N15",
@@ -11854,7 +11854,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08327-005",
@@ -11889,7 +11889,7 @@
    "typ": "beides",
    "gebiet": "Stadt Pforzheim (Streetwork laut Quelle auch in Mühlacker)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Schießhausstraße 6, 75173 Pforzheim\nTel.: 07231 92277-0\nMail: info@planb-pf.de\nwww.planb-pf.de",
+   "kontakt": "Schießhausstraße 6, 75173 Pforzheim\nTel.: 07231 92277-0\nMail: info@planb-pf.de\nplanb-pf.de",
    "zielgruppe": "Suchtgefährdete und suchtkranke Menschen, vor allem Jugendliche und junge Erwachsene, und ihre Familien; obdachlose junge Menschen",
    "text": "Jugend- und Suchtberatung, Aufsuchende Familientherapie für riskant konsumierende Jugendliche (meist 6 Monate, 12 Gespräche), Elternselbsthilfegruppe alle 14 Tage, Fachstelle Prävention, Kontaktladen Loft mit Anlaufstelle für Essstörungen, Streetwork, Übergangswohnen.",
    "schlag": "abgehauen abhängigkeit alkohol anlaufstelle ausgangszeiten ausreißen ausziehen auszug beratung bevormundung bier cannabis chat clean crystal drogen drogenberatung e-zigarette ecstasy eigene eltern elternstreit entzug erziehung familie gamen geschwister geschwisterstreit gespräch glücksspiel gras handysucht handyverbot hausarrest hausregeln hilfe internetsucht joint kaufsucht ketamin kiffen koks komasaufen konflikt kündigung leistungsdruck lsd mail mama mdma mediensucht medikamente mietschulden mitbewohner nikotin notschlafstelle notunterkunft obdachlos obdachlosigkeit online onlinesucht ort papa patchwork persönlich pilze pornosucht pubertät rauchen rausch rausgeflogen rausgeschmissen rausgeworfen räumungsklage saufen scheidung scheidungskind schlafplatz schwierige shisha speed spielsucht stiefeltern stiefmutter stiefvater straße streit sucht süchtig tabak tabletten telefon termin trennung trinken umgangsrecht unterstützung vapen vor weggelaufen wetten wg wodka wohnen wohnung wohnungslos wohnungssuche zigaretten zocken zuhause zwangsräumung ärger übernachten",
@@ -11904,7 +11904,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08236-N08",
@@ -12360,7 +12360,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "praevention-wohnungsverlust-fachberatungsstelle-wo",
@@ -12409,7 +12409,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08327-014",
@@ -12535,7 +12535,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08317-N03",
@@ -12596,7 +12596,7 @@
    "typ": "beides",
    "gebiet": "Raum Crailsheim (Landkreis Schwäbisch Hall)",
    "zeiten": "Zeiten der offenen Jugendsprechstunde in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Kurt-Schumacher-Str. 5, 74564 Crailsheim\nTel.: 07951 961 9920\nMail: info@pbs-crailsheim.de\nwww.pbs-crailsheim.de",
+   "kontakt": "Kurt-Schumacher-Str. 5, 74564 Crailsheim\nTel.: 07951 961 9920\nMail: info@pbs-crailsheim.de\npbs-crailsheim.de",
    "zielgruppe": "Kinder, Jugendliche, Erwachsene, Paare, Familien; Menschen in schwierigen Lebenslagen",
    "text": "Erziehungs-, Paar- und Lebensberatung, offene Jugendsprechstunde, Trennungs- und Scheidungsberatung, Gruppenangebote.",
    "schlag": "abtreibung aids albträume angst angststörung anlaufstelle anrufen antriebslos aufklärung ausgangszeiten ausgebrannt belastet beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress borderline burnout chat chlamydien clique crush danach dating depression depressiv dringend eifersucht eifersüchtig einsam einsamkeit eltern elternstreit ende erstes erziehung familie flashbacks flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch grübeln gynäkologe handyverbot hausarrest hausregeln health herzschmerz hilfe hiv hpv innere jungfrau kondom konflikt kontrollierend krankheiten krise krisentelefon kummer kummertelefon körper körperveränderungen leer leere leistungsdruck liebe liebeskummer lustlos mail mal mama masturbation mental nachts niedergeschlagen notfall notruf online ort panik panikattacken papa patchwork periode persönlich phobie pille porno pornografie posttraumatisch psychiater psychisch psychologe psychose psychotherapie ptbs pubertät rausgeschmissen reden regelschmerzen rund scham scheidung scheidungskind schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige schüchtern seelisch sex sexualität sexuell sms sofort sorgen sorgentelefon soziale spirale stiefeltern stiefmutter stiefvater stimmen streit stress telefon termin test therapie toxische trauma traurig traurigkeit trennung uhr um umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt verzweifelt vor weiter zuhause zuhören zwänge ängste ärger überfordert überlastet übertragbare",
@@ -12611,7 +12611,7 @@
    "kreise": [
     "08127"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08128-006",
@@ -12712,7 +12712,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08128-005",
@@ -12838,7 +12838,7 @@
    "kreise": [
     "08222"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08226-007",
@@ -12939,7 +12939,7 @@
    "kreise": [
     "08236"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08435-006",
@@ -13016,7 +13016,7 @@
    "kreise": [
     "08222"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08226-006",
@@ -13117,7 +13117,7 @@
    "kreise": [
     "08116"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08115-001",
@@ -13143,7 +13143,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08336-002",
@@ -13271,7 +13271,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-N04",
@@ -13282,7 +13282,7 @@
    "typ": "beides",
    "gebiet": "Stadt Pforzheim",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Tel.: 07231 281700\nwww.beratung-pf.de",
+   "kontakt": "Tel.: 07231 281700\nberatung-pf.de",
    "zielgruppe": "Kinder, Jugendliche, Familien",
    "text": "Psychologische Beratung für Kinder, Jugendliche und Familien.",
    "schlag": "abitur abschluss abschlussprüfung albträume angst angststörung anlaufstelle antriebslos arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz ausgangszeiten ausgebrannt azubi belastet beratung berufsberatung berufsorientierung berufsschule berufswahl bevormundung bewerbung borderline burnout chat depression depressiv durchgefallen einsam einsamkeit eltern elternstreit erziehung familie flashbacks geschwister geschwisterstreit gespräch grübeln handyverbot hauptschulabschluss hausarrest hausaufgaben hausregeln health hilfe innere job jobcenter konflikt konzentration leer leere lehre lehrer lehrstelle leistungsdruck lernschwierigkeiten lustlos mail mama mental mittlere nachhilfe nachprüfung niedergeschlagen noten online ort panik panikattacken papa patchwork persönlich phobie posttraumatisch praktikum prüfung prüfungsangst psychiater psychisch psychologe psychose psychotherapie ptbs pubertät rausgeschmissen realschulabschluss reife scheidung scheidungskind schlafprobleme schlafstörung schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwierige schwänzen schüchtern seelisch sitzenbleiben soziale stiefeltern stiefmutter stiefvater stimmen streit stress studium telefon termin therapie trauma traurig traurigkeit trennung umgangsrecht uni unterstützung vor zuhause zwänge ängste ärger überfordert überlastet",
@@ -13297,7 +13297,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08222-N02",
@@ -13323,7 +13323,7 @@
    "kreise": [
     "08222"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-005",
@@ -13349,7 +13349,7 @@
    "kreise": [
     "08335"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-003",
@@ -13628,7 +13628,7 @@
    "kreise": [
     "08325"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08117-002",
@@ -13775,7 +13775,7 @@
    "kreise": [
     "08421"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08121-N08",
@@ -13873,7 +13873,7 @@
    "kreise": [
     "08212"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08337-N05",
@@ -13948,7 +13948,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08212-015",
@@ -14046,7 +14046,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08315-014",
@@ -14057,7 +14057,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Breisgau-Hochschwarzwald",
    "zeiten": "Zeiten nicht angegeben",
-   "kontakt": "Adlerstraße 12, 79098 Freiburg\nTel.: 0176 42744953\nwww.rosahilfefreiburg.de",
+   "kontakt": "Adlerstraße 12, 79098 Freiburg\nTel.: 0176 42744953\nrosahilfefreiburg.de",
    "zielgruppe": "LGBTIQ*-Menschen; Jugendgruppe 'Bunte Jugend' bis 23 Jahre",
    "text": "Peer-Beratung und queere Jugendarbeit; Angebot in Freiburg, für den Landkreis erreichbar.",
    "schlag": "abtreibung aids albträume angst angststörung anlaufstelle antriebslos asexuell aufklärung ausgebrannt belastet beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress bi bisexuell borderline burnout chat chlamydien clique coming-out crush csd danach dating depression depressiv divers eifersucht eifersüchtig einsam einsamkeit erstes flashbacks flirten frauenarzt fremdgehen freund freundin freundschaft gay gefühle gemacht geoutet geplatzt geschlechtsangleichung geschlechtsidentität geschlechtskrankheit gespräch gleichgeschlechtlich grübeln gynäkologe health herzschmerz hilfe hiv homo homophobie homosexuell hpv innere inter intergeschlechtlich jungfrau kondom kontrollierend krankheiten körper körperveränderungen leer leere lesbisch lgbtq liebe liebeskummer lsbti lsbtiq lustlos mail mal masturbation mental nichtbinär niedergeschlagen nonbinär online orientierung ort outen outing panik panikattacken pansexuell periode persönlich phobie pille porno pornografie posttraumatisch pronomen psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queer regelschmerzen regenbogen regenbogenfamilie scham schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwul schüchtern seelisch sex sexualität sexuell sexuelle soziale spirale stimmen stress telefon termin test therapie toxische trans transfrau transgender transident transmann transphobie transsexuell trauma traurig traurigkeit trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zwänge ängste überfordert überlastet übertragbare",
@@ -14071,7 +14071,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08311-027",
@@ -14082,7 +14082,7 @@
    "typ": "beides",
    "gebiet": "Stadt Freiburg im Breisgau",
    "zeiten": "Öffnungs- und Gruppenzeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Adlerstraße 12, 79098 Freiburg\nTel.: 0176 42744953\nwww.rosahilfefreiburg.de/beratung/",
+   "kontakt": "Adlerstraße 12, 79098 Freiburg\nTel.: 0176 42744953\nrosahilfefreiburg.de/beratung/",
    "zielgruppe": "LGBTIQ*-Menschen; Jugendgruppe 'Bunte Jugend' für queere junge Menschen bis 23 Jahre",
    "text": "Vertrauliche Peer-Beratung zu Coming-out, Geschlechtsidentität, Diskriminierung; Jugendtreffen.",
    "schlag": "ableismus abtreibung aids albträume angst angststörung anlaufstelle antisemitismus antriebslos asexuell aufklärung ausgebrannt ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg belastet beleidigt beleidigung benachteiligung beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress bi bisexuell borderline burnout chat chlamydien clique coming-out crush csd cybermobbing cyberstalking danach dating depression depressiv diskriminierung divers eifersucht eifersüchtig einsam einsamkeit erstes extremismus fake fertig flashbacks flirten frauenarzt fremdenfeindlich fremdgehen freund freundin freundschaft gay gedisst gefühle gehänselt gemacht gemobbt geoutet geplatzt gerüchte geschlechtsangleichung geschlechtsidentität geschlechtskrankheit gespräch ghosting gleichgeschlechtlich grübeln gynäkologe hass hasskommentare hassnachrichten hater health herzschmerz hetze hilfe hiv homo homofeindlich homophobie homosexuell hpv hänseln innere inter intergeschlechtlich islamfeindlich islamismus jungfrau keiner klassismus kondom kontrollierend krankheiten körper körperveränderungen leer leere lesbisch lgbtq liebe liebeskummer linksextrem lsbti lsbtiq lustlos lästern mail mal masturbation mental mir mobbing muslimfeindlich nazi neonazi nichtbinär niedergeschlagen nonbinär online orientierung ort outen outing panik panikattacken pansexuell periode persönlich phobie pille porno pornografie posttraumatisch profil pronomen psychiater psychisch psychologe psychose psychotherapie ptbs pubertät queer queerfeindlich radikalisierung rassismus rassistisch rechte rechtsextrem redet regelschmerzen regenbogen regenbogenfamilie reichsbürger salafismus scham schikane schlafprobleme schlafstörung schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwul schüchtern seelisch sex sexismus sexualität sexuell sexuelle shitstorm soziale spirale stimmen stress szene telefon termin test therapie toxische trans transfeindlich transfrau transgender transident transmann transphobie transsexuell trauma traurig traurigkeit trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt verschwörungstheorien volksverhetzung vor zwänge ängste überfordert überlastet übertragbare",
@@ -14097,7 +14097,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08111-017",
@@ -14122,7 +14122,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08212-020",
@@ -14172,7 +14172,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08237-N03",
@@ -14197,7 +14197,7 @@
    "kreise": [
     "08237"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08221-N17",
@@ -14343,7 +14343,7 @@
    "kreise": [
     "08435"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "UL-009",
@@ -14478,7 +14478,7 @@
    "typ": "beides",
    "gebiet": "Zollernalbkreis und Landkreis Sigmaringen",
    "zeiten": "Sekretariat vormittags: Abschnitt 5.2 nennt 9:00–12:00 Uhr, Abschnitt 2.4 nennt 8:30–11:30 Uhr (Hilfekompendium Januar 2024)",
-   "kontakt": "Tel.: 07431 9392-123\nMail: poststelle.spbs-als@zsl-rs-tue.kv.bwl.de\nwww.zsl-bw.de (Seite Beratung/SPBS Albstadt)",
+   "kontakt": "Tel.: 07431 9392-123\nMail: poststelle.spbs-als@zsl-rs-tue.kv.bwl.de\nzsl-bw.de/,Lde/startseite (Seite Beratung/SPBS Albstadt)",
    "zielgruppe": "Schülerinnen, Schüler, Eltern, Lehrkräfte (Zielgruppe nicht näher beschrieben)",
    "text": "Schulpsychologische Beratung.",
    "schlag": "abitur abschluss abschlussprüfung albträume angst angststörung anlaufstelle anrufen antriebslos arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz ausgebrannt azubi belastet beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung borderline burnout chat depression depressiv dringend durchgefallen einsam einsamkeit ende flashbacks gespräch grübeln hauptschulabschluss hausaufgaben health hilfe innere job jobcenter konzentration krise krisentelefon kummer kummertelefon leer leere lehre lehrer lehrstelle lernschwierigkeiten lustlos mail mental mittlere nachhilfe nachprüfung nachts niedergeschlagen noten notfall notruf online ort panik panikattacken persönlich phobie posttraumatisch praktikum prüfung prüfungsangst psychiater psychisch psychologe psychose psychotherapie ptbs realschulabschluss reden reife rund schlafprobleme schlafstörung schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen schüchtern seelisch sitzenbleiben sms sofort sorgen sorgentelefon soziale stimmen stress studium telefon termin therapie trauma traurig traurigkeit uhr um uni unterstützung verzweifelt vor weiter zuhören zwänge ängste überfordert überlastet",
@@ -14492,7 +14492,7 @@
    "kreise": [
     "08417"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08437-011",
@@ -14939,7 +14939,7 @@
    "typ": "pers",
    "gebiet": "Stadt Karlsruhe (Schulen)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Leitung Schulsozialarbeit, Südendstraße 42, 76135 Karlsruhe\nTel.: 0721 133-5151\nMail: schuso@sjb.karlsruhe.de\nwww.karlsruhe.de/schuso (Kontakte der einzelnen Schulen in der Broschüre)",
+   "kontakt": "Leitung Schulsozialarbeit, Südendstraße 42, 76135 Karlsruhe\nTel.: 0721 133-5151\nMail: schuso@sjb.karlsruhe.de\nwww.karlsruhe.de/bildung-soziales/schulstadt-karlsruhe/unterstuetzung-an-schulen#c20012 (Kontakte der einzelnen Schulen in der Broschüre)",
    "zielgruppe": "Schüler/innen, Eltern, Lehrkräfte",
    "text": "Schulsozialarbeit; Broschüren in mehreren Sprachen sowie 'Konzeption Schulsozialarbeit' und Broschüre zu Schulabsentismus gefunden, Inhalt nicht gelesen.",
    "schlag": "abitur ableismus abschluss abschlussprüfung anlaufstelle ansprechperson antisemitismus arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg azubi beleidigt beleidigung benachteiligung beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung cybermobbing cyberstalking diskriminierung durchgefallen extremismus fake fertig fremdenfeindlich gedisst gehänselt gemacht gemobbt gerüchte gespräch ghosting hass hasskommentare hassnachrichten hater hauptschulabschluss hausaufgaben hetze hilfe homofeindlich hänseln islamfeindlich islamismus job jobcenter keiner kinderschutz klassismus konzentration lehre lehrer lehrkräfte lehrstelle lernschwierigkeiten linksextrem lästern mir mittlere mobbing muslimfeindlich nachhilfe nachprüfung nazi neonazi noten ort persönlich praktikum profil prävention prüfung prüfungsangst queerfeindlich radikalisierung rassismus rassistisch realschulabschluss rechte rechtsextrem redet reichsbürger reife salafismus schikane schulabbruch schulangst schule schulen schulmüde schulphobie schulsozialarbeit schulstress schulverweigerung schutzkonzept schutzkonzepte schwänzen sexismus shitstorm sitzenbleiben studium szene termin transfeindlich uni unterstützung verschwörungstheorien vertrauensperson volksverhetzung vor",
@@ -14954,7 +14954,7 @@
    "kreise": [
     "08212"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08435-003",
@@ -14965,7 +14965,7 @@
    "typ": "pers",
    "gebiet": "Friedrichshafen; Berufliche Schulen Friedrichshafen und Überlingen",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Stadt Friedrichshafen, Abteilung Schulsozialarbeit: Tel. 07541 203-3110\nwww.schulsozialarbeit.friedrichshafen.de\nBerufliche Schulen Friedrichshafen und Überlingen: CJD Bodensee-Oberschwaben im Auftrag des Landkreises (kein Kontakt in der Quelle)",
+   "kontakt": "Stadt Friedrichshafen, Abteilung Schulsozialarbeit: Tel. 07541 203-3110\nschulsozialarbeit.friedrichshafen.de\nBerufliche Schulen Friedrichshafen und Überlingen: CJD Bodensee-Oberschwaben im Auftrag des Landkreises (kein Kontakt in der Quelle)",
    "zielgruppe": "Schülerinnen und Schüler, Eltern",
    "text": "Kostenlose, freiwillige, vertrauliche Beratung an Schulen; auch für Eltern.",
    "schlag": "abitur ableismus abschluss abschlussprüfung anlaufstelle ansprechperson antisemitismus arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz ausgangszeiten ausgegrenzt ausgeschlossen ausgrenzung ausländerfeindlich aussteiger ausstieg azubi beleidigt beleidigung benachteiligung beratung berufsberatung berufsorientierung berufsschule berufswahl bevormundung bewerbung cybermobbing cyberstalking diskriminierung durchgefallen eltern elternstreit erziehung extremismus fake familie fertig fremdenfeindlich gedisst gehänselt gemacht gemobbt gerüchte geschwister geschwisterstreit gespräch ghosting handyverbot hass hasskommentare hassnachrichten hater hauptschulabschluss hausarrest hausaufgaben hausregeln hetze hilfe homofeindlich hänseln islamfeindlich islamismus job jobcenter keiner kinderschutz klassismus konflikt konzentration lehre lehrer lehrkräfte lehrstelle leistungsdruck lernschwierigkeiten linksextrem lästern mama mir mittlere mobbing muslimfeindlich nachhilfe nachprüfung nazi neonazi noten ort papa patchwork persönlich praktikum profil prävention prüfung prüfungsangst pubertät queerfeindlich radikalisierung rassismus rassistisch rausgeschmissen realschulabschluss rechte rechtsextrem redet reichsbürger reife salafismus scheidung scheidungskind schikane schulabbruch schulangst schule schulen schulmüde schulphobie schulsozialarbeit schulstress schulverweigerung schutzkonzept schutzkonzepte schwierige schwänzen sexismus shitstorm sitzenbleiben stiefeltern stiefmutter stiefvater streit studium szene termin transfeindlich trennung umgangsrecht uni unterstützung verschwörungstheorien vertrauensperson volksverhetzung vor zuhause ärger",
@@ -14980,7 +14980,7 @@
    "kreise": [
     "08435"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-010",
@@ -15158,7 +15158,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08116-003",
@@ -15208,7 +15208,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-N06",
@@ -15344,7 +15344,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Breisgau-Hochschwarzwald",
    "zeiten": "Kirchzarten Mo–Fr 8–17 Uhr; Breisach Mo, Mi, Fr 9–16 Uhr; Bad Krozingen Zeiten nicht angegeben (familienplanung.de)",
-   "kontakt": "Kirchzarten: Burgerstraße 31, 79199 Kirchzarten, Tel. 07661 93840, info@diakonie-breisgau-hochschwarzwald.de\nBreisach: Clorerstraße 1, 79206 Breisach, Tel. 07667 93386817, Beratungstel. 07667 93386812, breisach@diakonie.ekiba.de\nBad Krozingen: Grabenstraße 2, 79189 Bad Krozingen, Tel. 07667 933868-10, badkrozingen@diakonie.ekiba.de\nMüllheim und Titisee-Neustadt: Dienststellen laut familienplanung.de vorhanden, Kontaktdaten nicht abgerufen",
+   "kontakt": "Kirchzarten: Burgerstraße 31, 79199 Kirchzarten, Tel. 07661 93840, info@diakonie-breisgau-hochschwarzwald.de\nBreisach: Clorerstraße 1, 79206 Breisach, Tel. 07667 93386817, Beratungstel. 07667 93386812, breisach@diakonie.ekiba.de\nBad Krozingen: Grabenstraße 2, 79189 Bad Krozingen, Tel. 07667 933868-10, badkrozingen@diakonie.ekiba.de\nMüllheim und Titisee-Neustadt: Dienststellen laut www.familienplanung.de vorhanden, Kontaktdaten nicht abgerufen",
    "zielgruppe": "Schwangere, Paare, junge Eltern",
    "text": "Staatlich anerkannte Schwangerschaftskonfliktberatung (Beratungsschein), Verhütungsberatung, Bundesstiftung Mutter und Kind; kostenfrei, vertraulich, auf Wunsch anonym.",
    "schlag": "abtreibung aids anlaufstelle aufklärung ausgangszeiten beratung besitzergreifend betrogen bevormundung beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig eltern elternstreit erstes erziehung familie flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit geschwister geschwisterstreit gespräch gynäkologe handyverbot hausarrest hausregeln herzschmerz hilfe hiv hpv jungfrau kondom konflikt kontrollierend krankheiten körper körperveränderungen leistungsdruck liebe liebeskummer mail mal mama masturbation online ort papa patchwork periode persönlich pille porno pornografie pubertät rausgeschmissen regelschmerzen scham scheidung scheidungskind schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest schwierige sex sexualität sexuell spirale stiefeltern stiefmutter stiefvater streit telefon termin test toxische trennung umgangsrecht ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor zuhause ärger übertragbare",
@@ -15358,7 +15358,7 @@
    "kreise": [
     "08315"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08337-N02",
@@ -15459,7 +15459,7 @@
    "kreise": [
     "08211"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-015",
@@ -15586,7 +15586,7 @@
    "kreise": [
     "08417"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08317-N15",
@@ -15711,7 +15711,7 @@
    "kreise": [
     "08226"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08115-008",
@@ -15722,7 +15722,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Böblingen",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Landratsamt Böblingen, Gesundheitsamt\nTelefon: siehe familienplanung.de",
+   "kontakt": "Landratsamt Böblingen, Gesundheitsamt\nTelefon: siehe www.familienplanung.de",
    "zielgruppe": "Schwangere Frauen und Angehörige",
    "text": "Schwangerschaftsberatung nach § 2 SchKG und Schwangerschaftskonfliktberatung nach § 219 StGB; kostenlos, vertraulich, auf Wunsch anonym.",
    "schlag": "abtreibung aids anlaufstelle aufklärung beratung besitzergreifend betrogen beziehung beziehungsprobleme beziehungsstress chat chlamydien clique crush danach dating eifersucht eifersüchtig erstes flirten frauenarzt fremdgehen freund freundin freundschaft gefühle gemacht geplatzt geschlechtskrankheit gespräch gynäkologe herzschmerz hilfe hiv hpv jungfrau kondom kontrollierend krankheiten körper körperveränderungen liebe liebeskummer mail mal masturbation online ort periode persönlich pille porno pornografie pubertät regelschmerzen scham schluss schwanger schwangerschaft schwangerschaftsabbruch schwangerschaftstest sex sexualität sexuell spirale telefon termin test toxische trennung ungewollt unterstützung vergessen verhütung verhütungsmittel verknallt verlassen verliebt vor übertragbare",
@@ -15735,7 +15735,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08435-009",
@@ -15834,7 +15834,7 @@
    "kreise": [
     "08128"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08115-007",
@@ -15845,7 +15845,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Böblingen (Leonberg)",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "www.seehaus-ev.de/traumaberatung/",
+   "kontakt": "seehaus-ev.de/traumaberatung/",
    "zielgruppe": "Kinder, Jugendliche, Erwachsene und Familien, die Opfer oder Zeugen einer Straftat wurden",
    "text": "Opfer- und Traumaberatung, auch für Angehörige (zum Beispiel nach häuslicher Gewalt).",
    "schlag": "albträume angst angststörung anlaufstelle antriebslos ausgebrannt bedroht bedrohung belastet beratung beziehung borderline burnout chat depression depressiv drohung ehre einsam einsamkeit flashbacks frauenhaus geschlagen gespräch gewalt gewaltschutz grübeln health hilfe häusliche innere kontaktverbot körperverletzung leer leere lustlos mail mental misshandlung niedergeschlagen online ort panik panikattacken partnergewalt persönlich phobie posttraumatisch prügel prügelei psychiater psychisch psychologe psychose psychotherapie ptbs schlafprobleme schlafstörung schlagen schlägt schutz schutzraum schüchtern seelisch soziale stalker stalking stimmen stress telefon termin therapie trauma traurig traurigkeit unterstützung verfolgt vor zwangsheirat zwänge ängste überfordert übergriff überlastet",
@@ -15859,7 +15859,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "RT-037",
@@ -15883,7 +15883,7 @@
    "kreise": [
     "08415"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-005",
@@ -15894,7 +15894,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Ludwigsburg",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Myliusstraße 2A, 71638 Ludwigsburg\nTel.: 07141 6887190\nMail: info@silberdistel-ludwigsburg.de\nwww.silberdistel-ludwigsburg.de",
+   "kontakt": "Myliusstraße 2A, 71638 Ludwigsburg\nTel.: 07141 6887190\nMail: info@silberdistel-ludwigsburg.de\nsilberdistel-ludwigsburg.de",
    "zielgruppe": "Kinder, Jugendliche und junge Erwachsene",
    "text": "Fachberatung bei sexualisierter Gewalt.",
    "schlag": "angefasst angst anlaufstelle bedroht bedrohung belästigt belästigung beratung beziehung chat cybergrooming dickpic drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz grenzverletzung grenzüberschreitung grooming hilfe häusliche kindesmissbrauch kontaktverbot körperverletzung mail missbrauch misshandlung nacktbild nacktbilder nötigung online ort partnergewalt persönlich pornos prügel prügelei schlagen schlägt schutz schutzraum sexting sextortion sexualisierte sexueller stalker stalking telefon termin unterstützung verfolgt vergewaltigt vergewaltigung vor zwangsheirat übergriff",
@@ -15907,7 +15907,7 @@
    "kreise": [
     "08118"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-007",
@@ -15932,7 +15932,7 @@
    "kreise": [
     "08118"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08117-011",
@@ -15959,7 +15959,7 @@
    "kreise": [
     "08117"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08335-002",
@@ -16139,7 +16139,7 @@
    "kreise": [
     "08116"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-014",
@@ -16211,7 +16211,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08317-N11",
@@ -16454,7 +16454,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08435-002",
@@ -16491,7 +16491,7 @@
    "typ": "pers",
    "gebiet": "Landkreis Lörrach",
    "zeiten": "Zeiten in der Quelle nicht angegeben – bitte prüfen",
-   "kontakt": "Stadtjugendring: www.stadtjugendring-loerrach.de\nKreisjugendring: www.kreisjugendring-loerrach.de\nAltes Wasserwerk / SAK Lörrach e.V.: Tumringer Str. 269, 79539 Lörrach, www.sak-loerrach.de\nDieter-Kaltenbach-Stiftung: Konrad-Adenauer-Str., 79540 Lörrach, www.kaltenbach-stiftung.de",
+   "kontakt": "Stadtjugendring: stadtjugendring-loerrach.de\nKreisjugendring: www.kreisjugendring-loerrach.de\nAltes Wasserwerk / SAK Lörrach e.V.: Tumringer Str. 269, 79539 Lörrach, www.sak-loerrach.de\nDieter-Kaltenbach-Stiftung: Konrad-Adenauer-Str., 79540 Lörrach, www.kaltenbach-stiftung.de",
    "zielgruppe": "Kinder und Jugendliche",
    "text": "Offene Jugendarbeit, Jugendclubs, Hausaufgabenhilfe, Ferienbetreuung.",
    "schlag": "abitur abschluss abschlussprüfung anlaufstelle arbeit arbeitslos ausbildung ausbildungsabbruch ausbildungsplatz azubi beratung berufsberatung berufsorientierung berufsschule berufswahl bewerbung durchgefallen gespräch hauptschulabschluss hausaufgaben hilfe job jobcenter konzentration lehre lehrer lehrstelle lernschwierigkeiten mittlere nachhilfe nachprüfung noten ort persönlich praktikum prüfung prüfungsangst realschulabschluss reife schulabbruch schulangst schule schulmüde schulphobie schulstress schulverweigerung schwänzen sitzenbleiben studium termin uni unterstützung vor",
@@ -16505,7 +16505,7 @@
    "kreise": [
     "08336"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08136-005",
@@ -16727,7 +16727,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08311-006",
@@ -16751,7 +16751,7 @@
    "kreise": [
     "08311"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08111-011",
@@ -16823,7 +16823,7 @@
    "kreise": [
     "08225"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08437-009",
@@ -16906,7 +16906,7 @@
    "typ": "beides",
    "gebiet": "Stadt Heidelberg",
    "zeiten": "Zeiten für die Beratungsstellen in der Quelle nicht angegeben",
-   "kontakt": "Kommunale Suchtbeauftragte (Funktion): Eppelheimer Str. 13, 69115 Heidelberg, Tel. 06221 58-37952\nSuchtberatungsstellen laut Stadtseite: suchtberatung-heidelberg.de (AGJ), bw-lv.de (bwlv Fachstelle Sucht), heidelberger-suchtberatung.de (Ev. Stadtmission/Blaues Kreuz)",
+   "kontakt": "Kommunale Suchtbeauftragte (Funktion): Eppelheimer Str. 13, 69115 Heidelberg, Tel. 06221 58-37952\nSuchtberatungsstellen laut Stadtseite: www.suchtberatung-heidelberg.de (AGJ), www.bw-lv.de (bwlv Fachstelle Sucht), www.heidelberger-suchtberatung.de (Ev. Stadtmission/Blaues Kreuz)",
    "zielgruppe": "Menschen mit Suchtproblemen; Stadtmission mit Angeboten für Kinder aus suchtbelasteten Familien",
    "text": "Drei psychosoziale Suchtberatungsstellen; Universitätsklinikum mit Spezialsprechstunde Balance.",
    "schlag": "abhängigkeit alkohol anlaufstelle ausgangszeiten beratung bevormundung bier cannabis chat clean crystal drogen drogenberatung e-zigarette ecstasy eltern elternstreit entzug erziehung familie gamen geschwister geschwisterstreit gespräch glücksspiel gras handysucht handyverbot hausarrest hausregeln hilfe internetsucht joint kaufsucht ketamin kiffen koks komasaufen konflikt leistungsdruck lsd mail mama mdma mediensucht medikamente nikotin online onlinesucht ort papa patchwork persönlich pilze pornosucht pubertät rauchen rausch rausgeschmissen saufen scheidung scheidungskind schwierige shisha speed spielsucht stiefeltern stiefmutter stiefvater streit sucht süchtig tabak tabletten telefon termin trennung trinken umgangsrecht unterstützung vapen vor wetten wodka zigaretten zocken zuhause ärger",
@@ -16919,7 +16919,7 @@
    "kreise": [
     "08221"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-004",
@@ -16967,7 +16967,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08222-N08",
@@ -17002,7 +17002,7 @@
    "typ": "beides",
    "gebiet": "Landkreis Böblingen",
    "zeiten": "Mo–Do 10–16 Uhr (hilfe-portal-missbrauch.de)",
-   "kontakt": "Stuttgarter Straße 17, 71032 Böblingen\nTel.: 07031 22 20 66\nwww.thamar.de",
+   "kontakt": "Stuttgarter Straße 17, 71032 Böblingen\nTel.: 07031 22 20 66\nthamar.de",
    "zielgruppe": "Kinder, Jugendliche und Frauen, Angehörige",
    "text": "Beratung und Unterstützung bei sexualisierter Gewalt gegen Kinder, Jugendliche und Frauen im Landkreis Böblingen; anonym und kostenlos.",
    "schlag": "angefasst angst anlaufstelle bedroht bedrohung belästigt belästigung beratung beziehung chat cybergrooming dickpic drohung ehre frauenhaus geschlagen gespräch gewalt gewaltschutz grenzverletzung grenzüberschreitung grooming hilfe häusliche kindesmissbrauch kontaktverbot körperverletzung mail missbrauch misshandlung nacktbild nacktbilder nötigung online ort partnergewalt persönlich pornos prügel prügelei schlagen schlägt schutz schutzraum sexting sextortion sexualisierte sexueller stalker stalking telefon termin unterstützung verfolgt vergewaltigt vergewaltigung vor zwangsheirat übergriff",
@@ -17015,7 +17015,7 @@
    "kreise": [
     "08115"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08317-007",
@@ -17090,7 +17090,7 @@
    "kreise": [
     "08111"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08118-008",
@@ -17140,7 +17140,7 @@
    "kreise": [
     "08231"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08236-N05",
@@ -17165,7 +17165,7 @@
    "kreise": [
     "08236"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08436-011",
@@ -17411,7 +17411,7 @@
    "kreise": [
     "08416"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "youth-life-line",
@@ -17437,7 +17437,7 @@
     "08416",
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08316-002",
@@ -17559,7 +17559,7 @@
    "kreise": [
     "08426"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08426-014",
@@ -17584,7 +17584,7 @@
    "kreise": [
     "08426"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "08231-002",
@@ -17634,7 +17634,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-001",
@@ -17659,7 +17659,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "bke-jugendberatung",
@@ -17686,7 +17686,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-010",
@@ -17761,7 +17761,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "hilfe-telefon-sexueller-missbrauch-online-beratung",
@@ -17785,7 +17785,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "jugendnotmail",
@@ -17836,7 +17836,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-003",
@@ -17861,7 +17861,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "nummer-gegen-kummer",
@@ -17888,7 +17888,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   },
   {
    "id": "DE-007",
@@ -17937,7 +17937,7 @@
    "kreise": [
     "DE"
    ],
-   "geprueft": ""
+   "geprueft": "01/2027"
   }
  ]
 }
